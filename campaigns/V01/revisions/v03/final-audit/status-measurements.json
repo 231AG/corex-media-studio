@@ -1,0 +1,86 @@
+{
+  "file": "COREX_V01_v03_status.mp4",
+  "bytes": 2390132,
+  "sha256": "874b737ef515978649aec6690a35572438b69b505ff11496c3966c4cab9c51ea",
+  "streams": {
+    "video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "duration": "26.000000",
+      "nb_frames": "780",
+      "start_time": "0.000000",
+      "profile": "High",
+      "bit_rate": "532563"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "26.000000",
+      "nb_frames": "1220",
+      "sample_rate": "48000",
+      "channel_layout": "stereo",
+      "channels": 2,
+      "start_time": "0.000000",
+      "profile": "LC",
+      "bit_rate": "193513"
+    }
+  },
+  "frame_count": 780,
+  "decoded_with_xerror": true,
+  "container_atoms": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "faststart": true,
+  "sidecar": {
+    "file": "status.srt",
+    "sha256": "8621175757fe3a4772c9034390db4e50e35d146298c8aeda487288021ad2783b",
+    "cue_count": 12,
+    "matched_timing_and_words": true,
+    "final_cue": "or reply SCHOOL."
+  },
+  "audio_source_comparison": {
+    "reference": "status.wav",
+    "compared_samples": 416000,
+    "mono_sample_rate": 16000,
+    "waveform_correlation": 0.9998895
+  },
+  "lufs": -15.1,
+  "dbtp": -2.5,
+  "full_mix_silence_durations_s": [
+    0.304708,
+    0.284438,
+    0.278333,
+    0.427354
+  ],
+  "black_frames": [],
+  "black_intervals": [],
+  "cta_stability": {
+    "from_frame": 612,
+    "to_frame": 779,
+    "max_adjacent_MAD_90px": 0.0188,
+    "first_vs_last_MAD_360px": 0.0505,
+    "final_vs_approved_MAD_360px": 2.438
+  },
+  "within_scene_sum_of_adjacent_frame_MAD": {
+    "000-045": 26.144,
+    "046-075": 2.455,
+    "076-161": 12.042,
+    "162-187": 20.221,
+    "188-277": 212.939,
+    "278-352": 6.866,
+    "353-437": 6.778,
+    "438-599": 7.323,
+    "600-611": 5.681,
+    "612-779": 0.093
+  },
+  "technical_targets_pass": true
+}

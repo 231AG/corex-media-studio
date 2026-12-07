@@ -1,5 +1,5 @@
 id,planned_start,phase,approved_revision
-V01,2026-12-07,v03_internal_motion,Gate B v03 r01
+V01,2026-12-07,v03_gate_d_pending,Gate B v03 r01
 V02,2026-12-08,paused_gate_a,
 V03,2026-12-09,queued,
 V04,2026-12-10,queued,

@@ -1,0 +1,86 @@
+{
+  "file": "COREX_V01_v03_9x16.mp4",
+  "bytes": 2394225,
+  "sha256": "cf4f4bec510a7e5f5ebe76ef4d2e0cbe9b79b427279fa39894239d0f942d133c",
+  "streams": {
+    "video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "duration": "26.000000",
+      "nb_frames": "780",
+      "start_time": "0.000000",
+      "profile": "High",
+      "bit_rate": "533352"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "26.000000",
+      "nb_frames": "1220",
+      "sample_rate": "48000",
+      "channel_layout": "stereo",
+      "channels": 2,
+      "start_time": "0.000000",
+      "profile": "LC",
+      "bit_rate": "193983"
+    }
+  },
+  "frame_count": 780,
+  "decoded_with_xerror": true,
+  "container_atoms": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "faststart": true,
+  "sidecar": {
+    "file": "main.srt",
+    "sha256": "06d4caa5ef45b4fbf18aac42c15cd204a707306bc6e26e70556767e65468a6f3",
+    "cue_count": 12,
+    "matched_timing_and_words": true,
+    "final_cue": "or message SCHOOL on WhatsApp."
+  },
+  "audio_source_comparison": {
+    "reference": "main.wav",
+    "compared_samples": 416000,
+    "mono_sample_rate": 16000,
+    "waveform_correlation": 0.9998757
+  },
+  "lufs": -15.1,
+  "dbtp": -2.6,
+  "full_mix_silence_durations_s": [
+    0.298958,
+    0.284417,
+    0.278271,
+    0.427354
+  ],
+  "black_frames": [],
+  "black_intervals": [],
+  "cta_stability": {
+    "from_frame": 612,
+    "to_frame": 779,
+    "max_adjacent_MAD_90px": 0.0206,
+    "first_vs_last_MAD_360px": 0.0543,
+    "final_vs_approved_MAD_360px": 2.446
+  },
+  "within_scene_sum_of_adjacent_frame_MAD": {
+    "000-045": 26.144,
+    "046-075": 2.455,
+    "076-161": 12.042,
+    "162-187": 20.221,
+    "188-277": 212.939,
+    "278-352": 6.866,
+    "353-437": 6.778,
+    "438-599": 7.323,
+    "600-611": 5.783,
+    "612-779": 0.098
+  },
+  "technical_targets_pass": true
+}

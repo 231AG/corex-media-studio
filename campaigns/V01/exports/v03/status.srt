@@ -1,0 +1,52 @@
+1
+00:00:00,080 --> 00:00:01,542
+Three record books.
+
+2
+00:00:01,542 --> 00:00:02,530
+One school.
+
+3
+00:00:02,530 --> 00:00:03,505
+A parent asks,
+
+4
+00:00:03,505 --> 00:00:05,130
+“How is my child doing this term?”
+
+5
+00:00:05,400 --> 00:00:06,262
+With Corex,
+
+6
+00:00:06,262 --> 00:00:09,000
+fees, attendance and grades
+are in one system.
+
+7
+00:00:09,270 --> 00:00:11,772
+You can explain which fees
+are still due,
+
+8
+00:00:11,772 --> 00:00:14,598
+check the class register
+for a particular day,
+
+9
+00:00:14,598 --> 00:00:17,735
+and talk through progress
+in a subject like English,
+
+10
+00:00:17,735 --> 00:00:20,000
+without searching through
+three separate books.
+
+11
+00:00:20,400 --> 00:00:21,705
+Try the live demo,
+
+12
+00:00:21,705 --> 00:00:22,560
+or reply SCHOOL.

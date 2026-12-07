@@ -1,5 +1,5 @@
 # Owner review
 
-Open the [V01 v03 keyframes](../campaigns/V01/infographics/v03/review/COREX_V01_v03_keyframes.pdf). The first page shows the sequence. The following pages let you compare feed and vertical frames. The final page shows the Status ending. Review the book-to-screen transition and the three software details. [Listen to the matching Voice A read](../campaigns/V01/infographics/v03/audio-guide/main-timing.mp3).
+Open the [vertical Reels video](../campaigns/V01/exports/v03/COREX_V01_v03_9x16.mp4) on your phone with sound. Check how the books give way to the real demo, how the voice and music sound together, and how long the closing demo address stays readable. The [feed video](../campaigns/V01/exports/v03/COREX_V01_v03_4x5.mp4) and [WhatsApp Status version](../campaigns/V01/exports/v03/COREX_V01_v03_status.mp4) have their own layouts or endings.
 
-Reply “Approve V01 v03 static keyframes” or identify a frame and the change you want. This is the static asset checkpoint. V02 is paused.
+Reply “Approve V01 v03 for publication” or give the placement, timestamp and change you want. [Download the review package](../campaigns/V01/exports/v03/COREX_V01_v03_delivery.zip).

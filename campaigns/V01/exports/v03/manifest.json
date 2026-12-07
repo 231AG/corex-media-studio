@@ -1,0 +1,272 @@
+{
+  "campaign": "V01",
+  "revision": "v03",
+  "gate": "D",
+  "owner_acceptance": "pending",
+  "duration_seconds": 26,
+  "settled_cta_seconds": 5.6,
+  "voice": {
+    "id": "af_heart",
+    "speed": 0.96,
+    "locale": "en-us",
+    "audition": "audition-A.mp3",
+    "choice": "A",
+    "engine": "Kokoro-82M v1.0 ONNX CPU",
+    "model_revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+    "pronunciation_overrides": {
+      "Corex": "kˈɔːɹɛks",
+      "WhatsApp": "wˈʌtsˌæp",
+      "SCHOOL": "skˈuːl"
+    },
+    "catalog_sha256": "1c85f9899cf4e0b385b3dc38ee88a0a14da1d381cccdc8ed15d8e685f209f08d",
+    "approval_message": "Let’s go with A",
+    "approval_utc": "2026-12-01T09:19:02.399838+00:00",
+    "license_provenance": "docs/VOICE_RIGHTS.md"
+  },
+  "approved_keyframes_sha256": "202017c1663441a1730daa84ef19369e51dd534ad74e1570f8d1193567488819",
+  "files": [
+    {
+      "path": "COREX_V01_v03_4x5.mp4",
+      "bytes": 2122475,
+      "sha256": "531ef33fb638e321e3d7d5326eb733946eaec2cb78e18668d7f3a5c97409f3c9",
+      "placement": "4x5",
+      "streams": {
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1350,
+          "pix_fmt": "yuv420p",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "avg_frame_rate": "30/1",
+          "duration": "26.000000",
+          "nb_frames": "780",
+          "start_time": "0.000000",
+          "profile": "High",
+          "bit_rate": "449733"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "duration": "26.000000",
+          "nb_frames": "1220",
+          "sample_rate": "48000",
+          "channel_layout": "stereo",
+          "channels": 2,
+          "start_time": "0.000000",
+          "profile": "LC",
+          "bit_rate": "193983"
+        }
+      },
+      "frames": 780,
+      "loudness_lufs": -15.1,
+      "true_peak_dbtp": -2.6,
+      "faststart": true,
+      "verified_decode": true
+    },
+    {
+      "path": "COREX_V01_v03_9x16.mp4",
+      "bytes": 2394225,
+      "sha256": "cf4f4bec510a7e5f5ebe76ef4d2e0cbe9b79b427279fa39894239d0f942d133c",
+      "placement": "9x16",
+      "streams": {
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "avg_frame_rate": "30/1",
+          "duration": "26.000000",
+          "nb_frames": "780",
+          "start_time": "0.000000",
+          "profile": "High",
+          "bit_rate": "533352"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "duration": "26.000000",
+          "nb_frames": "1220",
+          "sample_rate": "48000",
+          "channel_layout": "stereo",
+          "channels": 2,
+          "start_time": "0.000000",
+          "profile": "LC",
+          "bit_rate": "193983"
+        }
+      },
+      "frames": 780,
+      "loudness_lufs": -15.1,
+      "true_peak_dbtp": -2.6,
+      "faststart": true,
+      "verified_decode": true
+    },
+    {
+      "path": "COREX_V01_v03_status.mp4",
+      "bytes": 2390132,
+      "sha256": "874b737ef515978649aec6690a35572438b69b505ff11496c3966c4cab9c51ea",
+      "placement": "status",
+      "streams": {
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p",
+          "field_order": "progressive",
+          "r_frame_rate": "30/1",
+          "avg_frame_rate": "30/1",
+          "duration": "26.000000",
+          "nb_frames": "780",
+          "start_time": "0.000000",
+          "profile": "High",
+          "bit_rate": "532563"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "duration": "26.000000",
+          "nb_frames": "1220",
+          "sample_rate": "48000",
+          "channel_layout": "stereo",
+          "channels": 2,
+          "start_time": "0.000000",
+          "profile": "LC",
+          "bit_rate": "193513"
+        }
+      },
+      "frames": 780,
+      "loudness_lufs": -15.1,
+      "true_peak_dbtp": -2.5,
+      "faststart": true,
+      "verified_decode": true
+    },
+    {
+      "path": "COREX_V01_v03_cover_4x5.png",
+      "bytes": 1032436,
+      "sha256": "b1a3198ff1019c2db626149f949f4ca2f79f142e775d1c0f71995171158174a5",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "COREX_V01_v03_cover_9x16.png",
+      "bytes": 1477705,
+      "sha256": "980bc73f93775ba2d06b0ef6efe7a8b25109afb484990105f195a9d64536cb74",
+      "dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "path": "main.srt",
+      "bytes": 783,
+      "sha256": "06d4caa5ef45b4fbf18aac42c15cd204a707306bc6e26e70556767e65468a6f3"
+    },
+    {
+      "path": "status.srt",
+      "bytes": 769,
+      "sha256": "8621175757fe3a4772c9034390db4e50e35d146298c8aeda487288021ad2783b"
+    },
+    {
+      "path": "posting-captions.txt",
+      "bytes": 1272,
+      "sha256": "b4f308c98e558195adf3a18bab4cd2e5d6520b4c4ddbea1806a275d3af68144c"
+    },
+    {
+      "path": "voiceover-script.txt",
+      "bytes": 805,
+      "sha256": "e53bd0ea712af2bf99e9147fce39ccb804e484f0d56cdf28e9015f7bc897df53"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3576,
+      "sha256": "1c6a86c9bb9053c65c59aedebe8f5da3e551d1184068b769d49faf06fd0cfee4"
+    },
+    {
+      "path": "review/owner-review.md",
+      "bytes": 7539,
+      "sha256": "b2328f481576c9755af862b0f3ffe58d105d65c0218ecd091d9d5debdd164f21"
+    },
+    {
+      "path": "review/4x5-boundaries.jpg",
+      "bytes": 223536,
+      "sha256": "55f9483eaa7ef1a368989fa5abbd5bd5371438b87e56db16a5b75b1c6494143a"
+    },
+    {
+      "path": "review/4x5-measurements.json",
+      "bytes": 2073,
+      "sha256": "187b29ec613b5da702772345df685830d38b6467815ec21f5a282def9a63fe95"
+    },
+    {
+      "path": "review/4x5-phone.jpg",
+      "bytes": 278223,
+      "sha256": "ecd78823d42fe93dc076bb082e397e4bd14cc373bfe2a9612c3c69ea937c18ec"
+    },
+    {
+      "path": "review/4x5-seconds.jpg",
+      "bytes": 195278,
+      "sha256": "6826377cbfacc70077f546fe2fff3a034a90e9495be17bf5036ad477de12d6a2"
+    },
+    {
+      "path": "review/9x16-boundaries.jpg",
+      "bytes": 241644,
+      "sha256": "fc0ef6879680752d783105c7e113994c69fc867282356acc5629690a58125bc5"
+    },
+    {
+      "path": "review/9x16-measurements.json",
+      "bytes": 2074,
+      "sha256": "ddd00eb4357d3b8aa640bbc35c25e2f43de934b3310e7152ca0618c2dae126c9"
+    },
+    {
+      "path": "review/9x16-phone.jpg",
+      "bytes": 326348,
+      "sha256": "0b5015aa7e5881a9446c20a263b0398b2651a9ad56a78fc5ca24816805329ec6"
+    },
+    {
+      "path": "review/9x16-seconds.jpg",
+      "bytes": 214458,
+      "sha256": "c63a2a7d285e8c023940cfaa543fcc3994523cd1ac1f8bbcf7ff0d6e43d126a7"
+    },
+    {
+      "path": "review/encoded-speech-check.json",
+      "bytes": 1369,
+      "sha256": "0cee5ddbd26523ad02455656a3c8ec003d7c27db6f0af6037f6a0feb702de6c2"
+    },
+    {
+      "path": "review/status-boundaries.jpg",
+      "bytes": 241234,
+      "sha256": "bf286766c7ddac1f40c0b258251fe1f80875c8d92f997172b064fe4fa9ab5979"
+    },
+    {
+      "path": "review/status-measurements.json",
+      "bytes": 2066,
+      "sha256": "64a723c3905e310e633b3a9c390da43209abfea18dcad01f15ffedff7515718f"
+    },
+    {
+      "path": "review/status-phone.jpg",
+      "bytes": 325967,
+      "sha256": "1c507e5458180450a6baa6b538886d4d6d27b8e1312ed5022ebc981f5c36e75f"
+    },
+    {
+      "path": "review/status-seconds.jpg",
+      "bytes": 214078,
+      "sha256": "21be42b632fc323706ebe20042fbe354aaa45b75beae5735616b73be2b4bdf59"
+    },
+    {
+      "path": "review/v02-v03-comparison.jpg",
+      "bytes": 106458,
+      "sha256": "1fe51bee35cfe5ca1c0602d0aee402622eaa51f79adcc0d841363c511ea49ae2"
+    },
+    {
+      "path": "review/keyframes.pdf",
+      "bytes": 2999510,
+      "sha256": "d742fbc76b25f890f64e534e24834051cf743cd386da0877d2c9ff379fbfccd8"
+    }
+  ]
+}

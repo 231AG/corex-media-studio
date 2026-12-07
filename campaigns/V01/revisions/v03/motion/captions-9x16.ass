@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Speech,Inter,50,&H00373C12,&H00373C12,&H00F2F8FA,&H00F2F8FA,0,0,0,0,100,100,0,0,1,0.85,0,8,72,72,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.53,0:00:03.50,Speech,,0,0,0,,{\an8\pos(540,629)}A parent asks,
+Dialogue: 0,0:00:05.40,0:00:06.26,Speech,,0,0,0,,{\an8\pos(540,629)}With Corex,
+Dialogue: 0,0:00:06.26,0:00:09.00,Speech,,0,0,0,,{\an8\pos(540,629)}fees, attendance and grades\Nare in one system.
+Dialogue: 0,0:00:09.27,0:00:11.77,Speech,,0,0,0,,{\an8\pos(540,629)}You can explain which fees\Nare still due,
+Dialogue: 0,0:00:11.77,0:00:14.60,Speech,,0,0,0,,{\an8\pos(540,629)}check the class register\Nfor a particular day,
+Dialogue: 0,0:00:14.60,0:00:17.74,Speech,,0,0,0,,{\an8\pos(540,629)}and talk through progress\Nin a subject like English,
+Dialogue: 0,0:00:17.74,0:00:20.00,Speech,,0,0,0,,{\an8\pos(540,629)}without searching through\Nthree separate books.

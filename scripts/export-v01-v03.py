@@ -68,6 +68,10 @@ def main():
         arg.error("Use 4x5, 9x16 or status")
     os.chdir(ROOT)
     EXPORT.mkdir(parents=True, exist_ok=True)
+    # Fontconfig also caches system fallback faces used by libass.
+    font_cache = ROOT / ".cache" / "v03-fonts"
+    font_cache.mkdir(parents=True, exist_ok=True)
+    environment = {**os.environ, "XDG_CACHE_HOME": str(font_cache)}
     for placement in placements:
         ass = write_captions(placement)
         if options.captions_only:
@@ -83,7 +87,7 @@ def main():
                 "-vf",f"ass={ass.relative_to(ROOT)}:fontsdir=brand/fonts",
                 "-c:v","libx264","-preset","veryfast","-crf","17","-threads","3","-pix_fmt","yuv420p",
                 "-c:a","aac","-b:a","192k","-ar","48000","-ac","2","-movflags","+faststart",str(tmp)
-            ],check=True)
+            ],check=True,env=environment)
             os.replace(tmp,out)
         finally:
             tmp.unlink(missing_ok=True)

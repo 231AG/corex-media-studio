@@ -58,3 +58,6 @@ The studio submitted 19 full-resolution static frames covering feed, Reels and W
 
 **2026-12-06 · V01 v03 static keyframes approved · Gate B r01**  
 Owner replied “Looks great” directly to the static design approval question. Verified every file in manifest 202017c1663441a1730daa84ef19369e51dd534ad74e1570f8d1193567488819. Proceed to internal motion and audio under the v03 brief, section 11, using the reviewed timing guide and Voice A. Final publication approval is pending.
+
+**2026-12-07 · V01 v03 submitted for final owner review · Gate D**  
+The studio rendered and audited the feed, Reels and Status MP4s. The 26.00 s exports use Voice A and the approved static artwork, with the settled CTA visible for 5.60 s. Final manifest SHA-256 5a046983eebc26467ede189e2cb20acd0313429c1406be6113377a065fd11a51. Verified ZIP SHA-256 717040f9d6e1310c42de6fee56ee082bb59292a0845f6c9c86d028a644abfc19. The owner authorized a GitHub push. Publication approval for v03 is pending.

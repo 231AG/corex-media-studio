@@ -1,0 +1,19 @@
+{
+  "main": {
+    "encoded_file": "COREX_V01_v03_4x5.mp4",
+    "recognized_words": 65,
+    "normalized_subtitle_words_match": true,
+    "recognized_text": "Three record books. One school. A parent asks, how is my child doing this term? With Corex, fees, attendance and grades are in one system. You can explain which fees are still due. Check the class register for a particular day and talk through progress in a subject like English without searching through three separate books. Try the live demo or message school on WhatsApp."
+  },
+  "status": {
+    "encoded_file": "COREX_V01_v03_status.mp4",
+    "recognized_words": 63,
+    "normalized_subtitle_words_match": true,
+    "recognized_text": "Three record books. One school. A parent asks, how is my child doing this term? With Corex, fees, attendance and grades are in one system. You can explain which fees are still due, check the class register for a particular day, and talk through progress in a subject like English, without searching through three separate books. Try the live demo or reply school."
+  },
+  "decoded_stereo_audio_hashes": {
+    "4x5": "SHA256=dbf1bbcd26a9f2745d3d3b5d7ed5d96b075d64d7973d5698e18ae82e66146228",
+    "9x16": "SHA256=dbf1bbcd26a9f2745d3d3b5d7ed5d96b075d64d7973d5698e18ae82e66146228",
+    "status": "SHA256=3c4f3185f6bcd37e491ecad95c2b836d8750cd4d18f8e76c2d521ab1e4937237"
+  }
+}
