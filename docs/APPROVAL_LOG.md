@@ -61,3 +61,6 @@ Owner replied “Looks great” directly to the static design approval question.
 
 **2026-12-07 · V01 v03 submitted for final owner review · Gate D**  
 The studio rendered and audited the feed, Reels and Status MP4s. The 26.00 s exports use Voice A and the approved static artwork, with the settled CTA visible for 5.60 s. Final manifest SHA-256 5a046983eebc26467ede189e2cb20acd0313429c1406be6113377a065fd11a51. Verified ZIP SHA-256 717040f9d6e1310c42de6fee56ee082bb59292a0845f6c9c86d028a644abfc19. The owner authorized a GitHub push. Publication approval for v03 is pending.
+
+**2026-12-07 · Gate D approved · V01 v03**  
+Owner message: “I approved.” Approval recorded against reviewed manifest 5a046983eebc26467ede189e2cb20acd0313429c1406be6113377a065fd11a51. The publication ZIP contains the three approved videos, both covers and subtitle files, and platform captions. Verified archive SHA-256 05d38554f6f5dd3db64822185061dc1342f80578a6b28146fcfdca5789d09865. Publication itself is unconfirmed. V02 resumes at its existing Gate A review.

@@ -1,6 +1,6 @@
 # Corex Media Studio
 
-Start with the [current production state](docs/PRODUCTION_STATE.json) and the [V01 v03 review videos and posting guide](campaigns/V01/exports/v03/README.md). The earlier approved v02 package is in the [V01 delivery guide](campaigns/V01/HOW_TO_EXPORT_AND_POST.md). The V02 finance plan is paused during the school ad revision. The owner reviews one post and one gate at a time.
+Start with the [current production state](docs/PRODUCTION_STATE.json) and the [V01 v03 review videos and posting guide](campaigns/V01/exports/v03/README.md). The earlier approved v02 package is in the [V01 delivery guide](campaigns/V01/HOW_TO_EXPORT_AND_POST.md). V01 v03 is approved for publication. [Download its publication assets](campaigns/V01/exports/v03/COREX_V01_v03_publication_assets.zip). The [V02 finance plan](campaigns/V02/infographic-plan.md) is awaiting approval. The owner reviews one post and one gate at a time.
 
 ## Workspace
 

@@ -1,38 +1,27 @@
 {
-  "active_post": "V01",
-  "phase": "awaiting_final_owner_review",
-  "pending_gate": "D",
+  "active_post": "V02",
+  "phase": "awaiting_infographic_plan_approval",
+  "pending_gate": "A",
   "pending_artifact": {
-    "version": "v03",
-    "path": "campaigns/V01/exports/v03/manifest.json",
-    "sha256": "5a046983eebc26467ede189e2cb20acd0313429c1406be6113377a065fd11a51",
-    "delivery_package": "campaigns/V01/exports/v03/COREX_V01_v03_delivery.zip",
-    "package_sha256": "717040f9d6e1310c42de6fee56ee082bb59292a0845f6c9c86d028a644abfc19",
-    "audit": "campaigns/V01/revisions/v03/final-audit/owner-review.md"
+    "version": "v01",
+    "path": "campaigns/V02/infographic-plan.md",
+    "sha256": "beff20b568b2280b5580c0cd46266c17273f3213c831592136e62fc346607f94"
   },
-  "approved_artifact_version": "v03 Gate 2 r01",
-  "approved_artifact_hash": "202017c1663441a1730daa84ef19369e51dd534ad74e1570f8d1193567488819",
-  "approval_message": "Looks great",
-  "approval_date": "2026-12-06",
+  "approved_artifact_version": null,
+  "approved_artifact_hash": null,
+  "approval_message": null,
+  "approval_date": null,
   "kickoff_approval": {
     "date": "2026-11-30",
     "message": "Kickoff approved. Logo attached. Our team has 5 members. Use the brief’s colors and a natural English Voice. Keep additional spending at $0."
   },
   "outstanding": [
-    "Owner final review of V01 v03 for publication, including a phone listen-through."
+    "Owner approval for V02 infographic plan v01 (Gate A)"
   ],
-  "export_paths": [
-    "campaigns/V01/exports/v03/COREX_V01_v03_4x5.mp4",
-    "campaigns/V01/exports/v03/COREX_V01_v03_9x16.mp4",
-    "campaigns/V01/exports/v03/COREX_V01_v03_status.mp4"
-  ],
-  "approved_artifact_path": "campaigns/V01/infographics/v03/gate-b-manifest.json",
-  "approved_gate": "B",
-  "preview_paths": [
-    "campaigns/V01/exports/v03/COREX_V01_v03_4x5.mp4",
-    "campaigns/V01/exports/v03/COREX_V01_v03_9x16.mp4",
-    "campaigns/V01/exports/v03/COREX_V01_v03_status.mp4"
-  ],
+  "export_paths": [],
+  "approved_artifact_path": null,
+  "approved_gate": null,
+  "preview_paths": [],
   "narration_policy": "Automated commercially permitted AI voice by default. Manual voice recording only on explicit owner request.",
   "voice_selection": {
     "status": "approved",
@@ -53,32 +42,39 @@
       "status": "Approved",
       "publication_status": "unconfirmed",
       "approved_gate": "D",
-      "approved_artifact_version": "v02",
-      "approved_artifact_path": "campaigns/V01/qa/delivery-v02-manifest.json",
-      "approved_artifact_hash": "02d0a2f7ff71c8efaf29410415dc1b401b10c35a9178602d3512b4fdd0286622",
-      "approval_message": "Approve V01 for publication",
-      "approval_date": "2026-12-01",
+      "approved_artifact_version": "v03",
+      "approved_artifact_path": "campaigns/V01/exports/v03/manifest.json",
+      "approved_artifact_hash": "5a046983eebc26467ede189e2cb20acd0313429c1406be6113377a065fd11a51",
+      "approval_message": "I approved.",
+      "approval_date": "2026-12-07",
       "export_paths": [
-        "campaigns/V01/exports/v02/COREX_V01_v02_4x5.mp4",
-        "campaigns/V01/exports/v02/COREX_V01_v02_9x16.mp4",
-        "campaigns/V01/exports/v02/COREX_V01_v02_status.mp4"
+        "campaigns/V01/exports/v03/COREX_V01_v03_4x5.mp4",
+        "campaigns/V01/exports/v03/COREX_V01_v03_9x16.mp4",
+        "campaigns/V01/exports/v03/COREX_V01_v03_status.mp4"
       ],
-      "delivery_package": "campaigns/V01/exports/v02/COREX_V01_v02_delivery.zip"
-    }
-  },
-  "paused_posts": {
-    "V02": {
-      "phase": "awaiting_infographic_plan_approval",
-      "pending_gate": "A",
-      "pending_artifact": {
-        "version": "v01",
-        "path": "campaigns/V02/infographic-plan.md",
-        "sha256": "beff20b568b2280b5580c0cd46266c17273f3213c831592136e62fc346607f94"
+      "delivery_package": "campaigns/V01/exports/v03/COREX_V01_v03_publication_assets.zip",
+      "package_sha256": "05d38554f6f5dd3db64822185061dc1342f80578a6b28146fcfdca5789d09865",
+      "previous_approvals": {
+        "v02": {
+          "status": "Approved",
+          "publication_status": "unconfirmed",
+          "approved_gate": "D",
+          "approved_artifact_version": "v02",
+          "approved_artifact_path": "campaigns/V01/qa/delivery-v02-manifest.json",
+          "approved_artifact_hash": "02d0a2f7ff71c8efaf29410415dc1b401b10c35a9178602d3512b4fdd0286622",
+          "approval_message": "Approve V01 for publication",
+          "approval_date": "2026-12-01",
+          "export_paths": [
+            "campaigns/V01/exports/v02/COREX_V01_v02_4x5.mp4",
+            "campaigns/V01/exports/v02/COREX_V01_v02_9x16.mp4",
+            "campaigns/V01/exports/v02/COREX_V01_v02_status.mp4"
+          ],
+          "delivery_package": "campaigns/V01/exports/v02/COREX_V01_v02_delivery.zip"
+        }
       },
-      "outstanding": [
-        "Owner approval for V02 infographic plan v01 (Gate A)"
-      ]
+      "reference_production": true
     }
   },
-  "active_revision": "v03"
+  "paused_posts": {},
+  "active_revision": "v01"
 }
