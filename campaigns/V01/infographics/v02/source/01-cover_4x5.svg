@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="#FFFFFF" />
+<g id="headline">
+<text x="80" y="222" font-family="Inter, sans-serif" font-size="98" font-weight="650" letter-spacing="-3" fill="#064843">Three record books.</text>
+<text x="80" y="326" font-family="Inter, sans-serif" font-size="98" font-weight="650" letter-spacing="-3" fill="#064843">One school.</text>
+</g>
+<g id="fees-register">
+<rect x="84" y="643" width="261" height="505" rx="7" fill="#064843" />
+<rect x="90" y="642" width="252" height="501" rx="7" fill="#FFFFFF" />
+<path d="M97 1138h238m-232 4h226" fill="none" stroke="#B2C5BE" stroke-width="1.5" />
+<rect x="81" y="635" width="264" height="495" rx="7" fill="#064843" stroke="#064843" stroke-width="2"/>
+<path d="M96 635v494m4 0v-494" fill="none" stroke="#43817B" stroke-width="1.6" />
+<path d="M345 701h8q7 0 7 7v56q0 7 -7 7h-8Z" fill="#064843"/>
+<path d="M105 677h216" fill="none" stroke="#43817B" stroke-width="1.8" />
+<path d="M105 1085h216" fill="none" stroke="#43817B" stroke-width="1.8" />
+<path d="M114 799h202m-202 95h202" fill="none" stroke="#43817B" stroke-width="1.7" />
+<text x="112" y="860" font-family="Inter, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.8" fill="#FFFFFF">Fees</text>
+</g>
+<g id="attendance-register">
+<rect x="400" y="697" width="261" height="451" rx="7" fill="#064843" />
+<rect x="406" y="696" width="252" height="447" rx="7" fill="#FFFFFF" />
+<path d="M413 1138h238m-232 4h226" fill="none" stroke="#B2C5BE" stroke-width="1.5" />
+<rect x="397" y="689" width="264" height="441" rx="7" fill="#C9DDD8" stroke="#064843" stroke-width="2"/>
+<path d="M412 689v440m4 0v-440" fill="none" stroke="#A5C3BB" stroke-width="1.6" />
+<path d="M661 819h8q7 0 7 7v56q0 7 -7 7h-8Z" fill="#EF6C2F"/>
+<path d="M421 731h216" fill="none" stroke="#A5C3BB" stroke-width="1.8" />
+<path d="M421 1085h216" fill="none" stroke="#A5C3BB" stroke-width="1.8" />
+<path d="M430 853h202m-202 95h202" fill="none" stroke="#A5C3BB" stroke-width="1.7" />
+<text x="428" y="914" font-family="Inter, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.8" fill="#173532">Attendance</text>
+</g>
+<g id="grades-register">
+<rect x="716" y="670" width="261" height="478" rx="7" fill="#064843" />
+<rect x="722" y="669" width="252" height="474" rx="7" fill="#FFFFFF" />
+<path d="M729 1138h238m-232 4h226" fill="none" stroke="#B2C5BE" stroke-width="1.5" />
+<rect x="713" y="662" width="264" height="468" rx="7" fill="#F6F9F8" stroke="#064843" stroke-width="2"/>
+<path d="M728 662v467m4 0v-467" fill="none" stroke="#CFDDD9" stroke-width="1.6" />
+<path d="M977 856h8q7 0 7 7v56q0 7 -7 7h-8Z" fill="#74958E"/>
+<path d="M737 704h216" fill="none" stroke="#CFDDD9" stroke-width="1.8" />
+<path d="M737 1085h216" fill="none" stroke="#CFDDD9" stroke-width="1.8" />
+<path d="M746 826h202m-202 95h202" fill="none" stroke="#CFDDD9" stroke-width="1.7" />
+<text x="744" y="887" font-family="Inter, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.8" fill="#173532">Grades</text>
+</g>
+</svg>

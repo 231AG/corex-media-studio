@@ -1,0 +1,176 @@
+{
+  "music": {
+    "LUFS": -36.01,
+    "dBTP": -22.04,
+    "LRA_LU": 9.2
+  },
+  "effects": {
+    "LUFS": -43.45,
+    "dBTP": -27.48,
+    "LRA_LU": 5.4
+  },
+  "variants": {
+    "main": {
+      "guide": {
+        "LUFS": -16.29,
+        "dBTP": -6.57,
+        "LRA_LU": 3.7
+      },
+      "mix": {
+        "LUFS": -15.25,
+        "dBTP": -5.21,
+        "LRA_LU": 3.6
+      },
+      "bus_gain_db": 1.01,
+      "cues": [
+        {
+          "start": 0,
+          "speech_end": 1.256,
+          "caption_end": 1.55,
+          "text": "Three record books."
+        },
+        {
+          "start": 1.55,
+          "speech_end": 2.583,
+          "caption_end": 2.85,
+          "text": "One school."
+        },
+        {
+          "start": 3.1,
+          "speech_end": 4.264,
+          "caption_end": 4.35,
+          "text": "A parent asks,"
+        },
+        {
+          "start": 4.35,
+          "speech_end": 6.898,
+          "caption_end": 7.45,
+          "text": "How is my child doing this term?"
+        },
+        {
+          "start": 7.55,
+          "speech_end": 9.785,
+          "caption_end": 10.15,
+          "text": "You open one book for fees,"
+        },
+        {
+          "start": 10.2,
+          "speech_end": 11.776,
+          "caption_end": 12.55,
+          "text": "another for attendance,"
+        },
+        {
+          "start": 12.6,
+          "speech_end": 14.233,
+          "caption_end": 14.95,
+          "text": "and a third for grades."
+        },
+        {
+          "start": 15.35,
+          "speech_end": 17.836,
+          "caption_end": 18.35,
+          "text": "In the Corex High School demo,"
+        },
+        {
+          "start": 18.35,
+          "speech_end": 20.368,
+          "caption_end": 21.35,
+          "text": "you can explore all three."
+        },
+        {
+          "start": 23.15,
+          "speech_end": 24.193,
+          "caption_end": 24.8,
+          "text": "Want to try it?"
+        },
+        {
+          "start": 24.9,
+          "speech_end": 27.042,
+          "caption_end": 27.8,
+          "text": "Message SCHOOL on WhatsApp."
+        }
+      ]
+    },
+    "status": {
+      "guide": {
+        "LUFS": -16.29,
+        "dBTP": -6.54,
+        "LRA_LU": 3.7
+      },
+      "mix": {
+        "LUFS": -15.25,
+        "dBTP": -5.19,
+        "LRA_LU": 3.7
+      },
+      "bus_gain_db": 1.0,
+      "cues": [
+        {
+          "start": 0,
+          "speech_end": 1.256,
+          "caption_end": 1.55,
+          "text": "Three record books."
+        },
+        {
+          "start": 1.55,
+          "speech_end": 2.583,
+          "caption_end": 2.85,
+          "text": "One school."
+        },
+        {
+          "start": 3.1,
+          "speech_end": 4.264,
+          "caption_end": 4.35,
+          "text": "A parent asks,"
+        },
+        {
+          "start": 4.35,
+          "speech_end": 6.898,
+          "caption_end": 7.45,
+          "text": "How is my child doing this term?"
+        },
+        {
+          "start": 7.55,
+          "speech_end": 9.785,
+          "caption_end": 10.15,
+          "text": "You open one book for fees,"
+        },
+        {
+          "start": 10.2,
+          "speech_end": 11.776,
+          "caption_end": 12.55,
+          "text": "another for attendance,"
+        },
+        {
+          "start": 12.6,
+          "speech_end": 14.233,
+          "caption_end": 14.95,
+          "text": "and a third for grades."
+        },
+        {
+          "start": 15.35,
+          "speech_end": 17.836,
+          "caption_end": 18.35,
+          "text": "In the Corex High School demo,"
+        },
+        {
+          "start": 18.35,
+          "speech_end": 20.368,
+          "caption_end": 21.35,
+          "text": "you can explore all three."
+        },
+        {
+          "start": 23.15,
+          "speech_end": 24.193,
+          "caption_end": 24.8,
+          "text": "Want to try it?"
+        },
+        {
+          "start": 24.9,
+          "speech_end": 26.207,
+          "caption_end": 26.7,
+          "text": "Reply SCHOOL."
+        }
+      ]
+    }
+  }
+}

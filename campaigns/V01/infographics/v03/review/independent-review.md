@@ -1,0 +1,14 @@
+# V01 v03 · Independent static review
+
+Reviewed on 2 December 2026. Compared the rendered PNGs with the owner’s original five-panel reference, including the different book orientations for feed and vertical. Examined at a 360 px viewing width, corresponding to 360 × 450 px for feed and 360 × 640 px for Reels and Status.
+
+| Frames | Phone-size finding |
+|---|---|
+| 01–02 · Opening | The three book spines read “Fees”, “Attendance” and “Grades”. The 4:5 arrangement stands the books upright and the vertical variation stacks them. The deep teal, sage and cream, binding details, orange reveal and warm desk carry through from the reference. In the revised frames, the contact shadows follow each cover’s base and ground the stack on the desk. “One school.” is legible on the colored strip. |
+| 03 · Parent question | The question and lower support text remain clear. “Tuition”, “Present” and “English” give the fanned record cards readable content. The center card correctly emphasizes Attendance. |
+| 04–05 · Transformation and laptop | The paper has ruled lines and an orange edge; the succeeding frame shows the real attendance interface in the same laptop on the same desk. On the first export, the angled paper obscured the genuine Attendance heading and the remaining controls were too small to read. In the second export the genuine Attendance heading remains visible to the left of the paper. “Paper register → High School demo” identifies the transformation, and a softened shadow grounds the laptop. The full-laptop view introduces the product before the enlarged views. |
+| 06–07 · Fees and attendance | The enlarged Fees source shows two open invoices and L$3,000.00 due. The attendance source shows Grade 7 A, the date selector and Open register. The source credits, headings and selected values read on a 360 px screen. |
+| 08 · English grade book | The initial screenshot clipped its semester-average heading. The new authenticated capture preserves the full “Semester average so far” heading and anonymous 87.00 and 73.00 values. Checked the final 4:5 and 9:16 exports side by side at 360 px. All three lines are legible and no student identifier appears. |
+| 09 · Closing invitation | Official logo, headline, domain, number and secondary keyword are visible on all three end cards. The domain and orange invitation take precedence. The Status CTA says “Reply SCHOOL on WhatsApp.” The full number is +231 770 021 026. |
+
+The 19 distinct stills, including the WhatsApp end-card variation, are ready for owner review. The separate Status sequence reuses the vertical story frames. Source comparisons used the supplied contact sheet and the exported PNGs. Scope is static mobile presentation. Narration synchronization, the final four-second settled CTA and actual platform overlays require motion review.

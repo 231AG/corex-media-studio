@@ -1,0 +1,31 @@
+{
+  "asset": "laptop.png",
+  "canvas": [
+    1800,
+    1200
+  ],
+  "screen_corners_top_left_clockwise": [
+    [
+      285,
+      91
+    ],
+    [
+      1515,
+      91
+    ],
+    [
+      1510,
+      870
+    ],
+    [
+      290,
+      870
+    ]
+  ],
+  "desk_canvas": [
+    1920,
+    1920
+  ],
+  "desk_horizon_y": 1280,
+  "origin": "Top left. Coordinates are pixels at source resolution."
+}

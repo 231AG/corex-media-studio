@@ -1,0 +1,33 @@
+{
+  "post": "V01",
+  "video_revision": "v03",
+  "gate": "A",
+  "plan_revision": "r02",
+  "previous_plan": {
+    "version": "v03",
+    "path": "campaigns/V01/revisions/v03/gate-1-manifest.json",
+    "sha256": "3dee01915f375b388e4136224fbb93cfd6454884544954db5bc73956a48d0fe7",
+    "plan": "campaigns/V01/revisions/v03/creative-plan.md",
+    "owner_review": "campaigns/V01/revisions/v03/V01-v03-creative-review.pdf"
+  },
+  "files": [
+    {
+      "role": "plan",
+      "path": "campaigns/V01/revisions/v03/gate-1-r02/infographic-plan.md",
+      "sha256": "a37d73ee725c7e0e23677c0965bbe60bbccae98fb5e2ab86aac73f3a7c1c5433",
+      "bytes": 4706
+    },
+    {
+      "role": "owner_review",
+      "path": "campaigns/V01/revisions/v03/gate-1-r02/V01-v03-owner-infographic-plan.pdf",
+      "sha256": "a6114b6cbeb0463e80ab7a97dfba218ec8b613e2d4375c4fcbc86bd7464bbc68",
+      "bytes": 418858
+    },
+    {
+      "role": "source",
+      "path": "campaigns/V01/revisions/v03/gate-1-r02/owner-infographics.jpg",
+      "sha256": "4ccae08312b15432d8d695d76d94615a5fa0d47eab575cb90713d7082581b450",
+      "bytes": 346411
+    }
+  ]
+}

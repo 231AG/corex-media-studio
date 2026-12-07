@@ -1,0 +1,193 @@
+{
+  "campaign": "V01",
+  "video_revision": "v03",
+  "purpose": "Static keyframe timing guide. Provisional visual timing at 30 fps. The audition files contain narration only.",
+  "voice_profile": "brand/voice/active.json",
+  "voice_id": "af_heart",
+  "speed": 0.96,
+  "picture_duration_s": 26,
+  "visual_cues": [
+    {
+      "from_frame": 0,
+      "from_s": 0,
+      "scene": "Three record books"
+    },
+    {
+      "from_frame": 46,
+      "from_s": 1.533,
+      "scene": "One school"
+    },
+    {
+      "from_frame": 76,
+      "from_s": 2.533,
+      "scene": "Parent question"
+    },
+    {
+      "from_frame": 162,
+      "from_s": 5.4,
+      "scene": "Paper-to-screen transition"
+    },
+    {
+      "from_frame": 188,
+      "from_s": 6.267,
+      "scene": "Laptop reveal"
+    },
+    {
+      "from_frame": 278,
+      "from_s": 9.267,
+      "scene": "Enlarged Fees"
+    },
+    {
+      "from_frame": 353,
+      "from_s": 11.767,
+      "scene": "Enlarged Attendance"
+    },
+    {
+      "from_frame": 438,
+      "from_s": 14.6,
+      "scene": "Enlarged Grades"
+    },
+    {
+      "from_frame": 600,
+      "from_s": 20.0,
+      "scene": "CTA entrance"
+    },
+    {
+      "from_frame": 612,
+      "from_s": 20.4,
+      "scene": "CTA fully settled through frame 779"
+    }
+  ],
+  "voice_variants": {
+    "main": {
+      "last_phrase_end_s": 23.39,
+      "cues": [
+        {
+          "text": "Three record books.",
+          "from_s": 0.08,
+          "to_s": 1.542
+        },
+        {
+          "text": "One school.",
+          "from_s": 1.542,
+          "to_s": 2.53
+        },
+        {
+          "text": "A parent asks,",
+          "from_s": 2.53,
+          "to_s": 3.505
+        },
+        {
+          "text": "how is my child doing this term?",
+          "from_s": 3.505,
+          "to_s": 5.13
+        },
+        {
+          "text": "With Corex,",
+          "from_s": 5.4,
+          "to_s": 6.262
+        },
+        {
+          "text": "fees, attendance and grades are in one system.",
+          "from_s": 6.262,
+          "to_s": 9.0
+        },
+        {
+          "text": "You can explain which fees are still due,",
+          "from_s": 9.27,
+          "to_s": 11.772
+        },
+        {
+          "text": "check the class register for a particular day,",
+          "from_s": 11.772,
+          "to_s": 14.598
+        },
+        {
+          "text": "and talk through progress in a subject like English,",
+          "from_s": 14.598,
+          "to_s": 17.735
+        },
+        {
+          "text": "without searching through three separate books.",
+          "from_s": 17.735,
+          "to_s": 20.0
+        },
+        {
+          "text": "Try the live demo,",
+          "from_s": 20.4,
+          "to_s": 21.795
+        },
+        {
+          "text": "or message SCHOOL on WhatsApp.",
+          "from_s": 21.795,
+          "to_s": 23.39
+        }
+      ]
+    },
+    "status": {
+      "last_phrase_end_s": 22.56,
+      "cues": [
+        {
+          "text": "Three record books.",
+          "from_s": 0.08,
+          "to_s": 1.542
+        },
+        {
+          "text": "One school.",
+          "from_s": 1.542,
+          "to_s": 2.53
+        },
+        {
+          "text": "A parent asks,",
+          "from_s": 2.53,
+          "to_s": 3.505
+        },
+        {
+          "text": "how is my child doing this term?",
+          "from_s": 3.505,
+          "to_s": 5.13
+        },
+        {
+          "text": "With Corex,",
+          "from_s": 5.4,
+          "to_s": 6.262
+        },
+        {
+          "text": "fees, attendance and grades are in one system.",
+          "from_s": 6.262,
+          "to_s": 9.0
+        },
+        {
+          "text": "You can explain which fees are still due,",
+          "from_s": 9.27,
+          "to_s": 11.772
+        },
+        {
+          "text": "check the class register for a particular day,",
+          "from_s": 11.772,
+          "to_s": 14.598
+        },
+        {
+          "text": "and talk through progress in a subject like English,",
+          "from_s": 14.598,
+          "to_s": 17.735
+        },
+        {
+          "text": "without searching through three separate books.",
+          "from_s": 17.735,
+          "to_s": 20.0
+        },
+        {
+          "text": "Try the live demo,",
+          "from_s": 20.4,
+          "to_s": 21.705
+        },
+        {
+          "text": "or reply SCHOOL.",
+          "from_s": 21.705,
+          "to_s": 22.56
+        }
+      ]
+    }
+  }
+}

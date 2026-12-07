@@ -1,0 +1,130 @@
+{
+  "main": {
+    "all_srt_words_recognized": 65,
+    "source_cue_count": 12,
+    "quiet_intervals_below_minus_40_dbfs_at_least_250ms": {
+      "main": [
+        {
+          "end_s": 9.285,
+          "duration_s": 0.305
+        },
+        {
+          "end_s": 17.722,
+          "duration_s": 0.284
+        },
+        {
+          "end_s": 20.414,
+          "duration_s": 0.278
+        },
+        {
+          "end_s": 26.0,
+          "duration_s": 0.422
+        }
+      ],
+      "voice-main": [
+        {
+          "end_s": 1.509,
+          "duration_s": 0.356
+        },
+        {
+          "end_s": 2.513,
+          "duration_s": 0.366
+        },
+        {
+          "end_s": 5.428,
+          "duration_s": 0.33
+        },
+        {
+          "end_s": 6.971,
+          "duration_s": 0.302
+        },
+        {
+          "end_s": 9.295,
+          "duration_s": 0.314
+        },
+        {
+          "end_s": 11.753,
+          "duration_s": 0.405
+        },
+        {
+          "end_s": 17.722,
+          "duration_s": 0.429
+        },
+        {
+          "end_s": 20.423,
+          "duration_s": 0.455
+        },
+        {
+          "end_s": 21.779,
+          "duration_s": 0.291
+        },
+        {
+          "end_s": 26.0,
+          "duration_s": 2.65
+        }
+      ]
+    }
+  },
+  "status": {
+    "all_srt_words_recognized": 63,
+    "source_cue_count": 12,
+    "quiet_intervals_below_minus_40_dbfs_at_least_250ms": {
+      "status": [
+        {
+          "end_s": 9.285,
+          "duration_s": 0.299
+        },
+        {
+          "end_s": 17.722,
+          "duration_s": 0.284
+        },
+        {
+          "end_s": 20.415,
+          "duration_s": 0.278
+        },
+        {
+          "end_s": 26.0,
+          "duration_s": 0.422
+        }
+      ],
+      "voice-status": [
+        {
+          "end_s": 1.509,
+          "duration_s": 0.356
+        },
+        {
+          "end_s": 2.513,
+          "duration_s": 0.366
+        },
+        {
+          "end_s": 5.428,
+          "duration_s": 0.33
+        },
+        {
+          "end_s": 6.971,
+          "duration_s": 0.302
+        },
+        {
+          "end_s": 9.295,
+          "duration_s": 0.314
+        },
+        {
+          "end_s": 11.753,
+          "duration_s": 0.405
+        },
+        {
+          "end_s": 17.722,
+          "duration_s": 0.429
+        },
+        {
+          "end_s": 20.429,
+          "duration_s": 0.461
+        },
+        {
+          "end_s": 26.0,
+          "duration_s": 3.466
+        }
+      ]
+    }
+  }
+}

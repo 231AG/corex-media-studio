@@ -1,0 +1,71 @@
+[
+  {
+    "path": "campaigns/V01/previews/motion-ai-v01/COREX_V01_AI_preview_v01_4x5.mp4",
+    "duration": 30.0,
+    "lufs": -15.23,
+    "true_peak": -1.86,
+    "max_internal_gap": 2.301,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 576,
+        "height": 720,
+        "nb_frames": "900",
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "nb_frames": "1408",
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  },
+  {
+    "path": "campaigns/V01/previews/motion-ai-v01/COREX_V01_AI_preview_v01_9x16.mp4",
+    "duration": 30.0,
+    "lufs": -15.23,
+    "true_peak": -1.86,
+    "max_internal_gap": 2.301,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 576,
+        "height": 1024,
+        "nb_frames": "900",
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "nb_frames": "1408",
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  },
+  {
+    "path": "campaigns/V01/previews/motion-ai-v01/COREX_V01_AI_preview_v01_status.mp4",
+    "duration": 30.0,
+    "lufs": -15.24,
+    "true_peak": -1.87,
+    "max_internal_gap": 2.301,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 576,
+        "height": 1024,
+        "nb_frames": "900",
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "nb_frames": "1408",
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  }
+]

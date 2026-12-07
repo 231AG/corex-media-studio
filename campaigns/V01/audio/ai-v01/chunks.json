@@ -1,0 +1,102 @@
+{
+  "choice": "A",
+  "profile": {
+    "id": "af_heart",
+    "speed": 0.96,
+    "locale": "en-us",
+    "audition": "audition-A.mp3"
+  },
+  "sample_rate_hz": 24000,
+  "chunks": [
+    {
+      "text": "Three record books.",
+      "phones": "θɹˈiː ɹˈɛkɚd bˈʊks.",
+      "start_sample": 0,
+      "end_sample": 39300,
+      "file": "01.wav"
+    },
+    {
+      "text": "One school.",
+      "phones": "wˈʌn skˈuːl.",
+      "start_sample": 39300,
+      "end_sample": 65400,
+      "file": "02.wav"
+    },
+    {
+      "text": "A parent asks,",
+      "phones": "ɐ pˈɛɹənt ˈæsks,",
+      "start_sample": 0,
+      "end_sample": 34800,
+      "file": "03.wav"
+    },
+    {
+      "text": "how is my child doing this term?",
+      "phones": "hˌaʊ ɪz maɪ tʃˈaɪld dˌuːɪŋ ðɪs tˈɜːm?",
+      "start_sample": 34800,
+      "end_sample": 85200,
+      "file": "04.wav"
+    },
+    {
+      "text": "You open one book for fees,",
+      "phones": "juː ˈoʊpən wˈʌn bˈʊk fɔːɹ fˈiːz,",
+      "start_sample": 0,
+      "end_sample": 52500,
+      "noun": "fees",
+      "noun_offset_s": 1.475,
+      "file": "05.wav"
+    },
+    {
+      "text": "another for attendance,",
+      "phones": "ɐnˈʌðɚ fɔːɹ ɐtˈɛndəns,",
+      "start_sample": 52500,
+      "end_sample": 82800,
+      "noun": "attendance",
+      "noun_offset_s": 0.5375,
+      "file": "06.wav"
+    },
+    {
+      "text": "and a third for grades.",
+      "phones": "ænd ɐ θˈɜːd fɔːɹ ɡɹˈeɪdz.",
+      "start_sample": 82800,
+      "end_sample": 124200,
+      "noun": "grades",
+      "noun_offset_s": 0.775,
+      "file": "07.wav"
+    },
+    {
+      "text": "In the Corex High School demo,",
+      "phones": "ɪnðə kˈɔːɹɛks hˈaɪ skˈuːl dˈɛmoʊ,",
+      "start_sample": 0,
+      "end_sample": 51000,
+      "file": "08.wav"
+    },
+    {
+      "text": "you can explore all three.",
+      "phones": "juː kæn ɛksplˈɔːɹ ˈɔːl θɹˈiː.",
+      "start_sample": 51000,
+      "end_sample": 93600,
+      "file": "09.wav"
+    },
+    {
+      "text": "Want to try it?",
+      "phones": "wˈɔnt tə tɹˈaɪ ɪt?",
+      "start_sample": 0,
+      "end_sample": 32700,
+      "file": "10.wav"
+    },
+    {
+      "text": "Message SCHOOL on WhatsApp.",
+      "phones": "mˈɛsɪdʒ skˈuːl ˈɔn wˈʌtsˌæp.",
+      "start_sample": 32700,
+      "end_sample": 77400,
+      "file": "11-main.wav"
+    },
+    {
+      "text": "Reply SCHOOL.",
+      "phones": "ɹᵻplˈaɪ skˈuːl.",
+      "start_sample": 30600,
+      "end_sample": 59400,
+      "file": "11-status.wav"
+    }
+  ]
+}

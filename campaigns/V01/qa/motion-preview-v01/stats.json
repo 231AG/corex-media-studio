@@ -1,0 +1,35 @@
+{
+  "9x16": {
+    "seconds": "30.000000",
+    "bytes": 906182,
+    "dimensions": [
+      576,
+      1024
+    ],
+    "frames": 900,
+    "integrated_LUFS": "-15.27",
+    "true_peak_dBTP": "-5.28"
+  },
+  "4x5": {
+    "seconds": "30.000000",
+    "bytes": 910065,
+    "dimensions": [
+      576,
+      720
+    ],
+    "frames": 900,
+    "integrated_LUFS": "-15.27",
+    "true_peak_dBTP": "-5.28"
+  },
+  "status": {
+    "seconds": "30.000000",
+    "bytes": 898804,
+    "dimensions": [
+      576,
+      1024
+    ],
+    "frames": 900,
+    "integrated_LUFS": "-15.27",
+    "true_peak_dBTP": "-5.25"
+  }
+}

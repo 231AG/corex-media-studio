@@ -1,0 +1,129 @@
+{
+  "post": "V01",
+  "checked_utc": "2026-11-30T03:32:57+00:00",
+  "method": "Official homepage to School Management; isolated Chromium desktop, Playwright, verified HTTPS, then the published High School admin login. Only navigation and page headings inspected after sign-in. No records submitted or modified.",
+  "sources": [
+    {
+      "url": "https://www.corexlr.com/",
+      "observed": "Official public homepage."
+    },
+    {
+      "url": "https://www.corexlr.com/software/school",
+      "observed": "Lists Attendance, Grades and results, and Fees. Links to the public High School sample-data admin demo. Gallery hero is labeled a College registrar dashboard."
+    },
+    {
+      "url": "https://demo-school.corexlr.com/login?role=admin",
+      "observed": "Official role link provided prefilled public sample access. Sign-in opened admin dashboard."
+    },
+    {
+      "url": "https://demo-school.corexlr.com/",
+      "observed": "Sidebar links for Attendance, Grades and Fees visible under the same administrator session."
+    },
+    {
+      "url": "https://demo-school.corexlr.com/attendance",
+      "observed": "Read-only visit confirmed Attendance heading. No edit or end-to-end operation tested."
+    },
+    {
+      "url": "https://demo-school.corexlr.com/grades",
+      "observed": "Read-only visit confirmed Grades heading. No edit or end-to-end operation tested."
+    },
+    {
+      "url": "https://demo-school.corexlr.com/fees",
+      "observed": "Read-only visit confirmed Fees heading. No edit or end-to-end operation tested."
+    }
+  ],
+  "cta": {
+    "number": "+231 770 021 026",
+    "destination": "https://wa.me/231770021026",
+    "source": "https://www.corexlr.com/software/school",
+    "status": "public_footer_link_verified",
+    "keyword": "SCHOOL",
+    "keyword_source": "Active V01 brief and workbook",
+    "keyword_status": "proposed campaign keyword; routing or automated reply untested"
+  },
+  "claims": [
+    {
+      "copy": "Explore the Corex High School demo.",
+      "status": "verified_admin_sample_access"
+    },
+    {
+      "copy": "Fees, attendance and grades are accessible in the High School admin demo.",
+      "status": "verified_navigation_and_module_headings"
+    },
+    {
+      "copy": "Detailed operations on each product module",
+      "status": "website_listed_not_tested"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/screenshots/raw/V01_highschool_admin_navigation.png",
+      "type": "actual_demo",
+      "url": "https://demo-school.corexlr.com/",
+      "utc": "2026-11-30T03:32:03+00:00",
+      "role": "High School administrator, public sample demo",
+      "viewport_css_px": [
+        1440,
+        900
+      ],
+      "device_scale": 2,
+      "image_px": [
+        432,
+        352
+      ],
+      "sha256": "30738ee047442d1f62eef39108ac5de7d1b551234c81bf3a5601d32b6429acad",
+      "observed": "Attendance, Grades, MONEY, Fees; crop from x=12, y=401 to x=228, y=577.5 CSS px.",
+      "redactions": "None needed after clipping to navigation. Visually checked for identifiers.",
+      "permission": "Owner-requested Corex first-party source review; publication subject to approval.",
+      "claim_status": "observed"
+    },
+    {
+      "file": "assets/screenshots/raw/V01_school_site_heading.png",
+      "type": "website_preview",
+      "url": "https://www.corexlr.com/software/school",
+      "utc": "2026-11-30T03:30:45+00:00",
+      "role": "Public visitor",
+      "viewport_css_px": [
+        1440,
+        900
+      ],
+      "device_scale": 2,
+      "image_px": [
+        1056,
+        248
+      ],
+      "sha256": "05f8a232480a1789b618dad3bbd5c68908eb904b14de72c0c916fe7d26f26938",
+      "observed": "School Management page heading",
+      "redactions": "None needed; heading only.",
+      "permission": "Owner-requested Corex first-party website review; use as site preview only.",
+      "claim_status": "observed"
+    },
+    {
+      "file": "brand/Corex-Digital-Solutions-owner-original.jpg",
+      "type": "owner_brand_asset",
+      "url": null,
+      "utc": "2026-11-30T03:29:09+00:00",
+      "role": "Owner-supplied",
+      "viewport_css_px": null,
+      "device_scale": null,
+      "image_px": [
+        828,
+        775
+      ],
+      "sha256": "fd7bccb595ccd9cccea218128fd306d1735f0a1c2dcbc682eb65e90bb2cc2a8e",
+      "observed": "Corex logo",
+      "redactions": "None.",
+      "permission": "Owner supplied for campaign brand use.",
+      "claim_status": "observed"
+    }
+  ],
+  "brand": {
+    "stylesheet": "https://www.corexlr.com/_next/static/immutable/chunks/1fv9mp6khdo__.css",
+    "primary": "#0B6A67",
+    "primary_dark": "#064644",
+    "accent": "#FF5A12",
+    "ink": "#0F1F1E",
+    "heading": "Plus Jakarta Sans, Inter fallback",
+    "decision": "Owner approved the brief palette at kickoff on 2026-11-30."
+  }
+}

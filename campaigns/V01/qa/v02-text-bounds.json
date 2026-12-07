@@ -1,0 +1,412 @@
+{
+  "01-cover_9x16": [
+    {
+      "text": "Three record books.",
+      "x": 120,
+      "y": 305,
+      "right": 886.84375,
+      "bottom": 414
+    },
+    {
+      "text": "One school.",
+      "x": 120,
+      "y": 409,
+      "right": 570.75,
+      "bottom": 518
+    },
+    {
+      "text": "Fees",
+      "x": 185,
+      "y": 834,
+      "right": 294.9179992675781,
+      "bottom": 899
+    },
+    {
+      "text": "Attendance",
+      "x": 185,
+      "y": 1044,
+      "right": 447.7568359375,
+      "bottom": 1109
+    },
+    {
+      "text": "Grades",
+      "x": 185,
+      "y": 1254,
+      "right": 349.59381103515625,
+      "bottom": 1319
+    }
+  ],
+  "02-question_9x16": [
+    {
+      "text": "How is my child",
+      "x": 120,
+      "y": 297,
+      "right": 770.53125,
+      "bottom": 416
+    },
+    {
+      "text": "doing this term?",
+      "x": 120,
+      "y": 404,
+      "right": 799.640625,
+      "bottom": 523
+    },
+    {
+      "text": "Fee item",
+      "x": 170,
+      "y": 791,
+      "right": 296.375,
+      "bottom": 831
+    },
+    {
+      "text": "Tuition",
+      "x": 170,
+      "y": 836,
+      "right": 302.65625,
+      "bottom": 892
+    },
+    {
+      "text": "Fees in",
+      "x": 550,
+      "y": 799,
+      "right": 675.65625,
+      "bottom": 851
+    },
+    {
+      "text": "one book.",
+      "x": 550,
+      "y": 853,
+      "right": 724.34375,
+      "bottom": 905
+    },
+    {
+      "text": "Roll call",
+      "x": 170,
+      "y": 1009,
+      "right": 280.90625,
+      "bottom": 1049
+    },
+    {
+      "text": "Present",
+      "x": 170,
+      "y": 1054,
+      "right": 323.83319091796875,
+      "bottom": 1110
+    },
+    {
+      "text": "Attendance",
+      "x": 550,
+      "y": 1017,
+      "right": 756.955810546875,
+      "bottom": 1069
+    },
+    {
+      "text": "in another.",
+      "x": 550,
+      "y": 1071,
+      "right": 732.953125,
+      "bottom": 1123
+    },
+    {
+      "text": "Subject",
+      "x": 170,
+      "y": 1227,
+      "right": 281.98193359375,
+      "bottom": 1267
+    },
+    {
+      "text": "English",
+      "x": 170,
+      "y": 1272,
+      "right": 313.484375,
+      "bottom": 1328
+    },
+    {
+      "text": "Grades in",
+      "x": 550,
+      "y": 1235,
+      "right": 718.8125,
+      "bottom": 1287
+    },
+    {
+      "text": "a third.",
+      "x": 550,
+      "y": 1289,
+      "right": 668.578125,
+      "bottom": 1341
+    }
+  ],
+  "03-demo_9x16": [
+    {
+      "text": "Explore the Corex",
+      "x": 120,
+      "y": 305,
+      "right": 834.82568359375,
+      "bottom": 419
+    },
+    {
+      "text": "High School demo.",
+      "x": 120,
+      "y": 409,
+      "right": 874.890625,
+      "bottom": 523
+    },
+    {
+      "text": "High School demo · Admin view",
+      "x": 203,
+      "y": 1330,
+      "right": 749.7257080078125,
+      "bottom": 1381
+    }
+  ],
+  "04-action_9x16": [
+    {
+      "text": "Want to try",
+      "x": 120,
+      "y": 297,
+      "right": 607.2486572265625,
+      "bottom": 421
+    },
+    {
+      "text": "the demo?",
+      "x": 120,
+      "y": 407,
+      "right": 590.453125,
+      "bottom": 531
+    },
+    {
+      "text": "Message SCHOOL on WhatsApp.",
+      "x": 120,
+      "y": 829,
+      "right": 836.5462036132812,
+      "bottom": 890
+    },
+    {
+      "text": "+231 770 021 026",
+      "x": 120,
+      "y": 918,
+      "right": 727.90625,
+      "bottom": 1010
+    }
+  ],
+  "04-action-status_9x16": [
+    {
+      "text": "Want to try",
+      "x": 120,
+      "y": 297,
+      "right": 607.2486572265625,
+      "bottom": 421
+    },
+    {
+      "text": "the demo?",
+      "x": 120,
+      "y": 407,
+      "right": 590.453125,
+      "bottom": 531
+    },
+    {
+      "text": "Reply SCHOOL.",
+      "x": 120,
+      "y": 829,
+      "right": 460.34375,
+      "bottom": 890
+    },
+    {
+      "text": "+231 770 021 026",
+      "x": 120,
+      "y": 918,
+      "right": 727.90625,
+      "bottom": 1010
+    }
+  ],
+  "01-cover_4x5": [
+    {
+      "text": "Three record books.",
+      "x": 80,
+      "y": 127,
+      "right": 920.078125,
+      "bottom": 246
+    },
+    {
+      "text": "One school.",
+      "x": 80,
+      "y": 231,
+      "right": 573.75,
+      "bottom": 350
+    },
+    {
+      "text": "Fees",
+      "x": 112,
+      "y": 821,
+      "right": 193.42816162109375,
+      "bottom": 870
+    },
+    {
+      "text": "Attendance",
+      "x": 428,
+      "y": 875,
+      "right": 619.9532470703125,
+      "bottom": 924
+    },
+    {
+      "text": "Grades",
+      "x": 744,
+      "y": 848,
+      "right": 865.4398803710938,
+      "bottom": 897
+    }
+  ],
+  "02-question_4x5": [
+    {
+      "text": "How is my child",
+      "x": 80,
+      "y": 127,
+      "right": 730.53125,
+      "bottom": 246
+    },
+    {
+      "text": "doing this term?",
+      "x": 80,
+      "y": 234,
+      "right": 759.640625,
+      "bottom": 353
+    },
+    {
+      "text": "Fee item",
+      "x": 112,
+      "y": 676,
+      "right": 238.375,
+      "bottom": 716
+    },
+    {
+      "text": "Tuition",
+      "x": 112,
+      "y": 734,
+      "right": 244.65625,
+      "bottom": 790
+    },
+    {
+      "text": "Fees in",
+      "x": 82,
+      "y": 930,
+      "right": 204.484375,
+      "bottom": 981
+    },
+    {
+      "text": "one book.",
+      "x": 82,
+      "y": 983,
+      "right": 251.96875,
+      "bottom": 1034
+    },
+    {
+      "text": "Roll call",
+      "x": 428,
+      "y": 676,
+      "right": 538.90625,
+      "bottom": 716
+    },
+    {
+      "text": "Present",
+      "x": 428,
+      "y": 734,
+      "right": 581.8331909179688,
+      "bottom": 790
+    },
+    {
+      "text": "Attendance",
+      "x": 398,
+      "y": 930,
+      "right": 599.36376953125,
+      "bottom": 981
+    },
+    {
+      "text": "in another.",
+      "x": 398,
+      "y": 983,
+      "right": 576.3125,
+      "bottom": 1034
+    },
+    {
+      "text": "Subject",
+      "x": 744,
+      "y": 676,
+      "right": 855.98193359375,
+      "bottom": 716
+    },
+    {
+      "text": "English",
+      "x": 744,
+      "y": 734,
+      "right": 887.484375,
+      "bottom": 790
+    },
+    {
+      "text": "Grades in",
+      "x": 714,
+      "y": 930,
+      "right": 878.5625,
+      "bottom": 981
+    },
+    {
+      "text": "a third.",
+      "x": 714,
+      "y": 983,
+      "right": 829.546875,
+      "bottom": 1034
+    }
+  ],
+  "03-demo_4x5": [
+    {
+      "text": "Explore the Corex",
+      "x": 80,
+      "y": 130,
+      "right": 827.15869140625,
+      "bottom": 249
+    },
+    {
+      "text": "High School demo.",
+      "x": 80,
+      "y": 234,
+      "right": 869.1875,
+      "bottom": 353
+    },
+    {
+      "text": "High School demo · Admin view",
+      "x": 163,
+      "y": 1038,
+      "right": 709.7257080078125,
+      "bottom": 1089
+    }
+  ],
+  "04-action_4x5": [
+    {
+      "text": "Want to try",
+      "x": 80,
+      "y": 126,
+      "right": 567.2486572265625,
+      "bottom": 250
+    },
+    {
+      "text": "the demo?",
+      "x": 80,
+      "y": 236,
+      "right": 550.453125,
+      "bottom": 360
+    },
+    {
+      "text": "Message SCHOOL on WhatsApp.",
+      "x": 80,
+      "y": 599,
+      "right": 796.5462036132812,
+      "bottom": 660
+    },
+    {
+      "text": "+231 770 021 026",
+      "x": 80,
+      "y": 677,
+      "right": 647.65625,
+      "bottom": 763
+    }
+  ]
+}

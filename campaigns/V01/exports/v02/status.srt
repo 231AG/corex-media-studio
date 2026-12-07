@@ -1,0 +1,44 @@
+1
+00:00:00,045 --> 00:00:01,423
+Three record books.
+
+2
+00:00:01,423 --> 00:00:02,183
+One school.
+
+3
+00:00:02,422 --> 00:00:03,592
+A parent asks,
+
+4
+00:00:03,592 --> 00:00:05,353
+“How is my child
+doing this term?”
+
+5
+00:00:05,673 --> 00:00:07,560
+You open one book for fees,
+
+6
+00:00:07,560 --> 00:00:08,822
+another for attendance,
+
+7
+00:00:08,822 --> 00:00:10,232
+and a third for grades.
+
+8
+00:00:10,512 --> 00:00:12,338
+In the Corex High School demo,
+
+9
+00:00:12,338 --> 00:00:13,768
+you can explore all three.
+
+10
+00:00:14,107 --> 00:00:15,185
+Want to try it?
+
+11
+00:00:15,185 --> 00:00:16,070
+Reply SCHOOL.

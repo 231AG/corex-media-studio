@@ -1,0 +1,54 @@
+{
+  "sample_rate_hz": 48000,
+  "duration_s": 26.0,
+  "music": {
+    "LUFS": -33.48,
+    "dBTP": -18.96,
+    "LRA_LU": 2.8
+  },
+  "sfx": {
+    "LUFS": -42.9,
+    "dBTP": -26.78,
+    "LRA_LU": 4.7
+  },
+  "variants": {
+    "main": {
+      "mix": {
+        "LUFS": -15.16,
+        "dBTP": -2.52,
+        "LRA_LU": 4.2
+      },
+      "mono_duplicate_stereo": {
+        "LUFS": -15.16,
+        "dBTP": -2.54,
+        "LRA_LU": 4.2
+      },
+      "voice": {
+        "LUFS": -15.21,
+        "dBTP": -2.63,
+        "LRA_LU": 4.3
+      },
+      "active_voice_vs_music_db_rms": 18.42,
+      "source_sha256": "a39a23192f24b21b66490214fca8ad38581ae0dd4a662b62f08f441783e3e694"
+    },
+    "status": {
+      "mix": {
+        "LUFS": -15.16,
+        "dBTP": -2.5,
+        "LRA_LU": 7.4
+      },
+      "mono_duplicate_stereo": {
+        "LUFS": -15.16,
+        "dBTP": -2.52,
+        "LRA_LU": 7.4
+      },
+      "voice": {
+        "LUFS": -15.22,
+        "dBTP": -2.6,
+        "LRA_LU": 2.0
+      },
+      "active_voice_vs_music_db_rms": 18.31,
+      "source_sha256": "bf994894a4ce28f15caf180b4aa062cab1cc47aa694910d82bd49a9713a3ea49"
+    }
+  }
+}

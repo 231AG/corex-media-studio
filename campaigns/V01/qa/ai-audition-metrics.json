@@ -1,0 +1,47 @@
+[
+  {
+    "path": "campaigns/V01/audio/ai-v01/audition-A.mp3",
+    "duration": 6.744,
+    "lufs": -16.5,
+    "true_peak": -1.92,
+    "max_internal_gap": 0.338,
+    "streams": [
+      {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  },
+  {
+    "path": "campaigns/V01/audio/ai-v01/audition-B.mp3",
+    "duration": 7.608,
+    "lufs": -16.95,
+    "true_peak": -1.78,
+    "max_internal_gap": 0.285,
+    "streams": [
+      {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  },
+  {
+    "path": "campaigns/V01/audio/ai-v01/audition-C.mp3",
+    "duration": 6.48,
+    "lufs": -16.62,
+    "true_peak": -1.72,
+    "max_internal_gap": 0.407,
+    "streams": [
+      {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "post": "V01",
+  "revision": "v03",
+  "gate": "A",
+  "milestone": "Gate 1 creative plan",
+  "source_brief": "inputs/COREX_V01_V03_Codex_Master_Prompt.md",
+  "source_brief_sha256": "6952f89345ba947792c89d72d5be75a4dced853cd629dfa60ab8f988fa58720f",
+  "files": [
+    {
+      "path": "campaigns/V01/revisions/v03/V01-v03-creative-review.pdf",
+      "sha256": "c3614bada9aa4cf3dc1952d581330f8812f6fda9f70fbafe953ac9a3a43421d1",
+      "bytes": 512474
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/4x5-boundaries.jpg",
+      "sha256": "97ce54aac431453b9196254df86afebf24f10fba1b67c5a002f4624abf49eecb",
+      "bytes": 143696
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/4x5-phone.png",
+      "sha256": "8b989470b39700371d1e7d0ca86f067c6235d0d4b819255c45f06664ed832e0b",
+      "bytes": 46685
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/4x5-seconds.jpg",
+      "sha256": "4d4c3fdbac97170268da13c1f10a1f9cf41bf557f9e383bdbbd00bd8f10f77d8",
+      "bytes": 104797
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/9x16-boundaries.jpg",
+      "sha256": "3af0b11ea9d2c82e30124b1b02123575e8a23713464f067edd245c96e2b8eaaa",
+      "bytes": 149871
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/9x16-phone.png",
+      "sha256": "f829ffae566fe152612b261b975922421d223f7346908515d244988c8d014232",
+      "bytes": 51513
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/9x16-seconds.jpg",
+      "sha256": "bc2a055ae2aada38f7319a51a96b8468e11a94aebcf6ec6fbf4fba77ba0f94dd",
+      "bytes": 108234
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/audio-audit.md",
+      "sha256": "18d906a6096cf9cc79055a252859af0ee8deedc5d3bc3f7563fd2345f39c73c0",
+      "bytes": 5528
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/covers-and-frame-zero.jpg",
+      "sha256": "bcca8c587267d42b45bff73e75afd8ca7865c83d98ad688025efe722d08e0ebc",
+      "bytes": 54914
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/placements.jpg",
+      "sha256": "99df3ed4f49fb26d911abe6acb2c7290f5d50a0dd9d969d74e51dde745e6cf5c",
+      "bytes": 172928
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/status-boundaries.jpg",
+      "sha256": "72b7deac971813ae65ff12924a2eefddf0ef7817465501a14c1a5f4c40047d08",
+      "bytes": 147373
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/status-phone.png",
+      "sha256": "4297638ad19f48f5614b57049c23c80f69e50e3891ee3d5614f7c333e9011cbd",
+      "bytes": 46296
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/status-seconds.jpg",
+      "sha256": "eee3bd09f4656e266fc9811299ed70dce89d7815c49f4d8aed19145919df7985",
+      "bytes": 107319
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/streams.json",
+      "sha256": "35f229bdae57294dc3e29ce03a1d6aeacd2948d490221c67db3abd067e8c4b39",
+      "bytes": 1513
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/v02-audio-measurements.json",
+      "sha256": "3e8ba9e23ec03a436bba87f8872a934574d19619d00e6a1d1f0c93fed9731dfa",
+      "bytes": 5072
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/audit/v02-visual-audit.md",
+      "sha256": "05a9daeec23371a480e9ed0da0cb65e2a0fc496b925b03b174c6bd37d10a1ee5",
+      "bytes": 6079
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/creative-plan.md",
+      "sha256": "2adaaae1db93d7ff18ff89ddbb19497fa79aa47b7fb39f308d69013fd23f9651",
+      "bytes": 14143
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/evidence/attendance-class-date.png",
+      "sha256": "2f7b9b524e3344281eda15de28d0329448ac6547784ab46949f23b3e372eb593",
+      "bytes": 22507
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/evidence/attendance-class-selector.png",
+      "sha256": "63cff63c0ed5d20f92d5489dc4d09527ce41eae66262a40e78b46ea1d1274824",
+      "bytes": 5322
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/evidence/demo-verification.md",
+      "sha256": "70987f89dd288381505a3579a18df8191845d9c8e7403f22f30ff153c00502a6",
+      "bytes": 5503
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/evidence/fees-overview-headings.png",
+      "sha256": "64fbf15a7a4a82bbfadab0c61deecc8f85f42461b3a2233f7be68d05ddca0c26",
+      "bytes": 10731
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/evidence/fees-table-headings.png",
+      "sha256": "48ed46880d2a869257dad8d3f48e530a167a1591e5cd58d3593cd66d480cc354",
+      "bytes": 9783
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/evidence/grades-class-subject.png",
+      "sha256": "dfaf9e7fd26885ebd21d692cbaf87bb13977836ca6274277b8666352c9ed2415",
+      "bytes": 4705
+    },
+    {
+      "path": "campaigns/V01/revisions/v03/evidence/grades-detail-headings.png",
+      "sha256": "1c90a8b187814529d1ecc6b7b9b11558d0225409b8f40ee31c5c3985a631eb5c",
+      "bytes": 12057
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="#EDF6F4" />
+<g id="parent-question">
+<text x="80" y="222" font-family="Inter, sans-serif" font-size="98" font-weight="650" letter-spacing="-4" fill="#064843">How is my child</text>
+<text x="80" y="329" font-family="Inter, sans-serif" font-size="98" font-weight="650" letter-spacing="-4" fill="#064843">doing this term?</text>
+</g>
+<g id="ruled-page-1">
+<rect x="86" y="635" width="274" height="264" rx="1" fill="#CEE0DA" />
+<path d="M82 630h251l23 23v241h-274Z" fill="#FFFFFF" stroke="#7B9E93" stroke-width="2"/>
+<path d="M333 630v23h23" fill="#DAE8E3" stroke="#7B9E93" stroke-width="1.6"/>
+<path d="M104 674H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M104 703H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M104 732H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M104 761H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M104 790H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M104 819H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M104 848H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M104 877H340" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M124 631v262" fill="none" stroke="#96B6A9" stroke-width="2" />
+</g>
+<g id="support-1">
+<text x="82" y="971" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">Fees in</text>
+<text x="82" y="1024" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">one book.</text>
+</g>
+<g id="ruled-page-2">
+<rect x="402" y="635" width="274" height="264" rx="1" fill="#CEE0DA" />
+<path d="M398 630h251l23 23v241h-274Z" fill="#FFFFFF" stroke="#7B9E93" stroke-width="2"/>
+<path d="M649 630v23h23" fill="#DAE8E3" stroke="#7B9E93" stroke-width="1.6"/>
+<path d="M420 674H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M420 703H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M420 732H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M420 761H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M420 790H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M420 819H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M420 848H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M420 877H656" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M440 631v262" fill="none" stroke="#EF6C2F" stroke-width="2" />
+</g>
+<g id="support-2">
+<text x="398" y="971" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">Attendance</text>
+<text x="398" y="1024" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">in another.</text>
+</g>
+<g id="ruled-page-3">
+<rect x="718" y="635" width="274" height="264" rx="1" fill="#CEE0DA" />
+<path d="M714 630h251l23 23v241h-274Z" fill="#FFFFFF" stroke="#7B9E93" stroke-width="2"/>
+<path d="M965 630v23h23" fill="#DAE8E3" stroke="#7B9E93" stroke-width="1.6"/>
+<path d="M736 674H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M736 703H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M736 732H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M736 761H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M736 790H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M736 819H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M736 848H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M736 877H972" fill="none" stroke="#B5CFC3" stroke-width="1.6" />
+<path d="M756 631v262" fill="none" stroke="#96B6A9" stroke-width="2" />
+</g>
+<g id="support-3">
+<text x="714" y="971" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">Grades in</text>
+<text x="714" y="1024" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">a third.</text>
+</g>
+</svg>

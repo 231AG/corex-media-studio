@@ -1,0 +1,19 @@
+{
+  "post": "V01",
+  "gate": "C",
+  "version": "v01",
+  "approved_graphics": {
+    "path": "campaigns/V01/infographics/v02/manifest.json",
+    "sha256": "537b117d7a6245f6f6f38f1dd99c217a6a7297cc2ccec9c89c26c98eaee60507"
+  },
+  "proposal": [
+    {
+      "path": "campaigns/V01/video-plan.md",
+      "sha256": "c1177781ad12ca87acef6df82a85c93c20308f0a3a2fb36c6a5c05aca24b05f2"
+    },
+    {
+      "path": "campaigns/V01/script.md",
+      "sha256": "635da8a21508e828d0a1f22b9eeeb3f109a3284ac18f1d985163a09761b5ad7a"
+    }
+  ]
+}

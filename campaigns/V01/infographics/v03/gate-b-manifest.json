@@ -1,0 +1,437 @@
+{
+  "post": "V01",
+  "revision": "v03",
+  "gate": "B",
+  "asset_revision": "r01",
+  "approved_plan": "campaigns/V01/revisions/v03/gate-1-r02/manifest.json",
+  "approved_plan_sha256": "ca1ec00ac8f1cb0a3e1da216d9297a241eb50bff27185a1739e8db67a2785708",
+  "distinct_keyframes": 19,
+  "placement_sequences": {
+    "feed": 9,
+    "reels": 9,
+    "status": 9
+  },
+  "review_date": "2026-12-02",
+  "files": [
+    {
+      "path": "campaigns/V01/infographics/v03/ASSETS.md",
+      "bytes": 2296,
+      "sha256": "58b4d93eb42645eb8104d5b7d0c9c551a3b8b87ae787da6c87318a4b3db5c6af"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/books/build.py",
+      "bytes": 14402,
+      "sha256": "44456e8aa57e3ecf5abb09b88ad2c7ced30843047f3594bac844ed7e4768e2a5"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/books/registers.blend",
+      "bytes": 237469,
+      "sha256": "4067798184052e4c9f44ba24d529110b18725a89918c0638c5ce2bcbe5f24bcf"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/books/registers.png",
+      "bytes": 2083570,
+      "sha256": "d848bfa4cc07af0706662415f2c0365c6ce3e3f88aca4f40ab223ddaa043e97e"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/books/stack.blend",
+      "bytes": 169594,
+      "sha256": "9b699b167e33a68bfa4761db7ba4b12349b1fdce26c2ec2e5820bf4897ff0345"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/books/stack.png",
+      "bytes": 2508850,
+      "sha256": "9f484dc76e7e32a39ee139ebba1e70a1ffc6f993bbef94a020196ef4955ce6c1"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/books/upright.blend",
+      "bytes": 167950,
+      "sha256": "81a65dd17b07f6d2f3a016eefb8bf98dcc66df597a0bb9b356ebbd7ae8668b23"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/books/upright.png",
+      "bytes": 2472345,
+      "sha256": "a2f3b2ad9745f3aea652381f4a3da40b7c27287bf7c822b0b79f972b50f65b64"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/prepared/logo.png",
+      "bytes": 129462,
+      "sha256": "eca14d0bd951a779f2a4884f4dd5f82a8c33890152c52b3c628147a9546cbf91"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/prepared/registers.png",
+      "bytes": 1562326,
+      "sha256": "22e15945e4719a30f5bdb24efec824e5c9f9482d758f970b83c468912d4cd660"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/prepared/screen-projection.png",
+      "bytes": 84847,
+      "sha256": "81d6ce8ae12594ad34f6b20606e1344f295b660ffc61873bbe342ab7ff666dbc"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/prepared/stack.png",
+      "bytes": 2063674,
+      "sha256": "b0c02786aa345738266a3236bc55c4043ebe48ccbe6c8d71917803383373235f"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/prepared/upright.png",
+      "bytes": 2005984,
+      "sha256": "84cb49569e81032a90378c729bdf33bbc808b3b821528638ac272627553e99d5"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/PROVENANCE.md",
+      "bytes": 2739,
+      "sha256": "ba5f83453b9504714a386247ee74832954b081b8cf8702e4c8321dde229c3d90"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/attendance-4x5.png",
+      "bytes": 710518,
+      "sha256": "dc64d173912b7300ec1308c3a436169f1aef1aa05747eac189814fffecdd3dd9"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/attendance-4x5.svg",
+      "bytes": 45539,
+      "sha256": "9d8790cffe50d33c14e4437cfa8681f77bbd4a0735d18c6cc0db4e140ba43320"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/attendance-9x16.png",
+      "bytes": 1072440,
+      "sha256": "b560e107a8d4e6c1bbc53b7871b45c5245dd2caf70e6f25cb63168c7d481a7ed"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/attendance-9x16.svg",
+      "bytes": 45657,
+      "sha256": "6dc262c4db26405535a48b0929d58a62866bfddef49d8463fba52d9fed1546be"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/build-features.py",
+      "bytes": 5197,
+      "sha256": "421a3d2e99dbedf1bbc75de0ea9a9a3d3edb1e51ba3c49241138db2c23d38a0e"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/captures/attendance-register.png",
+      "bytes": 32497,
+      "sha256": "9065584bb9788050238f1b9455bd4ffd0b46f77516fb5ad73838735c206b1bed"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/captures/fee-balances-final.png",
+      "bytes": 20443,
+      "sha256": "7153cea0c40ae10adb2f39317520e812a37f0435f4648bcf6516c5f863fa28d2"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/captures/grade-period-final.png",
+      "bytes": 19758,
+      "sha256": "3d6d18b703d35851433159a57d2f844dd53b2b60a7e815ae39256d84989e805f"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/fees-4x5.png",
+      "bytes": 665078,
+      "sha256": "d079985e5ba2cde1c255a14feed2b0eaafcd8e126c0515253d6705c8022a60f4"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/fees-4x5.svg",
+      "bytes": 29473,
+      "sha256": "017f31d613105d7a5c20d422557c8c08bba825d9e6a6efcab79d57dc33f6e0f9"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/fees-9x16.png",
+      "bytes": 1035170,
+      "sha256": "3cd6bed6dc6b6e91308f12e23abc3795ff61650e228dba723c006342964e350b"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/fees-9x16.svg",
+      "bytes": 29476,
+      "sha256": "537ffffdf8af311b8002209a1f2271897be25a43ecbd143f5cb456d469466e04"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/grades-4x5.png",
+      "bytes": 647916,
+      "sha256": "f471c0fbbdd7ef8425b538ea26d2d05a642b54964d3cde7aee7a7ba52e42a30e"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/grades-4x5.svg",
+      "bytes": 28536,
+      "sha256": "3ed9d43a39135e3662493ddd4a8b502dacf824a628f6610a45e7a0052508b598"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/grades-9x16.png",
+      "bytes": 1025286,
+      "sha256": "5d63b008ecbfcf35fa7d1af72adc7416df3cce146d7da70980d86f396eee960b"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/grades-9x16.svg",
+      "bytes": 28654,
+      "sha256": "2b684e9bb59264bc65218815c33ddcf9a3c7eaba2348f208f2e61cfa75262f5f"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/product/laptop-screen.png",
+      "bytes": 98049,
+      "sha256": "963c98eb571e658bde733b99f9c25a170a0de67ef06629ff5cdb16b318f58f43"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/set/build-set.py",
+      "bytes": 13328,
+      "sha256": "6414475d63f0bc101ab332c78f10ec8f14befcd39eae5a1ad672c0066a632736"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/set/desk.png",
+      "bytes": 1263160,
+      "sha256": "5d314203fefc359985d62ed76878ae3d46c7a3075b293a2c737b8f720b90b59e"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/set/laptop.png",
+      "bytes": 178532,
+      "sha256": "7760c65caf7a9be20136510afc0ab2531a849e0bfcf159dfbdc127657838eb85"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/set/laptop.svg",
+      "bytes": 56432,
+      "sha256": "2a4e2336c8e6ed896dcf9a11b231685e03afced485ed8dc9168c4a85ea289094"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/set/leaf-edge.png",
+      "bytes": 135964,
+      "sha256": "6ce191b584dd76c3e3c64857c32bfa270fe3c40473dfdbb938a65f46607d56b3"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/art/set/screen-quad.json",
+      "bytes": 386,
+      "sha256": "777523a92e98f00b055bc1e7307a4a777aafadf0c1d2436f6bda8b29df7bdc0a"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/audio-guide/main-timing.mp3",
+      "bytes": 276188,
+      "sha256": "7e416fef0057144fd9c898524d257182abacb142eddff56fa77d1c565d3cab5d"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/audio-guide/status-timing.mp3",
+      "bytes": 265676,
+      "sha256": "7829abd508955ca63f9b50dd8f2615a96c65fd460fbd04368c9de81d67a7883f"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/audio-guide/timing-v01.json",
+      "bytes": 4425,
+      "sha256": "7b1ba7be9effbe6607b517092a7d65a3ddd2561026551488355e06fd26b0daf8"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/audio-guide/voiceover-v01.md",
+      "bytes": 2346,
+      "sha256": "24e382f0efecf293f68c6d1c234b1ed1c6d71b611ec86203cfb3486562d89bf9"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/build-review.py",
+      "bytes": 4051,
+      "sha256": "aadde6c87dba22b631da2764134940257049a9587862fcf52acc173f61458dbb"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/build-stills.py",
+      "bytes": 12883,
+      "sha256": "b515dd7f32b480989b2b0d4cb0d149692b04b7733dc7451b167b993ad8c4485c"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/01-books_4x5.svg",
+      "bytes": 10589,
+      "sha256": "c937094b32ec27f38138d86c35cef86fb56ad39ea3090f0e487545ef37699182"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/01-books_9x16.svg",
+      "bytes": 10550,
+      "sha256": "eb7c89179de58f83f4318e9da5a47e65c564bfa06b0628fc20a4df904f3cb42c"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/02-one-school_4x5.svg",
+      "bytes": 10761,
+      "sha256": "8078850080b3d151f6152e368c26af2139fe0640e9badcd99d4fa65c2c99e1f7"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/02-one-school_9x16.svg",
+      "bytes": 10722,
+      "sha256": "d887c93d32e87150dac0e2434e2837a8458661efc4d8f0f5fdcb663ce205b3be"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/03-parent_4x5.svg",
+      "bytes": 9369,
+      "sha256": "3a1d1fb4dfc643df94b0a6e76987d369cd5767594dba2e12cb9c62ac6685bdbc"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/03-parent_9x16.svg",
+      "bytes": 9896,
+      "sha256": "32e6076d059189fb40cbc2a4e17657e77b0f18a67ac432537389ab8461c40b4a"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/04-paper-to-screen_4x5.svg",
+      "bytes": 12123,
+      "sha256": "706e03604d104be07154b7f71edb237375a45c598f1155496df309e8d9348870"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/04-paper-to-screen_9x16.svg",
+      "bytes": 12155,
+      "sha256": "0b8875b7ddc6c651cca9769c24ab55384ab4354e7700a91fb54e7c9e55c286e5"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/05-laptop_4x5.svg",
+      "bytes": 10016,
+      "sha256": "231369ac5ef43b93d0d43e5f7e783266fe4be5ac2532535da58e053936ba32c9"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/05-laptop_9x16.svg",
+      "bytes": 10023,
+      "sha256": "c5851acf7efb4e388ddfc4769a972a4bf336681a5d91fcccd0dfa64146dbb093"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/06-fees_4x5.svg",
+      "bytes": 29473,
+      "sha256": "017f31d613105d7a5c20d422557c8c08bba825d9e6a6efcab79d57dc33f6e0f9"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/06-fees_9x16.svg",
+      "bytes": 29476,
+      "sha256": "537ffffdf8af311b8002209a1f2271897be25a43ecbd143f5cb456d469466e04"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/07-attendance_4x5.svg",
+      "bytes": 45539,
+      "sha256": "9d8790cffe50d33c14e4437cfa8681f77bbd4a0735d18c6cc0db4e140ba43320"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/07-attendance_9x16.svg",
+      "bytes": 45657,
+      "sha256": "6dc262c4db26405535a48b0929d58a62866bfddef49d8463fba52d9fed1546be"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/08-grades_4x5.svg",
+      "bytes": 28536,
+      "sha256": "3ed9d43a39135e3662493ddd4a8b502dacf824a628f6610a45e7a0052508b598"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/08-grades_9x16.svg",
+      "bytes": 28654,
+      "sha256": "2b684e9bb59264bc65218815c33ddcf9a3c7eaba2348f208f2e61cfa75262f5f"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/09-action-status_9x16.svg",
+      "bytes": 2718,
+      "sha256": "a7c61a8ba1df5bbb016311f27fa74b84c4513c7265af5f7d55741d0b665f1039"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/09-action_4x5.svg",
+      "bytes": 2710,
+      "sha256": "e3204bf0e951b1fa7f934339c6403aa7357c0bef22b72b108ad9e717ca535304"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/editable/09-action_9x16.svg",
+      "bytes": 2713,
+      "sha256": "3c1f23afc0d25e41f672813a2ea7e64d26274df2099aee92205d36942eb6e253"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/01-books_4x5.png",
+      "bytes": 1032436,
+      "sha256": "b1a3198ff1019c2db626149f949f4ca2f79f142e775d1c0f71995171158174a5"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/01-books_9x16.png",
+      "bytes": 1477705,
+      "sha256": "980bc73f93775ba2d06b0ef6efe7a8b25109afb484990105f195a9d64536cb74"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/02-one-school_4x5.png",
+      "bytes": 1036950,
+      "sha256": "73d1e2ffcaea55947c6985b9ea47cc976da2a17d7372453bec82db1d01026f8a"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/02-one-school_9x16.png",
+      "bytes": 1479383,
+      "sha256": "16f1f0e9aa9118a636548c7eb2993aa50e6d0df2c63dd7b77b82c9d08a7a6e5b"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/03-parent_4x5.png",
+      "bytes": 1052865,
+      "sha256": "522881a7ffb1ce23a40765f366336255baa4824d869d2235465f255dd46ff8c6"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/03-parent_9x16.png",
+      "bytes": 1423286,
+      "sha256": "e8b81196f40323efaedb2ae36ec2ac3aee020ea8c94004caeac311c02ed06694"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/04-paper-to-screen_4x5.png",
+      "bytes": 591757,
+      "sha256": "597bd553b7d926cbca726b24263e7af50a5d35ff59b206095d09f9c79e04c155"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/04-paper-to-screen_9x16.png",
+      "bytes": 948359,
+      "sha256": "dec854e7fcb7e28bd444924055e0d8cffdb3cfcbed98a553cbaced3b584b3a68"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/05-laptop_4x5.png",
+      "bytes": 582013,
+      "sha256": "4b9ba1a08887a65c9aab699513b3e3fa940e14ca53c4dcf8439435a7ec69d1ba"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/05-laptop_9x16.png",
+      "bytes": 937456,
+      "sha256": "fe40071f60e2e153362d7a43f0f285f328eea1bd9d31dbd234d371b47896a6b3"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/06-fees_4x5.png",
+      "bytes": 665078,
+      "sha256": "d079985e5ba2cde1c255a14feed2b0eaafcd8e126c0515253d6705c8022a60f4"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/06-fees_9x16.png",
+      "bytes": 1035170,
+      "sha256": "3cd6bed6dc6b6e91308f12e23abc3795ff61650e228dba723c006342964e350b"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/07-attendance_4x5.png",
+      "bytes": 710518,
+      "sha256": "dc64d173912b7300ec1308c3a436169f1aef1aa05747eac189814fffecdd3dd9"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/07-attendance_9x16.png",
+      "bytes": 1072440,
+      "sha256": "b560e107a8d4e6c1bbc53b7871b45c5245dd2caf70e6f25cb63168c7d481a7ed"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/08-grades_4x5.png",
+      "bytes": 647916,
+      "sha256": "f471c0fbbdd7ef8425b538ea26d2d05a642b54964d3cde7aee7a7ba52e42a30e"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/08-grades_9x16.png",
+      "bytes": 1025286,
+      "sha256": "5d63b008ecbfcf35fa7d1af72adc7416df3cce146d7da70980d86f396eee960b"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/09-action-status_9x16.png",
+      "bytes": 178142,
+      "sha256": "6bd73a38ef424772981b7411d7977a4d53702008b8329457b0bb1d8161606af5"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/09-action_4x5.png",
+      "bytes": 177066,
+      "sha256": "f40b97a101501a4c3b56abda171037b296a01644fe1d36b1057673842e8cf059"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/png/09-action_9x16.png",
+      "bytes": 181457,
+      "sha256": "ed41aca15282c47e3ffe5b942511d86b8e81674017cd5d38d630ea3bc3682ecd"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/review/COREX_V01_v03_full-resolution-PNGs.zip",
+      "bytes": 25657980,
+      "sha256": "7637867a269ce1ad4ed55a3931cd95a65e02a7bcabd67a18e0b4d7efce777a9a"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/review/COREX_V01_v03_keyframes.pdf",
+      "bytes": 2999510,
+      "sha256": "d742fbc76b25f890f64e534e24834051cf743cd386da0877d2c9ff379fbfccd8"
+    },
+    {
+      "path": "campaigns/V01/infographics/v03/review/independent-review.md",
+      "bytes": 2882,
+      "sha256": "b4d804a37db498d72173464eeebb77ae2fbffe9c22e866df2a4313aa9b4f2a6c"
+    }
+  ]
+}

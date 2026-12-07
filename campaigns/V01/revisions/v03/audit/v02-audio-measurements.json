@@ -1,0 +1,251 @@
+{
+  "4x5": {
+    "path": "campaigns/V01/exports/v02/COREX_V01_v02_4x5.mp4",
+    "stream": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "start_time": "0.000000",
+      "duration": "17.666000"
+    },
+    "mix": {
+      "lufs": -15.23,
+      "dbtp": -2.19,
+      "lra": 2.0
+    },
+    "left_right_equal_average_mono": {
+      "lufs": -18.24,
+      "dbtp": -2.22,
+      "lra": 2.0
+    },
+    "decoded_pcm": "SHA256=29db9536d4d2bf8c5579a4ef6291d0c917984f1c79bc76ecfce54c90027f524d",
+    "quiet_intervals_mix": [
+      [
+        2.027,
+        2.45
+      ],
+      [
+        17.426,
+        17.685
+      ]
+    ],
+    "quiet_intervals_narration_stem": [
+      [
+        2.027,
+        2.45
+      ],
+      [
+        5.197,
+        5.703
+      ],
+      [
+        7.224,
+        7.535
+      ],
+      [
+        10.081,
+        10.542
+      ],
+      [
+        12.018,
+        12.322
+      ],
+      [
+        13.618,
+        14.141
+      ],
+      [
+        14.875,
+        15.153
+      ],
+      [
+        16.613,
+        17.667
+      ]
+    ],
+    "offline_asr": {
+      "words_match_ignoring_case_punctuation": 48,
+      "first_word_onset_minus_caption_start_s": [
+        -0.045,
+        0.237,
+        0.198,
+        0.128,
+        0.087,
+        0.1,
+        0.018,
+        0.068,
+        0.102,
+        0.093,
+        0.355
+      ],
+      "recognized_text": "Three record books, one school. A parent asks, how is my child doing this term? You open one book for fees, another for attendance, and a third for grades. In the CoreX High School demo, you can explore all three. Want to try it? Message school on WhatsApp."
+    }
+  },
+  "9x16": {
+    "path": "campaigns/V01/exports/v02/COREX_V01_v02_9x16.mp4",
+    "stream": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "start_time": "0.000000",
+      "duration": "17.666000"
+    },
+    "mix": {
+      "lufs": -15.23,
+      "dbtp": -2.19,
+      "lra": 2.0
+    },
+    "left_right_equal_average_mono": {
+      "lufs": -18.24,
+      "dbtp": -2.22,
+      "lra": 2.0
+    },
+    "decoded_pcm": "SHA256=29db9536d4d2bf8c5579a4ef6291d0c917984f1c79bc76ecfce54c90027f524d",
+    "quiet_intervals_mix": [
+      [
+        2.027,
+        2.45
+      ],
+      [
+        17.426,
+        17.685
+      ]
+    ],
+    "quiet_intervals_narration_stem": [
+      [
+        2.027,
+        2.45
+      ],
+      [
+        5.197,
+        5.703
+      ],
+      [
+        7.224,
+        7.535
+      ],
+      [
+        10.081,
+        10.542
+      ],
+      [
+        12.018,
+        12.322
+      ],
+      [
+        13.618,
+        14.141
+      ],
+      [
+        14.875,
+        15.153
+      ],
+      [
+        16.613,
+        17.667
+      ]
+    ],
+    "offline_asr": {
+      "words_match_ignoring_case_punctuation": 48,
+      "first_word_onset_minus_caption_start_s": [
+        -0.045,
+        0.237,
+        0.198,
+        0.128,
+        0.087,
+        0.1,
+        0.018,
+        0.068,
+        0.102,
+        0.093,
+        0.355
+      ],
+      "recognized_text": "Three record books, one school. A parent asks, how is my child doing this term? You open one book for fees, another for attendance, and a third for grades. In the CoreX High School demo, you can explore all three. Want to try it? Message school on WhatsApp."
+    }
+  },
+  "status": {
+    "path": "campaigns/V01/exports/v02/COREX_V01_v02_status.mp4",
+    "stream": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "start_time": "0.000000",
+      "duration": "17.666000"
+    },
+    "mix": {
+      "lufs": -15.2,
+      "dbtp": -2.08,
+      "lra": 5.2
+    },
+    "left_right_equal_average_mono": {
+      "lufs": -18.21,
+      "dbtp": -2.1,
+      "lra": 5.2
+    },
+    "decoded_pcm": "SHA256=a952b357fec98de289887f8edad85be12d07bb5f45fa05de9bdfac5702ae25f9",
+    "quiet_intervals_mix": [
+      [
+        2.027,
+        2.45
+      ],
+      [
+        17.426,
+        17.685
+      ]
+    ],
+    "quiet_intervals_narration_stem": [
+      [
+        2.027,
+        2.45
+      ],
+      [
+        5.198,
+        5.703
+      ],
+      [
+        7.225,
+        7.535
+      ],
+      [
+        10.081,
+        10.542
+      ],
+      [
+        12.018,
+        12.322
+      ],
+      [
+        13.618,
+        14.141
+      ],
+      [
+        14.875,
+        15.153
+      ],
+      [
+        15.904,
+        17.667
+      ]
+    ],
+    "offline_asr": {
+      "words_match_ignoring_case_punctuation": 46,
+      "first_word_onset_minus_caption_start_s": [
+        -0.045,
+        0.257,
+        0.198,
+        0.128,
+        0.107,
+        0.14,
+        0.038,
+        0.068,
+        0.102,
+        0.093,
+        0.135
+      ],
+      "recognized_text": "Three record books, one school. A parent asks, how is my child doing this term? You open one book for fees, another for attendance, and a third for grades. In the CoreX High School demo, you can explore all three. Want to try it? Reply School."
+    }
+  }
+}

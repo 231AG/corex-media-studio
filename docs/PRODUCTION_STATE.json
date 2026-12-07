@@ -1,0 +1,73 @@
+{
+  "active_post": "V01",
+  "phase": "motion_audio_internal_review",
+  "pending_gate": null,
+  "pending_artifact": null,
+  "approved_artifact_version": "v03 Gate 2 r01",
+  "approved_artifact_hash": "202017c1663441a1730daa84ef19369e51dd534ad74e1570f8d1193567488819",
+  "approval_message": "Looks great",
+  "approval_date": "2026-12-06",
+  "kickoff_approval": {
+    "date": "2026-11-30",
+    "message": "Kickoff approved. Logo attached. Our team has 5 members. Use the brief’s colors and a natural English Voice. Keep additional spending at $0."
+  },
+  "outstanding": [
+    "Implement motion and audio from reviewed v03 keyframes and timing. Audit all three exports for final owner review."
+  ],
+  "export_paths": [],
+  "approved_artifact_path": "campaigns/V01/infographics/v03/gate-b-manifest.json",
+  "approved_gate": "B",
+  "preview_paths": [
+    "campaigns/V01/infographics/v03/review/COREX_V01_v03_keyframes.pdf",
+    "campaigns/V01/infographics/v03/review/COREX_V01_v03_full-resolution-PNGs.zip",
+    "campaigns/V01/infographics/v03/audio-guide/main-timing.mp3"
+  ],
+  "narration_policy": "Automated commercially permitted AI voice by default. Manual voice recording only on explicit owner request.",
+  "voice_selection": {
+    "status": "approved",
+    "approved": "A",
+    "preview_choice": "A",
+    "working_pronunciation": "CORE-eks",
+    "catalog": "campaigns/V01/audio/ai-v01/voices.json",
+    "samples": {
+      "A": "campaigns/V01/audio/ai-v01/audition-A.mp3",
+      "B": "campaigns/V01/audio/ai-v01/audition-B.mp3",
+      "C": "campaigns/V01/audio/ai-v01/audition-C.mp3"
+    },
+    "profile": "brand/voice/active.json",
+    "approval_message": "Let’s go with A"
+  },
+  "completed_posts": {
+    "V01": {
+      "status": "Approved",
+      "publication_status": "unconfirmed",
+      "approved_gate": "D",
+      "approved_artifact_version": "v02",
+      "approved_artifact_path": "campaigns/V01/qa/delivery-v02-manifest.json",
+      "approved_artifact_hash": "02d0a2f7ff71c8efaf29410415dc1b401b10c35a9178602d3512b4fdd0286622",
+      "approval_message": "Approve V01 for publication",
+      "approval_date": "2026-12-01",
+      "export_paths": [
+        "campaigns/V01/exports/v02/COREX_V01_v02_4x5.mp4",
+        "campaigns/V01/exports/v02/COREX_V01_v02_9x16.mp4",
+        "campaigns/V01/exports/v02/COREX_V01_v02_status.mp4"
+      ],
+      "delivery_package": "campaigns/V01/exports/v02/COREX_V01_v02_delivery.zip"
+    }
+  },
+  "paused_posts": {
+    "V02": {
+      "phase": "awaiting_infographic_plan_approval",
+      "pending_gate": "A",
+      "pending_artifact": {
+        "version": "v01",
+        "path": "campaigns/V02/infographic-plan.md",
+        "sha256": "beff20b568b2280b5580c0cd46266c17273f3213c831592136e62fc346607f94"
+      },
+      "outstanding": [
+        "Owner approval for V02 infographic plan v01 (Gate A)"
+      ]
+    }
+  },
+  "active_revision": "v03"
+}

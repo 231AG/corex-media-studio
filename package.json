@@ -1,0 +1,27 @@
+{
+  "name": "corex-media-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "node scripts/smoke.mjs studio",
+    "preview": "node scripts/smoke.mjs still",
+    "smoke": "node scripts/smoke.mjs render",
+    "v01:preview": "node scripts/render-v01-preview.mjs",
+    "v01:build-ai": ".cache/corex-voice/env/bin/python scripts/corex_voice.py --v01 && python3 scripts/mix-ai-voice.py --revision ai-v02 && npm run v01:preview -- --preview-v02",
+    "v01:export": "node scripts/render-v01-preview.mjs --export-v02"
+  },
+  "dependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "post": "V01",
+  "gate": "B",
+  "version": "v02",
+  "approved_plan_sha256": "f51717bffa7b53387f1d6e757e1d8f0cd3f8556697cbcf0f4323364d4e2e3c8f",
+  "files": [
+    {
+      "file": "png/01-cover_4x5.png",
+      "sha256": "97f2a1e95146f1fe03a9d8892b625a91a8ca7c83dedce59d39b4b9fcf1ccd943"
+    },
+    {
+      "file": "png/01-cover_9x16.png",
+      "sha256": "39586338cc3473f520bd54bb58b8ef6ef57349226dee92e3327fdf3a8bafd3a7"
+    },
+    {
+      "file": "png/02-question_4x5.png",
+      "sha256": "8c3dbab5f7faec8bd67e9ce63af48474b02a00ac290b52c3a594d2f44b0955f1"
+    },
+    {
+      "file": "png/02-question_9x16.png",
+      "sha256": "54e4b11b52f8769525ecb28c7fcc5382a87a12cc1659c18fec0f44eb7fee261e"
+    },
+    {
+      "file": "png/03-demo_4x5.png",
+      "sha256": "a5140c99ac284394c8beaa52640e10723c811851ea12a33d298eb832f00c0185"
+    },
+    {
+      "file": "png/03-demo_9x16.png",
+      "sha256": "ab4de3b33caa0230f4125b471e6cbc19617bef77575b10aef99f545cce5f7487"
+    },
+    {
+      "file": "png/04-action-status_9x16.png",
+      "sha256": "0c5e9037aa3c3242fb88951be8deebc6b5d61ff20de69e4288b7a550f0567a3d"
+    },
+    {
+      "file": "png/04-action_4x5.png",
+      "sha256": "51907b2da00fdd29e9d8fd1ba4e7a254ce2fcdc0545c16f90c51578012fa9b86"
+    },
+    {
+      "file": "png/04-action_9x16.png",
+      "sha256": "2083e321260b7d67a8b9f77075e67aec6b408695235cd140fc0d9446ab65169f"
+    },
+    {
+      "file": "source/01-cover_4x5.svg",
+      "sha256": "0ba8137482db231195cce5642410d4023cba0215a6a34537ffa64729c90d2824"
+    },
+    {
+      "file": "source/01-cover_9x16.svg",
+      "sha256": "e00ebee2baf789b5502f916cab084b6ddbfb3391c3b68c1cc4e5dfe820d6abb4"
+    },
+    {
+      "file": "source/02-question_4x5.svg",
+      "sha256": "da8a8df3d62f8a5ef16f1d64d52b691faa1f4c9db6394f723c750f1e5699c9dd"
+    },
+    {
+      "file": "source/02-question_9x16.svg",
+      "sha256": "3a191e7a57ea7f29954508ea3838414c089c772610c6002a18ac4182ea40625c"
+    },
+    {
+      "file": "source/03-demo_4x5.svg",
+      "sha256": "162fcc58686d6aba3336674184b031504cc1d388d3bd709a81c80b000acfbde0"
+    },
+    {
+      "file": "source/03-demo_9x16.svg",
+      "sha256": "f3e21171399713c310ca0cc627ec32e7088f810b85c9cdc091f72e651c6da7b5"
+    },
+    {
+      "file": "source/04-action-status_9x16.svg",
+      "sha256": "7224db95f52e95f62292735107ff44834d5470324db61f8a6ea6d7b35b66ff24"
+    },
+    {
+      "file": "source/04-action_4x5.svg",
+      "sha256": "a4646876d25ae883fa5fefd726a2c10d8d7ead55a200555d1c300d953391f1e3"
+    },
+    {
+      "file": "source/04-action_9x16.svg",
+      "sha256": "c1ddd6111589ea38e5fac96c6760712d36f1b2b80581c27739f72c1edb357b5e"
+    }
+  ]
+}

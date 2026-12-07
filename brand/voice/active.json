@@ -1,0 +1,18 @@
+{
+  "id": "af_heart",
+  "speed": 0.96,
+  "locale": "en-us",
+  "audition": "audition-A.mp3",
+  "choice": "A",
+  "engine": "Kokoro-82M v1.0 ONNX CPU",
+  "model_revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "pronunciation_overrides": {
+    "Corex": "kˈɔːɹɛks",
+    "WhatsApp": "wˈʌtsˌæp",
+    "SCHOOL": "skˈuːl"
+  },
+  "catalog_sha256": "1c85f9899cf4e0b385b3dc38ee88a0a14da1d381cccdc8ed15d8e685f209f08d",
+  "approval_message": "Let’s go with A",
+  "approval_utc": "2026-12-01T09:19:02.399838+00:00",
+  "license_provenance": "docs/VOICE_RIGHTS.md"
+}

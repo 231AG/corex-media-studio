@@ -1,0 +1,45 @@
+{
+  "post": "V01",
+  "gate": "D",
+  "revision": "v02",
+  "voice_profile": "brand/voice/active.json",
+  "voice_choice": "A",
+  "timing_revision": "ai-v02",
+  "files": [
+    {
+      "path": "campaigns/V01/exports/v02/COREX_V01_v02_4x5.mp4",
+      "bytes": 807058,
+      "sha256": "7a348c95f1478c4e0c8968e9ecb8344ffc3c6861f29506c4442111c5b378907f"
+    },
+    {
+      "path": "campaigns/V01/exports/v02/COREX_V01_v02_9x16.mp4",
+      "bytes": 806830,
+      "sha256": "3c8c1bb2ee9f73aca019c92a19288baa02fc1b0556c478e4740cb99ed85c8975"
+    },
+    {
+      "path": "campaigns/V01/exports/v02/COREX_V01_v02_status.mp4",
+      "bytes": 791842,
+      "sha256": "11769213a23edc5e3fcd1334c8850c87d6300d98f9f1c72fea0f7be9faa88175"
+    },
+    {
+      "path": "campaigns/V01/exports/v02/main.srt",
+      "bytes": 628,
+      "sha256": "1774aa6adfbf3255951d2874cd887f44249e4104d457d97d0df26732f6898608"
+    },
+    {
+      "path": "campaigns/V01/exports/v02/status.srt",
+      "bytes": 614,
+      "sha256": "77ec0688d3c408f6b46f2dc380daf1719e13d3a920099e0ef81c68797dea999b"
+    },
+    {
+      "path": "campaigns/V01/infographics/v02/png/01-cover_4x5.png",
+      "bytes": 46767,
+      "sha256": "97f2a1e95146f1fe03a9d8892b625a91a8ca7c83dedce59d39b4b9fcf1ccd943"
+    },
+    {
+      "path": "campaigns/V01/infographics/v02/png/01-cover_9x16.png",
+      "bytes": 53530,
+      "sha256": "39586338cc3473f520bd54bb58b8ef6ef57349226dee92e3327fdf3a8bafd3a7"
+    }
+  ]
+}

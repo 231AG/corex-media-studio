@@ -1,0 +1,18 @@
+{
+  "fps": 30,
+  "totalFrames": 900,
+  "sceneFrames": {
+    "cover": 0,
+    "question": 102,
+    "entries": 242,
+    "demo": 472,
+    "action": 700
+  },
+  "secondHookFrame": 59,
+  "entryFrames": [
+    282,
+    337,
+    400
+  ],
+  "ctaFullFrame": 714
+}

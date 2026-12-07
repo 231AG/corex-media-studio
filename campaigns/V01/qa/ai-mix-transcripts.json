@@ -1,0 +1,484 @@
+[
+  {
+    "file": "campaigns/V01/audio/ai-v01/mix-main.wav",
+    "text": "Three record books. One school. A parent asks, how is my child doing this term? You open one book for fees, another for attendance, and a third for grades. In the Corex High School demo, you can explore all three. Want to try it? Message school on WhatsApp.",
+    "words": [
+      {
+        "word": "Three",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "record",
+        "start": 0.48,
+        "end": 0.86
+      },
+      {
+        "word": "books.",
+        "start": 0.86,
+        "end": 1.38
+      },
+      {
+        "word": "One",
+        "start": 2.04,
+        "end": 2.24
+      },
+      {
+        "word": "school.",
+        "start": 2.24,
+        "end": 2.74
+      },
+      {
+        "word": "A",
+        "start": 3.66,
+        "end": 3.78
+      },
+      {
+        "word": "parent",
+        "start": 3.78,
+        "end": 4.0
+      },
+      {
+        "word": "asks,",
+        "start": 4.0,
+        "end": 4.48
+      },
+      {
+        "word": "how",
+        "start": 5.2,
+        "end": 5.34
+      },
+      {
+        "word": "is",
+        "start": 5.34,
+        "end": 5.5
+      },
+      {
+        "word": "my",
+        "start": 5.5,
+        "end": 5.72
+      },
+      {
+        "word": "child",
+        "start": 5.72,
+        "end": 6.08
+      },
+      {
+        "word": "doing",
+        "start": 6.08,
+        "end": 6.3
+      },
+      {
+        "word": "this",
+        "start": 6.3,
+        "end": 6.54
+      },
+      {
+        "word": "term?",
+        "start": 6.54,
+        "end": 7.12
+      },
+      {
+        "word": "You",
+        "start": 8.24,
+        "end": 8.42
+      },
+      {
+        "word": "open",
+        "start": 8.42,
+        "end": 8.68
+      },
+      {
+        "word": "one",
+        "start": 8.68,
+        "end": 9.0
+      },
+      {
+        "word": "book",
+        "start": 9.0,
+        "end": 9.2
+      },
+      {
+        "word": "for",
+        "start": 9.2,
+        "end": 9.42
+      },
+      {
+        "word": "fees,",
+        "start": 9.42,
+        "end": 9.9
+      },
+      {
+        "word": "another",
+        "start": 10.74,
+        "end": 10.98
+      },
+      {
+        "word": "for",
+        "start": 10.98,
+        "end": 11.34
+      },
+      {
+        "word": "attendance,",
+        "start": 11.34,
+        "end": 11.72
+      },
+      {
+        "word": "and",
+        "start": 12.12,
+        "end": 12.68
+      },
+      {
+        "word": "a",
+        "start": 12.68,
+        "end": 12.86
+      },
+      {
+        "word": "third",
+        "start": 12.86,
+        "end": 13.1
+      },
+      {
+        "word": "for",
+        "start": 13.1,
+        "end": 13.38
+      },
+      {
+        "word": "grades.",
+        "start": 13.38,
+        "end": 13.92
+      },
+      {
+        "word": "In",
+        "start": 15.88,
+        "end": 16.32
+      },
+      {
+        "word": "the",
+        "start": 16.32,
+        "end": 16.56
+      },
+      {
+        "word": "Corex",
+        "start": 16.56,
+        "end": 16.82
+      },
+      {
+        "word": "High",
+        "start": 16.82,
+        "end": 17.06
+      },
+      {
+        "word": "School",
+        "start": 17.06,
+        "end": 17.3
+      },
+      {
+        "word": "demo,",
+        "start": 17.3,
+        "end": 17.76
+      },
+      {
+        "word": "you",
+        "start": 18.5,
+        "end": 18.54
+      },
+      {
+        "word": "can",
+        "start": 18.54,
+        "end": 18.82
+      },
+      {
+        "word": "explore",
+        "start": 18.82,
+        "end": 19.06
+      },
+      {
+        "word": "all",
+        "start": 19.06,
+        "end": 19.44
+      },
+      {
+        "word": "three.",
+        "start": 19.44,
+        "end": 19.8
+      },
+      {
+        "word": "Want",
+        "start": 23.52,
+        "end": 23.74
+      },
+      {
+        "word": "to",
+        "start": 23.74,
+        "end": 23.9
+      },
+      {
+        "word": "try",
+        "start": 23.9,
+        "end": 24.12
+      },
+      {
+        "word": "it?",
+        "start": 24.12,
+        "end": 24.58
+      },
+      {
+        "word": "Message",
+        "start": 25.22,
+        "end": 25.52
+      },
+      {
+        "word": "school",
+        "start": 25.52,
+        "end": 25.88
+      },
+      {
+        "word": "on",
+        "start": 25.88,
+        "end": 26.08
+      },
+      {
+        "word": "WhatsApp.",
+        "start": 26.08,
+        "end": 26.56
+      }
+    ]
+  },
+  {
+    "file": "campaigns/V01/audio/ai-v01/mix-status.wav",
+    "text": "Three record books. One school. A parent asks, how is my child doing this term? You open one book for fees, another for attendance, and a third for grades. In the Corex High School demo, you can explore all three. Want to try it? Reply school.",
+    "words": [
+      {
+        "word": "Three",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "record",
+        "start": 0.48,
+        "end": 0.86
+      },
+      {
+        "word": "books.",
+        "start": 0.86,
+        "end": 1.38
+      },
+      {
+        "word": "One",
+        "start": 2.04,
+        "end": 2.24
+      },
+      {
+        "word": "school.",
+        "start": 2.24,
+        "end": 2.74
+      },
+      {
+        "word": "A",
+        "start": 3.66,
+        "end": 3.78
+      },
+      {
+        "word": "parent",
+        "start": 3.78,
+        "end": 4.0
+      },
+      {
+        "word": "asks,",
+        "start": 4.0,
+        "end": 4.48
+      },
+      {
+        "word": "how",
+        "start": 5.2,
+        "end": 5.34
+      },
+      {
+        "word": "is",
+        "start": 5.34,
+        "end": 5.5
+      },
+      {
+        "word": "my",
+        "start": 5.5,
+        "end": 5.72
+      },
+      {
+        "word": "child",
+        "start": 5.72,
+        "end": 6.08
+      },
+      {
+        "word": "doing",
+        "start": 6.08,
+        "end": 6.3
+      },
+      {
+        "word": "this",
+        "start": 6.3,
+        "end": 6.54
+      },
+      {
+        "word": "term?",
+        "start": 6.54,
+        "end": 7.12
+      },
+      {
+        "word": "You",
+        "start": 8.24,
+        "end": 8.42
+      },
+      {
+        "word": "open",
+        "start": 8.42,
+        "end": 8.68
+      },
+      {
+        "word": "one",
+        "start": 8.68,
+        "end": 9.0
+      },
+      {
+        "word": "book",
+        "start": 9.0,
+        "end": 9.2
+      },
+      {
+        "word": "for",
+        "start": 9.2,
+        "end": 9.42
+      },
+      {
+        "word": "fees,",
+        "start": 9.42,
+        "end": 9.94
+      },
+      {
+        "word": "another",
+        "start": 10.76,
+        "end": 10.98
+      },
+      {
+        "word": "for",
+        "start": 10.98,
+        "end": 11.34
+      },
+      {
+        "word": "attendance,",
+        "start": 11.34,
+        "end": 11.72
+      },
+      {
+        "word": "and",
+        "start": 12.24,
+        "end": 12.68
+      },
+      {
+        "word": "a",
+        "start": 12.68,
+        "end": 12.86
+      },
+      {
+        "word": "third",
+        "start": 12.86,
+        "end": 13.1
+      },
+      {
+        "word": "for",
+        "start": 13.1,
+        "end": 13.38
+      },
+      {
+        "word": "grades.",
+        "start": 13.38,
+        "end": 13.92
+      },
+      {
+        "word": "In",
+        "start": 15.88,
+        "end": 16.3
+      },
+      {
+        "word": "the",
+        "start": 16.3,
+        "end": 16.56
+      },
+      {
+        "word": "Corex",
+        "start": 16.56,
+        "end": 16.82
+      },
+      {
+        "word": "High",
+        "start": 16.82,
+        "end": 17.06
+      },
+      {
+        "word": "School",
+        "start": 17.06,
+        "end": 17.3
+      },
+      {
+        "word": "demo,",
+        "start": 17.3,
+        "end": 17.76
+      },
+      {
+        "word": "you",
+        "start": 18.48,
+        "end": 18.54
+      },
+      {
+        "word": "can",
+        "start": 18.54,
+        "end": 18.82
+      },
+      {
+        "word": "explore",
+        "start": 18.82,
+        "end": 19.06
+      },
+      {
+        "word": "all",
+        "start": 19.06,
+        "end": 19.44
+      },
+      {
+        "word": "three.",
+        "start": 19.44,
+        "end": 19.8
+      },
+      {
+        "word": "Want",
+        "start": 23.52,
+        "end": 23.74
+      },
+      {
+        "word": "to",
+        "start": 23.74,
+        "end": 23.9
+      },
+      {
+        "word": "try",
+        "start": 23.9,
+        "end": 24.12
+      },
+      {
+        "word": "it?",
+        "start": 24.12,
+        "end": 24.56
+      },
+      {
+        "word": "Reply",
+        "start": 25.26,
+        "end": 25.46
+      },
+      {
+        "word": "school.",
+        "start": 25.46,
+        "end": 26.0
+      }
+    ]
+  }
+]

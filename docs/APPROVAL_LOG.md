@@ -1,0 +1,60 @@
+# Approval log
+
+**2026-11-30 UTC · Kickoff approved**  
+Owner message: “Kickoff approved. Logo attached. Our team has 5 members. Use the brief’s colors and a natural English Voice. Keep additional spending at $0.”
+
+Scope: workspace setup and preparation of V01’s infographic plan. The supplied JPEG is the logo master. V01 is the proposed first post under the default sequence. Publication history is unknown. No campaign artifact has approval yet.
+
+**2026-11-30 UTC · Gate A submitted for review**  
+V01 infographic plan v01, SHA-256 f51717bffa7b53387f1d6e757e1d8f0cd3f8556697cbcf0f4323364d4e2e3c8f. Owner decision pending.
+
+**2026-11-30 UTC · Gate A approved**  
+Owner replied “Approve” directly to the approval request for V01 infographic plan v01. SHA-256 f51717bffa7b53387f1d6e757e1d8f0cd3f8556697cbcf0f4323364d4e2e3c8f. Production scope is static infographics and covers in both formats.
+
+**2026-11-30 UTC · Gate B submitted for review**  
+V01 infographic assets v01, manifest SHA-256 4b9344175a06fa302fbd4aecedd67c5ca5d39a220c3ff4f9ba8225aab1a6c019. Four frames in each aspect ratio plus one Status closing variant. Owner decision pending.
+
+**2026-11-30 UTC · Gate B revision requested and v02 submitted**  
+Owner requested a little text in the paper books and overall final improvements. Added generic illustrative register entries and refined phone-size presentation. V02 manifest SHA-256 537b117d7a6245f6f6f38f1dd99c217a6a7297cc2ccec9c89c26c98eaee60507. Awaiting owner approval.
+
+**2026-11-30 UTC · Gate B approved**  
+Owner replied “Nice. I approved” to the request for V01 infographic revision v02. Approved manifest SHA-256 537b117d7a6245f6f6f38f1dd99c217a6a7297cc2ccec9c89c26c98eaee60507. All nine PNGs and nine editable source files verified.
+
+**2026-11-30 UTC · Gate C submitted for review**  
+V01 video plan and script v01, manifest SHA-256 bca7e6fe9a3cafc1eb49adb76cc3812062e42c7b252c99fea06985f5bdb57b36. Owner decision pending.
+
+**2026-11-30 UTC · Gate C approved**  
+Owner replied “Looks great from my end. I approve” to the V01 video plan v01. Manifest SHA-256 bca7e6fe9a3cafc1eb49adb76cc3812062e42c7b252c99fea06985f5bdb57b36. The production voice is pending.
+
+**2026-12-01 UTC · Owner revised the narration workflow**  
+Use automatic AI speech in V01 and future productions. Present three auditions, continue the video preview with a provisional candidate, and retain the selected settings after the owner chooses. The previous manual-reading dependency is retired. This decision covers narration sourcing and measured timing. Existing Gate A–C approvals apply to the storyboard, script and artwork.
+
+**2026-12-01 UTC · Voice auditions and synchronized AI previews submitted**  
+Stock voices A, B and C rendered from the approved script. Voice A is provisional in the three previews. Await owner selection before promoting a persistent studio voice profile.
+
+**2026-12-01 UTC · Studio voice approved · pacing revision requested**  
+Owner selected “Let’s go with A” and asked to fix the breaks and pauses in the previews. Saved Kokoro af_heart at 0.96 speed with the auditioned pronunciations as the studio default. Revision v02 will tighten narration spacing and update the picture and captions for final review.
+
+**2026-12-01 UTC · Gate D submitted · V01 v02**  
+Full-resolution vertical, feed and Status files with selected Voice A and revised conversational pacing. Delivery manifest SHA-256 02d0a2f7ff71c8efaf29410415dc1b401b10c35a9178602d3512b4fdd0286622. Awaiting the owner’s final review for publication.
+
+**2026-12-01 · Gate D approved · V01 v02**  
+Owner message: “Approve V01 for publication”. Verified the delivery manifest 02d0a2f7ff71c8efaf29410415dc1b401b10c35a9178602d3512b4fdd0286622 and the seven media, subtitle and cover files on disk and in the delivery ZIP. V01 is approved for publication. Actual publication remains unconfirmed. V02 is the next organic post.
+
+**2026-12-01 · Gate A submitted · V02 infographic plan v01**  
+Plan SHA-256 beff20b568b2280b5580c0cd46266c17273f3213c831592136e62fc346607f94. Owner review pending.
+
+**2026-12-01 · V01 v03 Gate 1 submitted for review**  
+The owner requested a school ad redesign following the attached v03 brief. V02 is paused at its pending plan approval. The team audited the three v02 exports, verified the High School demo and supplied a written storyboard, narration and source evidence. Gate A manifest SHA-256 3dee01915f375b388e4136224fbb93cfd6454884544954db5bc73956a48d0fe7. Owner approval of the v03 plan is pending. V01 v02 retains its earlier approval and publication remains unconfirmed.
+
+**2026-12-01 · V01 v03 Gate 1 revision 2 submitted**  
+The owner selected the attached fifteen-panel infographic sheet as the artwork source. The updated plan follows its five panels across feed, Reels and Status. It retains the supplied laptop with verified demo inserts and proposes freshly typeset lettering for mobile legibility. Approval is pending. Manifest SHA-256 ca1ec00ac8f1cb0a3e1da216d9297a241eb50bff27185a1739e8db67a2785708.
+
+**2026-12-02 · Gate A approved with seven refinements · V01 v03 plan r02**  
+Owner: “The revised Gate 1 plan is approved, subject to the following refinements.” Full approval and refinements recorded in PRODUCTION_STATE.json. Authorized scope is static production and quality review. Approved plan manifest ca1ec00ac8f1cb0a3e1da216d9297a241eb50bff27185a1739e8db67a2785708.
+
+**2026-12-02 · V01 v03 Gate B keyframes submitted · r01**  
+The studio submitted 19 full-resolution static frames covering feed, Reels and WhatsApp Status. Independent phone-width review confirmed the updated paper-to-screen seam, contact shadows and complete English grade-book column. Main and Status Voice A timing guides accompany the artwork. Manifest SHA-256 202017c1663441a1730daa84ef19369e51dd534ad74e1570f8d1193567488819. Owner approval is pending.
+
+**2026-12-06 · V01 v03 static keyframes approved · Gate B r01**  
+Owner replied “Looks great” directly to the static design approval question. Verified every file in manifest 202017c1663441a1730daa84ef19369e51dd534ad74e1570f8d1193567488819. Proceed to internal motion and audio under the v03 brief, section 11, using the reviewed timing guide and Voice A. Final publication approval is pending.

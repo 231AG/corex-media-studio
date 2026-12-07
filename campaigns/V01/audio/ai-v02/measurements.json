@@ -1,0 +1,350 @@
+{
+  "sample_rate": 48000,
+  "channels": 2,
+  "music": {
+    "LUFS": -33.5,
+    "dBTP": -21.28,
+    "LRA_LU": 2.4
+  },
+  "sfx": {
+    "LUFS": -46.08,
+    "dBTP": -29.37,
+    "LRA_LU": 4.2
+  },
+  "variants": {
+    "main": {
+      "mix": {
+        "LUFS": -15.21,
+        "dBTP": -2.16,
+        "LRA_LU": 2.0
+      },
+      "voice": {
+        "LUFS": -15.28,
+        "dBTP": -2.31,
+        "LRA_LU": 1.9
+      },
+      "frames": 530,
+      "speech_vs_music_dB_RMS": 17.55,
+      "emphasis_reference": "word offsets from source",
+      "timeline": {
+        "fps": 30,
+        "totalFrames": 530,
+        "sceneFrames": {
+          "cover": 0,
+          "question": 71,
+          "entries": 168,
+          "demo": 313,
+          "action": 421
+        },
+        "secondHookFrame": 43,
+        "entryFrames": [
+          205,
+          243,
+          288
+        ],
+        "ctaFullFrame": 435
+      },
+      "phrases": [
+        {
+          "file": "01.wav",
+          "sha256": "b06fd0d664a8addb312d96efb0d2e829b730ce329e314b46cd6fb5002c5f83a5",
+          "source_seconds": 1.6375,
+          "source_in": 0.26,
+          "source_out": 1.6375,
+          "used_seconds": 1.3775,
+          "start": 0.045,
+          "speech_end": 1.423,
+          "caption_end": 1.423,
+          "text": "Three record books."
+        },
+        {
+          "file": "02.wav",
+          "sha256": "75c8ea190027ac066831d35c01a3f3ae078f371aaeb5b682a2ece17b957f451e",
+          "source_seconds": 1.0875,
+          "source_in": 0.0,
+          "source_out": 0.66,
+          "used_seconds": 0.66,
+          "start": 1.423,
+          "speech_end": 2.083,
+          "caption_end": 2.183,
+          "text": "One school."
+        },
+        {
+          "file": "03.wav",
+          "sha256": "f5099c2c3bc00c44ece40e1daa8e9873f2b3c9df4c728ea8ffde2a1f95e88e01",
+          "source_seconds": 1.45,
+          "source_in": 0.28,
+          "source_out": 1.45,
+          "used_seconds": 1.17,
+          "start": 2.422,
+          "speech_end": 3.592,
+          "caption_end": 3.592,
+          "text": "A parent asks,"
+        },
+        {
+          "file": "04.wav",
+          "sha256": "15384584f4db18ed73a75e55e6714ec56cdf2c9f6dee066409a0acaf3b612157",
+          "source_seconds": 2.1,
+          "source_in": 0.0,
+          "source_out": 1.66,
+          "used_seconds": 1.66,
+          "start": 3.592,
+          "speech_end": 5.253,
+          "caption_end": 5.353,
+          "text": "“How is my child\ndoing this term?”"
+        },
+        {
+          "file": "05.wav",
+          "sha256": "b7893aa3658871bef68dc35611a0ae6e6b113a1f231aea57fb599cd9357ffe12",
+          "source_seconds": 2.1875,
+          "source_in": 0.3,
+          "source_out": 2.1875,
+          "used_seconds": 1.8875,
+          "start": 5.673,
+          "speech_end": 7.56,
+          "caption_end": 7.56,
+          "text": "You open one book for fees,"
+        },
+        {
+          "file": "06.wav",
+          "sha256": "a4b92fd7cc8ac4968ec1158602751ba8452f72ed29abfd9de5e85d92bb6890a9",
+          "source_seconds": 1.2625,
+          "source_in": 0.0,
+          "source_out": 1.2625,
+          "used_seconds": 1.2625,
+          "start": 7.56,
+          "speech_end": 8.822,
+          "caption_end": 8.822,
+          "text": "another for attendance,"
+        },
+        {
+          "file": "07.wav",
+          "sha256": "5819446b524c1bafe2bd855293ee8cffcb6db42fc55f460bf5080dbea38976de",
+          "source_seconds": 1.725,
+          "source_in": 0.0,
+          "source_out": 1.31,
+          "used_seconds": 1.31,
+          "start": 8.822,
+          "speech_end": 10.133,
+          "caption_end": 10.232,
+          "text": "and a third for grades."
+        },
+        {
+          "file": "08.wav",
+          "sha256": "48eb95d018a73dbd335392ae0932d51c2e2fd684ecf08d87f3a809099fc46f27",
+          "source_seconds": 2.125,
+          "source_in": 0.3,
+          "source_out": 2.125,
+          "used_seconds": 1.825,
+          "start": 10.512,
+          "speech_end": 12.338,
+          "caption_end": 12.338,
+          "text": "In the Corex High School demo,"
+        },
+        {
+          "file": "09.wav",
+          "sha256": "d5be40c07127d60904d3d7059fee88b8427bdcd0c48b47fa08cfd5b98c7c3901",
+          "source_seconds": 1.775,
+          "source_in": 0.0,
+          "source_out": 1.33,
+          "used_seconds": 1.33,
+          "start": 12.338,
+          "speech_end": 13.668,
+          "caption_end": 13.768,
+          "text": "you can explore all three."
+        },
+        {
+          "file": "10.wav",
+          "sha256": "fd50699d7f912c2f27418b0c7bb3c017ef1df10219eecdf78a3e66f60a56e3f2",
+          "source_seconds": 1.3625,
+          "source_in": 0.285,
+          "source_out": 1.3625,
+          "used_seconds": 1.0775,
+          "start": 14.107,
+          "speech_end": 15.185,
+          "caption_end": 15.185,
+          "text": "Want to try it?"
+        },
+        {
+          "file": "11-main.wav",
+          "sha256": "f323e646da4347f65cadd36bc6102184ab7ae41f08753aae6a75a3da5890004c",
+          "source_seconds": 1.8625,
+          "source_in": 0.0,
+          "source_out": 1.48,
+          "used_seconds": 1.48,
+          "start": 15.185,
+          "speech_end": 16.665,
+          "caption_end": 16.765,
+          "text": "Message SCHOOL on WhatsApp."
+        }
+      ]
+    },
+    "status": {
+      "mix": {
+        "LUFS": -15.18,
+        "dBTP": -2.04,
+        "LRA_LU": 5.1
+      },
+      "voice": {
+        "LUFS": -15.23,
+        "dBTP": -2.2,
+        "LRA_LU": 5.2
+      },
+      "frames": 530,
+      "speech_vs_music_dB_RMS": 17.61,
+      "emphasis_reference": "word offsets from source",
+      "timeline": {
+        "fps": 30,
+        "totalFrames": 530,
+        "sceneFrames": {
+          "cover": 0,
+          "question": 71,
+          "entries": 168,
+          "demo": 313,
+          "action": 421
+        },
+        "secondHookFrame": 43,
+        "entryFrames": [
+          205,
+          243,
+          288
+        ],
+        "ctaFullFrame": 435
+      },
+      "phrases": [
+        {
+          "file": "01.wav",
+          "sha256": "b06fd0d664a8addb312d96efb0d2e829b730ce329e314b46cd6fb5002c5f83a5",
+          "source_seconds": 1.6375,
+          "source_in": 0.26,
+          "source_out": 1.6375,
+          "used_seconds": 1.3775,
+          "start": 0.045,
+          "speech_end": 1.423,
+          "caption_end": 1.423,
+          "text": "Three record books."
+        },
+        {
+          "file": "02.wav",
+          "sha256": "75c8ea190027ac066831d35c01a3f3ae078f371aaeb5b682a2ece17b957f451e",
+          "source_seconds": 1.0875,
+          "source_in": 0.0,
+          "source_out": 0.66,
+          "used_seconds": 0.66,
+          "start": 1.423,
+          "speech_end": 2.083,
+          "caption_end": 2.183,
+          "text": "One school."
+        },
+        {
+          "file": "03.wav",
+          "sha256": "f5099c2c3bc00c44ece40e1daa8e9873f2b3c9df4c728ea8ffde2a1f95e88e01",
+          "source_seconds": 1.45,
+          "source_in": 0.28,
+          "source_out": 1.45,
+          "used_seconds": 1.17,
+          "start": 2.422,
+          "speech_end": 3.592,
+          "caption_end": 3.592,
+          "text": "A parent asks,"
+        },
+        {
+          "file": "04.wav",
+          "sha256": "15384584f4db18ed73a75e55e6714ec56cdf2c9f6dee066409a0acaf3b612157",
+          "source_seconds": 2.1,
+          "source_in": 0.0,
+          "source_out": 1.66,
+          "used_seconds": 1.66,
+          "start": 3.592,
+          "speech_end": 5.253,
+          "caption_end": 5.353,
+          "text": "“How is my child\ndoing this term?”"
+        },
+        {
+          "file": "05.wav",
+          "sha256": "b7893aa3658871bef68dc35611a0ae6e6b113a1f231aea57fb599cd9357ffe12",
+          "source_seconds": 2.1875,
+          "source_in": 0.3,
+          "source_out": 2.1875,
+          "used_seconds": 1.8875,
+          "start": 5.673,
+          "speech_end": 7.56,
+          "caption_end": 7.56,
+          "text": "You open one book for fees,"
+        },
+        {
+          "file": "06.wav",
+          "sha256": "a4b92fd7cc8ac4968ec1158602751ba8452f72ed29abfd9de5e85d92bb6890a9",
+          "source_seconds": 1.2625,
+          "source_in": 0.0,
+          "source_out": 1.2625,
+          "used_seconds": 1.2625,
+          "start": 7.56,
+          "speech_end": 8.822,
+          "caption_end": 8.822,
+          "text": "another for attendance,"
+        },
+        {
+          "file": "07.wav",
+          "sha256": "5819446b524c1bafe2bd855293ee8cffcb6db42fc55f460bf5080dbea38976de",
+          "source_seconds": 1.725,
+          "source_in": 0.0,
+          "source_out": 1.31,
+          "used_seconds": 1.31,
+          "start": 8.822,
+          "speech_end": 10.133,
+          "caption_end": 10.232,
+          "text": "and a third for grades."
+        },
+        {
+          "file": "08.wav",
+          "sha256": "48eb95d018a73dbd335392ae0932d51c2e2fd684ecf08d87f3a809099fc46f27",
+          "source_seconds": 2.125,
+          "source_in": 0.3,
+          "source_out": 2.125,
+          "used_seconds": 1.825,
+          "start": 10.512,
+          "speech_end": 12.338,
+          "caption_end": 12.338,
+          "text": "In the Corex High School demo,"
+        },
+        {
+          "file": "09.wav",
+          "sha256": "d5be40c07127d60904d3d7059fee88b8427bdcd0c48b47fa08cfd5b98c7c3901",
+          "source_seconds": 1.775,
+          "source_in": 0.0,
+          "source_out": 1.33,
+          "used_seconds": 1.33,
+          "start": 12.338,
+          "speech_end": 13.668,
+          "caption_end": 13.768,
+          "text": "you can explore all three."
+        },
+        {
+          "file": "10.wav",
+          "sha256": "fd50699d7f912c2f27418b0c7bb3c017ef1df10219eecdf78a3e66f60a56e3f2",
+          "source_seconds": 1.3625,
+          "source_in": 0.285,
+          "source_out": 1.3625,
+          "used_seconds": 1.0775,
+          "start": 14.107,
+          "speech_end": 15.185,
+          "caption_end": 15.185,
+          "text": "Want to try it?"
+        },
+        {
+          "file": "11-status.wav",
+          "sha256": "bcf18ed25d819a688c8e91727a59c0d6af2199f2fb2cfbac7d1da584197e3b39",
+          "source_seconds": 1.2,
+          "source_in": 0.0,
+          "source_out": 0.785,
+          "used_seconds": 0.785,
+          "start": 15.185,
+          "speech_end": 15.97,
+          "caption_end": 16.07,
+          "text": "Reply SCHOOL."
+        }
+      ]
+    }
+  }
+}

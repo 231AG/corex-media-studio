@@ -1,0 +1,21 @@
+node_modules/
+.cache/
+.env*
+!.env.example
+*.pem
+*.key
+# Retain only the privacy-reviewed reference crops linked by campaign evidence.
+assets/screenshots/raw/*
+!assets/screenshots/raw/V01_highschool_admin_navigation.png
+!assets/screenshots/raw/V01_school_site_heading.png
+!assets/screenshots/raw/V02_finance_accountant_transaction_headers.png
+!assets/screenshots/raw/V02_finance_accountant_transactions_heading.png
+!assets/screenshots/raw/V02_finance_accountant_type_account_filters.png
+private/
+tmp/
+out/
+__pycache__/
+
+# Work-in-progress encodes are renamed after successful completion.
+campaigns/V01/revisions/v03/motion/tmp*/
+*.tmp.mp4

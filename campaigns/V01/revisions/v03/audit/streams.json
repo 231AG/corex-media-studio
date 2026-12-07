@@ -1,0 +1,68 @@
+{
+  "4x5": {
+    "video": {
+      "width": 1080,
+      "height": 1350,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "nb_frames": "530",
+      "duration": "17.666667"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "duration": "17.666000"
+    },
+    "bytes": 807058,
+    "full_decode": "PASS"
+  },
+  "9x16": {
+    "video": {
+      "width": 1080,
+      "height": 1920,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "nb_frames": "530",
+      "duration": "17.666667"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "duration": "17.666000"
+    },
+    "bytes": 806830,
+    "full_decode": "PASS"
+  },
+  "status": {
+    "video": {
+      "width": 1080,
+      "height": 1920,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "nb_frames": "530",
+      "duration": "17.666667"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "duration": "17.666000"
+    },
+    "bytes": 791842,
+    "full_decode": "PASS"
+  }
+}

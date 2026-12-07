@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="#EDF6F4" />
+<g id="parent-question">
+<text x="80" y="222" font-family="Inter, sans-serif" font-size="98" font-weight="650" letter-spacing="-3" fill="#064843">How is my child</text>
+<text x="80" y="329" font-family="Inter, sans-serif" font-size="98" font-weight="650" letter-spacing="-3" fill="#064843">doing this term?</text>
+</g>
+<g id="ruled-page-1">
+  <rect x="87" y="636" width="274" height="264" fill="#CEE0DA"/>
+  <path d="M82 630h251l23 23v241h-274Z" fill="#FFFFFF" stroke="#7B9E93" stroke-width="2"/>
+  <path d="M333 630v23h23" fill="#DAE8E3" stroke="#7B9E93" stroke-width="1.6"/>
+  <path d="M97 642v240" stroke="#B5CFC3" stroke-width="2"/>
+  <text x="112" y="708" font-family="Inter, sans-serif" font-size="33" font-weight="500" fill="#395D55">Fee item</text>
+  <text x="112" y="779" font-family="Inter, sans-serif" font-size="46" font-weight="620" letter-spacing="-1.3" fill="#064843">Tuition</text>
+  <path d="M112 793H337" stroke="#A7C3B9" stroke-width="2"/>
+  <path d="M112 833H337 M112 867H337" stroke="#C9DAD4" stroke-width="2"/>
+</g>
+<g id="support-1">
+<text x="82" y="971" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">Fees in</text>
+<text x="82" y="1024" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">one book.</text>
+</g>
+<g id="ruled-page-2">
+  <rect x="403" y="636" width="274" height="264" fill="#CEE0DA"/>
+  <path d="M398 630h251l23 23v241h-274Z" fill="#FFFFFF" stroke="#7B9E93" stroke-width="2"/>
+  <path d="M649 630v23h23" fill="#DAE8E3" stroke="#7B9E93" stroke-width="1.6"/>
+  <path d="M413 642v240" stroke="#EF6C2F" stroke-width="2"/>
+  <text x="428" y="708" font-family="Inter, sans-serif" font-size="33" font-weight="500" fill="#395D55">Roll call</text>
+  <text x="428" y="779" font-family="Inter, sans-serif" font-size="46" font-weight="620" letter-spacing="-1.3" fill="#064843">Present</text>
+  <path d="M428 793H653" stroke="#A7C3B9" stroke-width="2"/>
+  <path d="M428 833H653 M428 867H653" stroke="#C9DAD4" stroke-width="2"/>
+</g>
+<g id="support-2">
+<text x="398" y="971" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">Attendance</text>
+<text x="398" y="1024" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">in another.</text>
+</g>
+<g id="ruled-page-3">
+  <rect x="719" y="636" width="274" height="264" fill="#CEE0DA"/>
+  <path d="M714 630h251l23 23v241h-274Z" fill="#FFFFFF" stroke="#7B9E93" stroke-width="2"/>
+  <path d="M965 630v23h23" fill="#DAE8E3" stroke="#7B9E93" stroke-width="1.6"/>
+  <path d="M729 642v240" stroke="#B5CFC3" stroke-width="2"/>
+  <text x="744" y="708" font-family="Inter, sans-serif" font-size="33" font-weight="500" fill="#395D55">Subject</text>
+  <text x="744" y="779" font-family="Inter, sans-serif" font-size="46" font-weight="620" letter-spacing="-1.3" fill="#064843">English</text>
+  <path d="M744 793H969" stroke="#A7C3B9" stroke-width="2"/>
+  <path d="M744 833H969 M744 867H969" stroke="#C9DAD4" stroke-width="2"/>
+</g>
+<g id="support-3">
+<text x="714" y="971" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">Grades in</text>
+<text x="714" y="1024" font-family="Inter, sans-serif" font-size="42" font-weight="530" letter-spacing="-1.5" fill="#173532">a third.</text>
+</g>
+</svg>

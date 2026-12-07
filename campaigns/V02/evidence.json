@@ -1,0 +1,123 @@
+{
+  "post": "V02",
+  "verified_utc": "2026-12-01T14:20:52+00:00",
+  "sources": [
+    {
+      "url": "https://www.corexlr.com/",
+      "category": "official_site",
+      "inspection": "Public home, then official Finance product page."
+    },
+    {
+      "url": "https://www.corexlr.com/software/finance",
+      "category": "product_page",
+      "inspection": "Financial Management. Modules include Income and expenses and Accounts. Accounts lists Cash, bank and mobile money. Both product CTA and footer point to WhatsApp +231 770 021 026. Product gallery serves marketing previews; uses of real proof in this post come from direct demo navigation."
+    },
+    {
+      "url": "https://demo-finance.corexlr.com/login?role=accountant",
+      "category": "published_demo_entry",
+      "inspection": "Accountant role link on official Finance page opened prefilled sample sign-in. Followed published sign-in with isolated Chromium."
+    },
+    {
+      "url": "https://demo-finance.corexlr.com/transactions",
+      "category": "actual_demo",
+      "inspection": "Followed Transactions in accountant navigation. Observed read-only type filter options All types, Income, Expense, Transfer. Account filter named three sample accounts whose labels include cash, bank and mobile money. The transaction headings are Date, Details, Account, Amount. No new entry, account modification, export or external payment performed."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Explore the Corex Finance demo and its Transactions view.",
+      "status": "verified_authenticated_sample_demo"
+    },
+    {
+      "claim": "The Transactions screen offers income and expense type filters and a choice of sample cash, bank and mobile-money accounts.",
+      "status": "verified_filter_options",
+      "limit": "Option labels observed. No transaction creation or account integration test."
+    },
+    {
+      "claim": "A receipt example reading Customer deposit explains the payment’s purpose.",
+      "status": "proposed_anonymous_educational_illustration",
+      "limit": "Keep as drawn paper example. It is not a customer record or a screenshot."
+    }
+  ],
+  "limits": [
+    "No evidence of bank or mobile-money provider integrations, auto-reconciliation, automatic imports or incoming money notification.",
+    "Avoid customer names, transaction descriptions, amounts, balances, account identifiers and bank/operator marks."
+  ],
+  "assets": [
+    {
+      "file": "assets/screenshots/raw/V02_finance_accountant_type_account_filters.png",
+      "type": "actual_demo",
+      "url": "https://demo-finance.corexlr.com/transactions",
+      "role": "Accountant, official public sample demo",
+      "captured_utc": "2026-12-01T14:20:11+00:00",
+      "viewport_css_px": [
+        1440,
+        900
+      ],
+      "device_scale_factor": 2,
+      "image_px": [
+        792,
+        88
+      ],
+      "sha256": "71cc019e96e8a76afeb64baa6033b881f33289fb325c3df8132c2216b7962ade",
+      "observed_feature": "Default filter labels “All types” and “All accounts”",
+      "crop": "Adjacent dropdown controls, x272..668 and y265.83..309.83 CSS px; no account names or option contents in pixels.",
+      "redactions": "No masks necessary after element clipping. Inspected output pixels; no people, account identifiers, amounts or credentials visible.",
+      "permission": "Owner-requested first-party Corex campaign source review, subject to Gate A and B approval.",
+      "claim_status": "verified_visual"
+    },
+    {
+      "file": "assets/screenshots/raw/V02_finance_accountant_transactions_heading.png",
+      "type": "actual_demo",
+      "url": "https://demo-finance.corexlr.com/transactions",
+      "role": "Accountant, official public sample demo",
+      "captured_utc": "2026-12-01T14:20:13+00:00",
+      "viewport_css_px": [
+        1440,
+        900
+      ],
+      "device_scale_factor": 2,
+      "image_px": [
+        502,
+        76
+      ],
+      "sha256": "65d511af54aede9434ba3c63ed352c0f24de40704d4a0935731f4b2b5ad0b043",
+      "observed_feature": "Transactions",
+      "crop": "Heading element only.",
+      "redactions": "No masks necessary after element clipping. Inspected output pixels; no people, account identifiers, amounts or credentials visible.",
+      "permission": "Owner-requested first-party Corex campaign source review, subject to Gate A and B approval.",
+      "claim_status": "verified_visual"
+    },
+    {
+      "file": "assets/screenshots/raw/V02_finance_accountant_transaction_headers.png",
+      "type": "actual_demo",
+      "url": "https://demo-finance.corexlr.com/transactions",
+      "role": "Accountant, official public sample demo",
+      "captured_utc": "2026-12-01T14:18:42+00:00",
+      "viewport_css_px": [
+        1440,
+        900
+      ],
+      "device_scale_factor": 2,
+      "image_px": [
+        2268,
+        92
+      ],
+      "sha256": "92a51902d9cc71ba8d630bee2fca21c7e902ffebd71b8784d4a05b1d6e19b393",
+      "observed_feature": "Date, Details, Account, Amount",
+      "crop": "Entire table heading element only; no data rows.",
+      "redactions": "No masks necessary after element clipping. Inspected output pixels; no people, account identifiers, amounts or credentials visible.",
+      "permission": "Owner-requested first-party Corex campaign source review, subject to Gate A and B approval.",
+      "claim_status": "verified_visual"
+    }
+  ],
+  "cta": {
+    "number": "+231 770 021 026",
+    "destination": "https://wa.me/231770021026",
+    "source": "https://www.corexlr.com/software/finance",
+    "status": "public destination verified",
+    "keyword": "FINANCE",
+    "keyword_source": "Active workbook, V02 visual brief",
+    "limit": "Campaign invitation. Automated routing and response times are untested."
+  }
+}

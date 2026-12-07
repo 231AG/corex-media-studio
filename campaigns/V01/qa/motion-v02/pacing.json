@@ -1,0 +1,32 @@
+[
+  {
+    "path": "campaigns/V01/audio/ai-v01/voice-main.wav",
+    "duration": 30.0,
+    "lufs": -15.1,
+    "true_peak": -1.98,
+    "max_internal_gap": 3.767,
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  },
+  {
+    "path": "campaigns/V01/audio/ai-v02/voice-main.wav",
+    "duration": 17.666667,
+    "lufs": -15.28,
+    "true_peak": -2.31,
+    "max_internal_gap": 0.503,
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0"
+      }
+    ]
+  }
+]
