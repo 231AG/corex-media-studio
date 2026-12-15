@@ -1,0 +1,38 @@
+{
+  "COREX_V02-B_feed.mp4": {
+    "duration": 32.2,
+    "rate": 1,
+    "muted": false,
+    "audioBytes": 913944,
+    "width": 1080,
+    "height": 1350,
+    "frames": 966,
+    "dropped": 184,
+    "ended": true,
+    "error": null
+  },
+  "COREX_V02-C_status.mp4": {
+    "duration": 34.6,
+    "rate": 1,
+    "muted": false,
+    "audioBytes": 982490,
+    "width": 1080,
+    "height": 1920,
+    "frames": 1038,
+    "dropped": 182,
+    "ended": true,
+    "error": null
+  },
+  "COREX_V02-A_reels.mp4": {
+    "duration": 32.8,
+    "rate": 1,
+    "muted": false,
+    "audioBytes": 928475,
+    "width": 1080,
+    "height": 1920,
+    "frames": 984,
+    "dropped": 55,
+    "ended": true,
+    "error": null
+  }
+}

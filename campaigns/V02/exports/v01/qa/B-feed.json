@@ -1,0 +1,19 @@
+{
+  "name": "COREX_V02-B_feed.mp4",
+  "sha256": "54f0d8e8cc050081ddd2c1e7c1018a5afc5b6f67a429dd8a5a31160f48e50b09",
+  "bytes": 3929163,
+  "height": 1350,
+  "width": 1080,
+  "frames": 966,
+  "fps": 30,
+  "duration": 32.2,
+  "video": "H.264 yuv420p",
+  "audio": "AAC 48 kHz stereo",
+  "LUFS": -15.11,
+  "dBTP": -2.84,
+  "captions": 13,
+  "min_caption_ink_pixels": 778,
+  "min_frame_green_range": 168,
+  "settled_cta_frames": 162,
+  "cta_max_mean_green_drift": 0.042
+}

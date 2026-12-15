@@ -1,0 +1,654 @@
+[
+  {
+    "file": "campaigns/V02/previews/v01/COREX_V02-A_preview_v01.mp4",
+    "text": "Your business is making money, but do you know where it's going? When the records are scattered, one payment can be hard to trace. With CoreX Finance, you can record transactions and track income and expenses in one place. Choose Mobile Money. Here's a fuel expense for $3,300 Liberian dollars. Try the live demo today or message finance on WhatsApp. Corex digital solutions.",
+    "words": [
+      {
+        "word": "Your",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "business",
+        "start": 0.5,
+        "end": 0.86
+      },
+      {
+        "word": "is",
+        "start": 0.86,
+        "end": 1.18
+      },
+      {
+        "word": "making",
+        "start": 1.18,
+        "end": 1.48
+      },
+      {
+        "word": "money,",
+        "start": 1.48,
+        "end": 1.92
+      },
+      {
+        "word": "but",
+        "start": 2.18,
+        "end": 2.36
+      },
+      {
+        "word": "do",
+        "start": 2.36,
+        "end": 2.46
+      },
+      {
+        "word": "you",
+        "start": 2.46,
+        "end": 2.56
+      },
+      {
+        "word": "know",
+        "start": 2.56,
+        "end": 2.78
+      },
+      {
+        "word": "where",
+        "start": 2.78,
+        "end": 2.92
+      },
+      {
+        "word": "it's",
+        "start": 2.92,
+        "end": 3.16
+      },
+      {
+        "word": "going?",
+        "start": 3.16,
+        "end": 3.56
+      },
+      {
+        "word": "When",
+        "start": 4.6,
+        "end": 4.76
+      },
+      {
+        "word": "the",
+        "start": 4.76,
+        "end": 4.98
+      },
+      {
+        "word": "records",
+        "start": 4.98,
+        "end": 5.12
+      },
+      {
+        "word": "are",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "word": "scattered,",
+        "start": 5.44,
+        "end": 5.8
+      },
+      {
+        "word": "one",
+        "start": 6.4,
+        "end": 6.52
+      },
+      {
+        "word": "payment",
+        "start": 6.52,
+        "end": 6.78
+      },
+      {
+        "word": "can",
+        "start": 6.78,
+        "end": 6.98
+      },
+      {
+        "word": "be",
+        "start": 6.98,
+        "end": 7.16
+      },
+      {
+        "word": "hard",
+        "start": 7.16,
+        "end": 7.32
+      },
+      {
+        "word": "to",
+        "start": 7.32,
+        "end": 7.52
+      },
+      {
+        "word": "trace.",
+        "start": 7.52,
+        "end": 8.04
+      },
+      {
+        "word": "With",
+        "start": 9.36,
+        "end": 9.62
+      },
+      {
+        "word": "CoreX",
+        "start": 9.62,
+        "end": 10.02
+      },
+      {
+        "word": "Finance,",
+        "start": 10.02,
+        "end": 10.5
+      },
+      {
+        "word": "you",
+        "start": 10.96,
+        "end": 11.06
+      },
+      {
+        "word": "can",
+        "start": 11.06,
+        "end": 11.28
+      },
+      {
+        "word": "record",
+        "start": 11.28,
+        "end": 11.58
+      },
+      {
+        "word": "transactions",
+        "start": 11.58,
+        "end": 12.3
+      },
+      {
+        "word": "and",
+        "start": 12.3,
+        "end": 12.76
+      },
+      {
+        "word": "track",
+        "start": 12.76,
+        "end": 13.08
+      },
+      {
+        "word": "income",
+        "start": 13.08,
+        "end": 13.38
+      },
+      {
+        "word": "and",
+        "start": 13.38,
+        "end": 13.74
+      },
+      {
+        "word": "expenses",
+        "start": 13.74,
+        "end": 14.16
+      },
+      {
+        "word": "in",
+        "start": 14.16,
+        "end": 14.52
+      },
+      {
+        "word": "one",
+        "start": 14.52,
+        "end": 14.76
+      },
+      {
+        "word": "place.",
+        "start": 14.76,
+        "end": 15.42
+      },
+      {
+        "word": "Choose",
+        "start": 16.66,
+        "end": 16.66
+      },
+      {
+        "word": "Mobile",
+        "start": 16.66,
+        "end": 16.98
+      },
+      {
+        "word": "Money.",
+        "start": 16.98,
+        "end": 17.62
+      },
+      {
+        "word": "Here's",
+        "start": 18.68,
+        "end": 18.98
+      },
+      {
+        "word": "a",
+        "start": 18.98,
+        "end": 19.1
+      },
+      {
+        "word": "fuel",
+        "start": 19.1,
+        "end": 19.3
+      },
+      {
+        "word": "expense",
+        "start": 19.3,
+        "end": 19.78
+      },
+      {
+        "word": "for",
+        "start": 19.78,
+        "end": 20.14
+      },
+      {
+        "word": "$3",
+        "start": 20.14,
+        "end": 20.76
+      },
+      {
+        "word": ",300",
+        "start": 20.76,
+        "end": 21.26
+      },
+      {
+        "word": "Liberian",
+        "start": 21.26,
+        "end": 21.9
+      },
+      {
+        "word": "dollars.",
+        "start": 21.9,
+        "end": 23.54
+      },
+      {
+        "word": "Try",
+        "start": 25.62,
+        "end": 25.98
+      },
+      {
+        "word": "the",
+        "start": 25.98,
+        "end": 26.22
+      },
+      {
+        "word": "live",
+        "start": 26.22,
+        "end": 26.44
+      },
+      {
+        "word": "demo",
+        "start": 26.44,
+        "end": 26.74
+      },
+      {
+        "word": "today",
+        "start": 26.74,
+        "end": 27.1
+      },
+      {
+        "word": "or",
+        "start": 27.1,
+        "end": 27.64
+      },
+      {
+        "word": "message",
+        "start": 27.64,
+        "end": 27.98
+      },
+      {
+        "word": "finance",
+        "start": 27.98,
+        "end": 28.46
+      },
+      {
+        "word": "on",
+        "start": 28.46,
+        "end": 28.76
+      },
+      {
+        "word": "WhatsApp.",
+        "start": 28.76,
+        "end": 29.22
+      },
+      {
+        "word": "Corex",
+        "start": 29.22,
+        "end": 30.3
+      },
+      {
+        "word": "digital",
+        "start": 30.3,
+        "end": 30.6
+      },
+      {
+        "word": "solutions.",
+        "start": 30.6,
+        "end": 31.16
+      }
+    ]
+  },
+  {
+    "file": "/tmp/aac-phone.wav",
+    "text": "Your business is making money, but do you know where it's going? When the records are scattered, one payment can be hard to trace. With CoreX Finance, you can record transactions and track income and expenses in one place. Choose Mobile Money. Here's a fuel expense for $3,300 Liberian dollars. Try the live demo today or message finance on WhatsApp. Corex digital solutions.",
+    "words": [
+      {
+        "word": "Your",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "business",
+        "start": 0.5,
+        "end": 0.86
+      },
+      {
+        "word": "is",
+        "start": 0.86,
+        "end": 1.16
+      },
+      {
+        "word": "making",
+        "start": 1.16,
+        "end": 1.48
+      },
+      {
+        "word": "money,",
+        "start": 1.48,
+        "end": 1.94
+      },
+      {
+        "word": "but",
+        "start": 2.18,
+        "end": 2.36
+      },
+      {
+        "word": "do",
+        "start": 2.36,
+        "end": 2.46
+      },
+      {
+        "word": "you",
+        "start": 2.46,
+        "end": 2.54
+      },
+      {
+        "word": "know",
+        "start": 2.54,
+        "end": 2.78
+      },
+      {
+        "word": "where",
+        "start": 2.78,
+        "end": 2.92
+      },
+      {
+        "word": "it's",
+        "start": 2.92,
+        "end": 3.16
+      },
+      {
+        "word": "going?",
+        "start": 3.16,
+        "end": 3.56
+      },
+      {
+        "word": "When",
+        "start": 4.62,
+        "end": 4.76
+      },
+      {
+        "word": "the",
+        "start": 4.76,
+        "end": 4.98
+      },
+      {
+        "word": "records",
+        "start": 4.98,
+        "end": 5.12
+      },
+      {
+        "word": "are",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "word": "scattered,",
+        "start": 5.44,
+        "end": 5.82
+      },
+      {
+        "word": "one",
+        "start": 6.42,
+        "end": 6.52
+      },
+      {
+        "word": "payment",
+        "start": 6.52,
+        "end": 6.78
+      },
+      {
+        "word": "can",
+        "start": 6.78,
+        "end": 6.98
+      },
+      {
+        "word": "be",
+        "start": 6.98,
+        "end": 7.16
+      },
+      {
+        "word": "hard",
+        "start": 7.16,
+        "end": 7.32
+      },
+      {
+        "word": "to",
+        "start": 7.32,
+        "end": 7.52
+      },
+      {
+        "word": "trace.",
+        "start": 7.52,
+        "end": 8.06
+      },
+      {
+        "word": "With",
+        "start": 9.36,
+        "end": 9.62
+      },
+      {
+        "word": "CoreX",
+        "start": 9.62,
+        "end": 10.02
+      },
+      {
+        "word": "Finance,",
+        "start": 10.02,
+        "end": 10.5
+      },
+      {
+        "word": "you",
+        "start": 10.96,
+        "end": 11.06
+      },
+      {
+        "word": "can",
+        "start": 11.06,
+        "end": 11.28
+      },
+      {
+        "word": "record",
+        "start": 11.28,
+        "end": 11.58
+      },
+      {
+        "word": "transactions",
+        "start": 11.58,
+        "end": 12.3
+      },
+      {
+        "word": "and",
+        "start": 12.3,
+        "end": 12.76
+      },
+      {
+        "word": "track",
+        "start": 12.76,
+        "end": 13.08
+      },
+      {
+        "word": "income",
+        "start": 13.08,
+        "end": 13.4
+      },
+      {
+        "word": "and",
+        "start": 13.4,
+        "end": 13.74
+      },
+      {
+        "word": "expenses",
+        "start": 13.74,
+        "end": 14.16
+      },
+      {
+        "word": "in",
+        "start": 14.16,
+        "end": 14.52
+      },
+      {
+        "word": "one",
+        "start": 14.52,
+        "end": 14.74
+      },
+      {
+        "word": "place.",
+        "start": 14.74,
+        "end": 15.4
+      },
+      {
+        "word": "Choose",
+        "start": 16.66,
+        "end": 16.66
+      },
+      {
+        "word": "Mobile",
+        "start": 16.66,
+        "end": 16.98
+      },
+      {
+        "word": "Money.",
+        "start": 16.98,
+        "end": 17.62
+      },
+      {
+        "word": "Here's",
+        "start": 18.68,
+        "end": 18.98
+      },
+      {
+        "word": "a",
+        "start": 18.98,
+        "end": 19.1
+      },
+      {
+        "word": "fuel",
+        "start": 19.1,
+        "end": 19.3
+      },
+      {
+        "word": "expense",
+        "start": 19.3,
+        "end": 19.78
+      },
+      {
+        "word": "for",
+        "start": 19.78,
+        "end": 20.14
+      },
+      {
+        "word": "$3",
+        "start": 20.14,
+        "end": 20.76
+      },
+      {
+        "word": ",300",
+        "start": 20.76,
+        "end": 21.24
+      },
+      {
+        "word": "Liberian",
+        "start": 21.24,
+        "end": 21.88
+      },
+      {
+        "word": "dollars.",
+        "start": 21.88,
+        "end": 23.36
+      },
+      {
+        "word": "Try",
+        "start": 25.6,
+        "end": 25.98
+      },
+      {
+        "word": "the",
+        "start": 25.98,
+        "end": 26.22
+      },
+      {
+        "word": "live",
+        "start": 26.22,
+        "end": 26.44
+      },
+      {
+        "word": "demo",
+        "start": 26.44,
+        "end": 26.74
+      },
+      {
+        "word": "today",
+        "start": 26.74,
+        "end": 27.1
+      },
+      {
+        "word": "or",
+        "start": 27.1,
+        "end": 27.64
+      },
+      {
+        "word": "message",
+        "start": 27.64,
+        "end": 27.98
+      },
+      {
+        "word": "finance",
+        "start": 27.98,
+        "end": 28.46
+      },
+      {
+        "word": "on",
+        "start": 28.46,
+        "end": 28.76
+      },
+      {
+        "word": "WhatsApp.",
+        "start": 28.76,
+        "end": 29.22
+      },
+      {
+        "word": "Corex",
+        "start": 29.22,
+        "end": 30.28
+      },
+      {
+        "word": "digital",
+        "start": 30.28,
+        "end": 30.58
+      },
+      {
+        "word": "solutions.",
+        "start": 30.58,
+        "end": 31.16
+      }
+    ]
+  }
+]

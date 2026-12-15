@@ -1,0 +1,25 @@
+COREX FINANCE    /    V02
+Posting guide for the Corex team
+
+Wait for the owner’s publication approval. Start with V02-A. Open one video on your phone with sound on. Check the amount in Liberian dollars, the closing line and the demo address. Nothing has been posted automatically.
+
+1. Pick the file for your channel.
+
+   Facebook or LinkedIn feed      V02-A/COREX_V02-A_feed.mp4
+   Instagram or Facebook Reels    V02-A/COREX_V02-A_reels.mp4
+   WhatsApp Status                V02-A/COREX_V02-A_status.mp4
+
+   Use the Status file only on the Corex account that can answer replies.
+   The other two versions direct viewers to +231 770 021 026.
+
+2. Choose the matching cover if the app offers that option. Use the feed cover for feeds, portrait for Reels. Upload the MP4 as it is. Avoid cropping or adding more music. The captions are already visible. SRT files are included separately for accessibility. Check the platform preview for duplicate subtitles.
+
+3. Open posting/V02-A-captions.txt and copy just the text below your platform heading. The prefilled WhatsApp messages are editable. For Reels, use a supported clickable link location. For Status, share the tagged demo link in the same sequence. Test that the link opens the Finance Accountant sign-in before sharing. You can also use the direct demo link below.
+
+   https://demo-finance.corexlr.com/login?role=accountant
+
+4. After approval, post manually. Use the other hooks in comparable organic posting windows. B asks about income and expenses. C starts with cash, mobile money and bank transfers. Each has its own captions and links. Keep the same platform and placement for comparisons.
+
+5. In posting/performance-template.csv, log one row per post. Compare the same number of days after posting. Count a qualified inquiry when a prospect names a real need and requests a next step, such as a walkthrough. Use aggregates only. Leave unknowns blank. A click alone does not establish a demo visit. Start with no paid spend.
+
+The infographics folder contains the fifteen full-resolution images. Each layout uses one opening from A, B or C and scenes 02–05. For Status, use portrait 01–04 and the Status ending.

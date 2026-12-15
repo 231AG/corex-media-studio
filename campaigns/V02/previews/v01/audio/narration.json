@@ -1,0 +1,46 @@
+{
+  "voice": {
+    "id": "af_heart",
+    "speed": 0.96,
+    "locale": "en-us",
+    "audition": "audition-A.mp3"
+  },
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "takes": {
+    "hook": {
+      "text": "Your business is making money. But do you know where it’s going?",
+      "phones": "jʊɹ bˈɪznəs ɪz mˌeɪkɪŋ mˈʌni. bˌʌt dˈuː juː nˈoʊ wˌɛɹ ɪts ɡˈoʊɪŋ?",
+      "start_sample": 0,
+      "end_sample": 96000,
+      "sha256": "b8bcd2e9264e94a8789506a94781ddd2630270e54ab882a2aec7b6a1bc909aa2"
+    },
+    "records": {
+      "text": "When the records are scattered, one payment can be hard to trace.",
+      "phones": "wˌɛn ðə ɹˈɛkɚdz ɑːɹ skˈæɾɚd, wˈʌn pˈeɪmənt kæn biː hˈɑːɹd tə tɹˈeɪs.",
+      "start_sample": 0,
+      "end_sample": 97200,
+      "sha256": "b7d74db831e078b3f9dbfe68d84c606373bf730d838f172a08962d4515534262"
+    },
+    "solution": {
+      "text": "With Corex Finance, you can record transactions and track income and expenses in one place.",
+      "phones": "wɪð kˈɔːɹɛks fˈaɪnæns, juː kæn ɹᵻkˈɔːɹd tɹænsˈækʃənz ænd tɹˈæk ˈɪŋkʌm ænd ɛkspˈɛnsᵻz ɪn wˈʌn plˈeɪs.",
+      "start_sample": 0,
+      "end_sample": 156000,
+      "sha256": "00549f45c54c1023e8d1487dbc5497609379bf2b50c289008c87d26f4dfdec28"
+    },
+    "fuel": {
+      "text": "Choose mobile money. Here’s a fuel expense for three thousand three hundred Liberian dollars.",
+      "phones": "tʃˈuːz mˈoʊbəl mˈʌni. hˈɪɹz ɐ fjˈuːəl ɛkspˈɛns fɔːɹ θɹˈiː θˈaʊzənd θɹˈiː hˈʌndɹɪd laɪbˈiəɹiːən dˈɑːlɚz.",
+      "start_sample": 0,
+      "end_sample": 145200,
+      "sha256": "3083a49f3d5e2f6e729b33bf5a31b3e56f63a0060efe2c0365eca6d6a17ef2e7"
+    },
+    "invitation": {
+      "text": "Try the live demo today, or message FINANCE on WhatsApp. Corex Digital Solutions.",
+      "phones": "tɹˈaɪ ðə lˈaɪv dˈɛmoʊ tədˈeɪ, ɔːɹ mˈɛsɪdʒ fˈaɪnæns ˈɔn wˈʌtsˌæp. kˈɔːɹɛks dˈɪdʒɪɾəl səlˈuːʃənz.",
+      "start_sample": 0,
+      "end_sample": 151800,
+      "sha256": "5782e9ec71dec353d9ea678f9a18a6d9ba2979e349f7237b91a90123e6b14655"
+    }
+  }
+}

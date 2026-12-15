@@ -1,0 +1,953 @@
+{
+  "V02-A-feed": {
+    "height": 1350,
+    "frames": 984,
+    "opener": "feed-A",
+    "body": "feed-body",
+    "ending": "feed-end",
+    "sound": "A-main",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 2133,
+        "text": "Your business\nis making money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 2133,
+        "endMs": 3900,
+        "text": "But do you know\nwhere it’s going?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 4567,
+        "endMs": 6133,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 6133,
+        "endMs": 8167,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 9333,
+        "endMs": 10867,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 10867,
+        "endMs": 12533,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 12533,
+        "endMs": 15367,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 16233,
+        "endMs": 17800,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18600,
+        "endMs": 20033,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 20033,
+        "endMs": 22700,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 25667,
+        "endMs": 27400,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 27400,
+        "endMs": 29700,
+        "text": "or message FINANCE\non WhatsApp.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29700,
+        "endMs": 31667,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-A-reels": {
+    "height": 1920,
+    "frames": 984,
+    "opener": "portrait-A",
+    "body": "portrait-body",
+    "ending": "portrait-end",
+    "sound": "A-main",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 2133,
+        "text": "Your business\nis making money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 2133,
+        "endMs": 3900,
+        "text": "But do you know\nwhere it’s going?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 4567,
+        "endMs": 6133,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 6133,
+        "endMs": 8167,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 9333,
+        "endMs": 10867,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 10867,
+        "endMs": 12533,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 12533,
+        "endMs": 15367,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 16233,
+        "endMs": 17800,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18600,
+        "endMs": 20033,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 20033,
+        "endMs": 22700,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 25667,
+        "endMs": 27400,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 27400,
+        "endMs": 29700,
+        "text": "or message FINANCE\non WhatsApp.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29700,
+        "endMs": 31667,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-A-status": {
+    "height": 1920,
+    "frames": 984,
+    "opener": "portrait-A",
+    "body": "portrait-body",
+    "ending": "status-end",
+    "sound": "A-status",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 2133,
+        "text": "Your business\nis making money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 2133,
+        "endMs": 3900,
+        "text": "But do you know\nwhere it’s going?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 4567,
+        "endMs": 6133,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 6133,
+        "endMs": 8167,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 9333,
+        "endMs": 10867,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 10867,
+        "endMs": 12533,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 12533,
+        "endMs": 15367,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 16233,
+        "endMs": 17800,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18600,
+        "endMs": 20033,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 20033,
+        "endMs": 22700,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 25667,
+        "endMs": 27400,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 27400,
+        "endMs": 29467,
+        "text": "or reply FINANCE\nto this status.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29667,
+        "endMs": 31667,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-B-feed": {
+    "height": 1350,
+    "frames": 966,
+    "opener": "feed-B",
+    "body": "feed-body",
+    "ending": "feed-end",
+    "sound": "B-main",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 1633,
+        "text": "Could you show\nwhat came in",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 1633,
+        "endMs": 3300,
+        "text": "and what went out\nthis month?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 3967,
+        "endMs": 5533,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 5533,
+        "endMs": 7567,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 8733,
+        "endMs": 10267,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 10267,
+        "endMs": 11933,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 11933,
+        "endMs": 14767,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 15633,
+        "endMs": 17200,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18000,
+        "endMs": 19433,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 19433,
+        "endMs": 22100,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 25067,
+        "endMs": 26800,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 26800,
+        "endMs": 29100,
+        "text": "or message FINANCE\non WhatsApp.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29100,
+        "endMs": 31067,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-B-reels": {
+    "height": 1920,
+    "frames": 966,
+    "opener": "portrait-B",
+    "body": "portrait-body",
+    "ending": "portrait-end",
+    "sound": "B-main",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 1633,
+        "text": "Could you show\nwhat came in",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 1633,
+        "endMs": 3300,
+        "text": "and what went out\nthis month?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 3967,
+        "endMs": 5533,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 5533,
+        "endMs": 7567,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 8733,
+        "endMs": 10267,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 10267,
+        "endMs": 11933,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 11933,
+        "endMs": 14767,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 15633,
+        "endMs": 17200,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18000,
+        "endMs": 19433,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 19433,
+        "endMs": 22100,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 25067,
+        "endMs": 26800,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 26800,
+        "endMs": 29100,
+        "text": "or message FINANCE\non WhatsApp.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29100,
+        "endMs": 31067,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-B-status": {
+    "height": 1920,
+    "frames": 966,
+    "opener": "portrait-B",
+    "body": "portrait-body",
+    "ending": "status-end",
+    "sound": "B-status",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 1633,
+        "text": "Could you show\nwhat came in",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 1633,
+        "endMs": 3300,
+        "text": "and what went out\nthis month?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 3967,
+        "endMs": 5533,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 5533,
+        "endMs": 7567,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 8733,
+        "endMs": 10267,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 10267,
+        "endMs": 11933,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 11933,
+        "endMs": 14767,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 15633,
+        "endMs": 17200,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18000,
+        "endMs": 19433,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 19433,
+        "endMs": 22100,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 25067,
+        "endMs": 26800,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 26800,
+        "endMs": 28867,
+        "text": "or reply FINANCE\nto this status.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29067,
+        "endMs": 31067,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-C-feed": {
+    "height": 1350,
+    "frames": 1038,
+    "opener": "feed-C",
+    "body": "feed-body",
+    "ending": "feed-end",
+    "sound": "C-main",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 1800,
+        "text": "Cash. Mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 1800,
+        "endMs": 3233,
+        "text": "Bank transfers.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 3233,
+        "endMs": 4700,
+        "text": "Can you account for\nevery payment",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6067,
+        "text": "your business receives?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 6367,
+        "endMs": 7933,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 7933,
+        "endMs": 9967,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 11133,
+        "endMs": 12667,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 12667,
+        "endMs": 14333,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 14333,
+        "endMs": 17167,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18033,
+        "endMs": 19600,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 20400,
+        "endMs": 21833,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 21833,
+        "endMs": 24500,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 27467,
+        "endMs": 29200,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29200,
+        "endMs": 31500,
+        "text": "or message FINANCE\non WhatsApp.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 31500,
+        "endMs": 33467,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-C-reels": {
+    "height": 1920,
+    "frames": 1038,
+    "opener": "portrait-C",
+    "body": "portrait-body",
+    "ending": "portrait-end",
+    "sound": "C-main",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 1800,
+        "text": "Cash. Mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 1800,
+        "endMs": 3233,
+        "text": "Bank transfers.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 3233,
+        "endMs": 4700,
+        "text": "Can you account for\nevery payment",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6067,
+        "text": "your business receives?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 6367,
+        "endMs": 7933,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 7933,
+        "endMs": 9967,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 11133,
+        "endMs": 12667,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 12667,
+        "endMs": 14333,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 14333,
+        "endMs": 17167,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18033,
+        "endMs": 19600,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 20400,
+        "endMs": 21833,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 21833,
+        "endMs": 24500,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 27467,
+        "endMs": 29200,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29200,
+        "endMs": 31500,
+        "text": "or message FINANCE\non WhatsApp.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 31500,
+        "endMs": 33467,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  "V02-C-status": {
+    "height": 1920,
+    "frames": 1038,
+    "opener": "portrait-C",
+    "body": "portrait-body",
+    "ending": "status-end",
+    "sound": "C-status",
+    "cues": [
+      {
+        "startMs": 233,
+        "endMs": 1800,
+        "text": "Cash. Mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 1800,
+        "endMs": 3233,
+        "text": "Bank transfers.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 3233,
+        "endMs": 4700,
+        "text": "Can you account for\nevery payment",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 4700,
+        "endMs": 6067,
+        "text": "your business receives?",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 6367,
+        "endMs": 7933,
+        "text": "When the records\nare scattered,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 7933,
+        "endMs": 9967,
+        "text": "one payment can be\nhard to trace.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 11133,
+        "endMs": 12667,
+        "text": "With Corex Finance,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 12667,
+        "endMs": 14333,
+        "text": "you can record transactions",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 14333,
+        "endMs": 17167,
+        "text": "and track income and\nexpenses in one place.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 18033,
+        "endMs": 19600,
+        "text": "Choose mobile money.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 20400,
+        "endMs": 21833,
+        "text": "Here’s a fuel expense",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 21833,
+        "endMs": 24500,
+        "text": "for 3,300 Liberian dollars.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 27467,
+        "endMs": 29200,
+        "text": "Try the live demo today,",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 29200,
+        "endMs": 31267,
+        "text": "or reply FINANCE\nto this status.",
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "startMs": 31467,
+        "endMs": 33467,
+        "text": "Corex Digital Solutions.",
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  }
+}

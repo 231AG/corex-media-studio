@@ -1,0 +1,35 @@
+{
+  "campaign": "V02",
+  "revision": "refinement-v01",
+  "gate": "Refinement Gate 1",
+  "files": [
+    {
+      "path": "campaigns/V02/refinement-audit.md",
+      "sha256": "7358ae49bf95d112acbb961d5b354140f7762200ec285a3bdcb0a9bf0e95a330"
+    },
+    {
+      "path": "campaigns/V02/planning/refinement-v01/conversion.md",
+      "sha256": "dd8144a463b99d490a64851d48edae94392822f1efbc13b6126ef0f6445d7872"
+    },
+    {
+      "path": "campaigns/V02/planning/refinement-v01/hook-strategy.md",
+      "sha256": "906fece7bbabac1d953e92384b781ae345fa0231278a0c12de2182a2ef39f91e"
+    },
+    {
+      "path": "campaigns/V02/planning/refinement-v01/performance-template.csv",
+      "sha256": "2e19990f88fcf9b9182e91552ae5f4df49fb414a7fa8b4c2c4e5032ff99d32c0"
+    },
+    {
+      "path": "campaigns/V02/planning/refinement-v01/plan.md",
+      "sha256": "2b8a6c353cfd27b6888eb8fdd5b50fb23ed3271a66b6b78f7dfb12219ca90bf3"
+    },
+    {
+      "path": "campaigns/V02/planning/refinement-v01/product-evidence.md",
+      "sha256": "c1fb85f738ec11ec0ce309a5fbbd7ef7e0f0b15886f3f7a195b3eb838a9f0ff5"
+    },
+    {
+      "path": "campaigns/V02/planning/refinement-v01/voice-a-dry-read.mp3",
+      "sha256": "c325fabb1dbe1a2d70564e69c5a5fa7e055b702e91ae5e6e79b48aee8ac18ea6"
+    }
+  ]
+}

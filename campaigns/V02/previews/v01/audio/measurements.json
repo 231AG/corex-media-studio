@@ -1,0 +1,68 @@
+{
+  "rate_hz": 48000,
+  "seconds": 32.8,
+  "clips": [
+    [
+      0.175,
+      "hook",
+      0.25,
+      3.7
+    ],
+    [
+      4.525,
+      "records",
+      0.25,
+      3.72
+    ],
+    [
+      9.275,
+      "solution",
+      0.25,
+      6.22
+    ],
+    [
+      16.17,
+      "fuel",
+      0.22,
+      1.65
+    ],
+    [
+      18.53,
+      "fuel",
+      1.8,
+      5.77
+    ],
+    [
+      25.62,
+      "invitation",
+      0.22,
+      6.05
+    ]
+  ],
+  "mix": {
+    "LUFS": -15.1,
+    "dBTP": -3.16,
+    "LRA_LU": 3.3
+  },
+  "voice": {
+    "LUFS": -14.87,
+    "dBTP": -3.3,
+    "LRA_LU": 3.2
+  },
+  "music": {
+    "LUFS": -30.0,
+    "dBTP": -14.02,
+    "LRA_LU": 5.8
+  },
+  "sfx": {
+    "LUFS": -35.87,
+    "dBTP": -15.56,
+    "LRA_LU": 4.0
+  },
+  "active_voice_above_music_db": 15.76,
+  "mono_fold_stereo": {
+    "LUFS": -15.07,
+    "dBTP": -3.2,
+    "LRA_LU": 3.3
+  }
+}

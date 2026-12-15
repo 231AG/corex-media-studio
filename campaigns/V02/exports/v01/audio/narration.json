@@ -1,0 +1,32 @@
+{
+  "voice": {
+    "id": "af_heart",
+    "speed": 0.96,
+    "locale": "en-us",
+    "audition": "audition-A.mp3"
+  },
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "takes": {
+    "B": {
+      "text": "Could you show what came in and what went out this month?",
+      "phones": "kʊd juː ʃˈoʊ wʌt kˈeɪm ɪn ænd wʌt wɛnt ˈaʊt ðɪs mˈʌnθ?",
+      "start_sample": 0,
+      "end_sample": 82800,
+      "sha256": "5cae95d059d0ac4b6ade192d63f6bd5ac5160f98a268422ec0f30a930c58b76a"
+    },
+    "C": {
+      "text": "Cash. Mobile money. Bank transfers. Can you account for every payment your business receives?",
+      "phones": "kˈæʃ. mˈoʊbəl mˈʌni. bˈæŋk tɹˈænsfɜːz. kæn juː ɐkˈaʊnt fɔːɹ ˈɛvɹi pˈeɪmənt jʊɹ bˈɪznəs ɹᵻsˈiːvz?",
+      "start_sample": 0,
+      "end_sample": 153600,
+      "sha256": "f6a7a9bd11b27a7bab690b75e5166fd3c7b6dd725428a1cb736d68e3ad856708"
+    },
+    "Status": {
+      "text": "Try the live demo today, or reply FINANCE to this status. Corex Digital Solutions.",
+      "phones": "tɹˈaɪ ðə lˈaɪv dˈɛmoʊ tədˈeɪ, ɔːɹ ɹᵻplˈaɪ fˈaɪnæns tə ðɪs stˈæɾəs. kˈɔːɹɛks dˈɪdʒɪɾəl səlˈuːʃənz.",
+      "start_sample": 0,
+      "end_sample": 151800,
+      "sha256": "886de30ec8f7407a3e7da0be5834bb5836ea5b0812e09a84382f1031f4225f6a"
+    }
+  }
+}

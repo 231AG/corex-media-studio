@@ -1,0 +1,210 @@
+{
+  "campaign": "V02",
+  "gate": "Refinement 2",
+  "revision": "v02",
+  "date": "2026-12-14",
+  "approved_plan_sha256": "6b825489cdb7f40b449ff9e386e800036b92a57d83553f2b670614d0be96961c",
+  "placements": {
+    "feed": "feed-01 (A, B or C) then feed-02 through feed-05",
+    "reels": "portrait-01 (A, B or C) then portrait-02 through portrait-05",
+    "status": "portrait-01 (A, B or C) through portrait-04 then status-05"
+  },
+  "files": [
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/README.md",
+      "sha256": "e349bee1d042687c795f4b3f06441d10a04988dce737524375116c5ec4a87f66"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/account-filter.png",
+      "sha256": "7f696ea8ec6baeb115c786114e7bc19b380020125d7be4d5fbd5ba667842f97c"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/expense-filter.png",
+      "sha256": "0e0178736f9a8ada52472c7afde47887568e4d0f96e8c3a733ff3fb80e0ce3dd"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/fuel-amount.png",
+      "sha256": "7aab0041af91eb4b3b4b301db8a82e12c911f2be7d53fdaecef8fcfdb7107763"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/fuel-row.png",
+      "sha256": "f35b29ba7c1295d70b983d128c144d5ea0e5cb4db38f6abbe9caa81805ce869e"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/report-basis.png",
+      "sha256": "77443033cb084b3609823a7a93a67535e1bc81bdc8500fbebb7566d220e48e18"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/report-columns.png",
+      "sha256": "c503e4454c439afab11ab9f5269375967bab7ac5a90ca10893321e13f8f5d391"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/report-month.png",
+      "sha256": "770bc5ec57e9209770bc5a1bd353dffaa765d70b275f85eb11e5d0898a815f6b"
+    },
+    {
+      "path": "campaigns/V02/evidence/refinement-g2/report-period.png",
+      "sha256": "4d162c021736ee6e043496ee30b4444aa308d0700433f4064250950335ea244c"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/README.md",
+      "sha256": "b365470a05ce22624f2c74257d206197646562da5dda835079aa4959136a6afb"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/V02-refined-artwork.zip",
+      "sha256": "5537100483cd27b6669946b7734d12de024039f0e76455c4b8edab11a8b38095"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/feed-01-a-visibility.png",
+      "sha256": "9592602954ba3af7a1d8840ec5a9a37ae64f2fa26561057b6bd50426c5964b10"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/feed-01-b-reporting.png",
+      "sha256": "68ba86fb9f1ef2da70dbb3cbb0365bdaed8eb97f5a11ce8ae3ac5cb5bf062f35"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/feed-01-c-channels.png",
+      "sha256": "14b16fedc15008f02feedfe0bf7dd3f0ec2ab106700e6aa250b87cf7ed1708f6"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/feed-02-paperwork.png",
+      "sha256": "10cdb0436d62bcd15dc3a8cebb2ee0194b1ddb263dc66e5d9af0a3dc5d6f845e"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/feed-03-one-system.png",
+      "sha256": "aebee7f1f02a8b0313085c76723161c0f15b8fc704a3e26717dd331e6acc6c7e"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/feed-04-expense.png",
+      "sha256": "9507fd8af7bdd8289d5d9f29c734f4ed9418694dc155577523e92d9bc3ad5c85"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/feed-05-invitation.png",
+      "sha256": "bf12471f91c5225e1e8d914f55b4eeb01cb359bcf33b22cfd1a0a30c17edb844"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/portrait-01-a-visibility.png",
+      "sha256": "261c5991cc4a4ef23e0e0029ac50fc77f27d3ea2afc01898fd8e9e118b339b97"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/portrait-01-b-reporting.png",
+      "sha256": "9ca054ca54701a2188a68aa72a6f55eae2956b08f6bbecc4eb26cfbb8dd1863f"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/portrait-01-c-channels.png",
+      "sha256": "722558244a4f32bd581be7e722b43e2541724f55b74d6576001c252a7ccd818f"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/portrait-02-paperwork.png",
+      "sha256": "109e7bc069e9812d5fd3f4462256d21a6ffc1b854dfa5979d4c364feb438f1b0"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/portrait-03-one-system.png",
+      "sha256": "cd9c8bc44fe3be6eb80113be3856b11b88819980027edd4843b199d97ed06d51"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/portrait-04-expense.png",
+      "sha256": "b82f3506055d6230798138caf0380dad9887dd757426538acbf6fb1d86de62af"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/portrait-05-invitation.png",
+      "sha256": "6b24038818de9747fe029a84f37fd9b7ed7952b54a3b2e05620adb9d8590ed74"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/png/status-05-invitation.png",
+      "sha256": "a14c27ab00f109b68a70787501f8883ee51d72abaf6ff2f955875e5fc1328d4d"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/review/V02-contact-sheet.jpg",
+      "sha256": "a3abd118dbbde9d32c73cbdb431e4195f4303e496590af5bdc75041382477cae"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/review/V02-refined-keyframes.pdf",
+      "sha256": "6efbabb6b9060d6affb8814e09d9373bbd2508cf830587defde5e57bf41397be"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/review/quality-audit.md",
+      "sha256": "0746039ef427e83a4a5281b8a3b64a1f2913fd3fdfc6e26ec029c3655497a67c"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/source/body.py",
+      "sha256": "b81e97efe7926efeafebac57fa2a1e94128b78b65ad75cfff36facbc61bb01cb"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/source/build.py",
+      "sha256": "7bf7a0817f40512dd1b39a8874a6a4aa533ef9d7c62d8ab549ded9bb697740ca"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/source/openings.py",
+      "sha256": "a018fc61b0174c7c801a8cd4a3a14815a4bb76fe28a0d0771c875740e42de400"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/source/present.py",
+      "sha256": "216bc82f5e55abf4188ca5e07602242de16c6cadc6618b2179b9bc9278b9b7c3"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/source/product.py",
+      "sha256": "413b3dcd4c8f392ee527c26001bd90ea3daf982d482daf47b662d01dc829e428"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/feed-01-a-visibility.svg",
+      "sha256": "ebc76f4f487764eb1332a28ebc175ef3710159d0c3ceb1020f57eb492b7736e2"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/feed-01-b-reporting.svg",
+      "sha256": "260ef211767c5480f7dc29b47149e474b07e31a5a43d5ab98a5e7234ec235621"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/feed-01-c-channels.svg",
+      "sha256": "3fa38b86d36a091aa1d9da91c29b35e2274e51ca1cae3bf55db4f9d590b11ec0"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/feed-02-paperwork.svg",
+      "sha256": "a977c13cd409b555bc38568d9ee593a882b9938ad905da4fad900874528dc068"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/feed-03-one-system.svg",
+      "sha256": "dd9fa99e0f6787047cb057d96624f86b75e0408f141390083666087d0df83be7"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/feed-04-expense.svg",
+      "sha256": "caec438eadadf8792a9f9ed77abaa291f772c62f6b58a69976629d139481a454"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/feed-05-invitation.svg",
+      "sha256": "5bb1ffdeac67ba536b656575b416e9e3f3cdbcbc6329216b0b119583374ef322"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/portrait-01-a-visibility.svg",
+      "sha256": "14706059915cb0ada2b79827075d494199157adb61ecf8e695f803b263b814ee"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/portrait-01-b-reporting.svg",
+      "sha256": "7b2c19c6e6ce334cef154234f99aa978cab672352fd9c4faaafa98f87915afed"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/portrait-01-c-channels.svg",
+      "sha256": "2bf889f2891134cb1c151ba8594973bb6c5f9c3f0283e9dbd9b957841d5e59f6"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/portrait-02-paperwork.svg",
+      "sha256": "54f3a285df36c261df36835b91c70f930881e160812f923a9e6128d3d0b708cc"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/portrait-03-one-system.svg",
+      "sha256": "23f4e0d4d39b3b91c92057c4bc97335d22412881869b7e8f6fe3507054031e54"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/portrait-04-expense.svg",
+      "sha256": "050e93ae432c8a67fcff181c82ab5dbd9e373081d23c90487ecd100e244bbb2d"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/portrait-05-invitation.svg",
+      "sha256": "ce2c1daf5f752cb1a95a49e77892dcf228040a266a04df9c77a1e2dd6bb97d99"
+    },
+    {
+      "path": "campaigns/V02/infographics/v02/svg/status-05-invitation.svg",
+      "sha256": "de5cfda374aa0f347c7ba7982b5f2a81d2c9fa24d15532af55aa2130bf93524c"
+    }
+  ]
+}

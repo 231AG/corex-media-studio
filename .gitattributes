@@ -1,0 +1,2 @@
+campaigns/V02/exports/v01/COREX_V02_studio.zip filter=lfs diff=lfs merge=lfs -text
+campaigns/V02/**/*.pdf binary

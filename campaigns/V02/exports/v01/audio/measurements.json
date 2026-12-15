@@ -1,0 +1,92 @@
+{
+  "C-main": {
+    "LUFS": -15.06,
+    "dBTP": -3.16,
+    "LRA_LU": 3.4,
+    "seconds": 34.6,
+    "frames": 1038,
+    "rate_hz": 48000,
+    "channels": 2,
+    "dialogue_margin_db": 15.59,
+    "mono_fold": {
+      "LUFS": -15.03,
+      "dBTP": -3.2,
+      "LRA_LU": 3.4
+    }
+  },
+  "C-status": {
+    "LUFS": -15.04,
+    "dBTP": -3.16,
+    "LRA_LU": 3.4,
+    "seconds": 34.6,
+    "frames": 1038,
+    "rate_hz": 48000,
+    "channels": 2,
+    "dialogue_margin_db": 15.62,
+    "mono_fold": {
+      "LUFS": -15.02,
+      "dBTP": -3.2,
+      "LRA_LU": 3.4
+    }
+  },
+  "B-main": {
+    "LUFS": -15.09,
+    "dBTP": -2.64,
+    "LRA_LU": 3.5,
+    "seconds": 32.2,
+    "frames": 966,
+    "rate_hz": 48000,
+    "channels": 2,
+    "dialogue_margin_db": 15.65,
+    "mono_fold": {
+      "LUFS": -15.07,
+      "dBTP": -2.68,
+      "LRA_LU": 3.5
+    }
+  },
+  "B-status": {
+    "LUFS": -15.08,
+    "dBTP": -2.64,
+    "LRA_LU": 3.5,
+    "seconds": 32.2,
+    "frames": 966,
+    "rate_hz": 48000,
+    "channels": 2,
+    "dialogue_margin_db": 15.68,
+    "mono_fold": {
+      "LUFS": -15.05,
+      "dBTP": -2.68,
+      "LRA_LU": 3.5
+    }
+  },
+  "A-main": {
+    "LUFS": -15.1,
+    "dBTP": -3.16,
+    "LRA_LU": 3.3,
+    "seconds": 32.8,
+    "frames": 984,
+    "rate_hz": 48000,
+    "channels": 2,
+    "dialogue_margin_db": 15.74,
+    "mono_fold": {
+      "LUFS": -15.07,
+      "dBTP": -3.2,
+      "LRA_LU": 3.3
+    }
+  },
+  "A-status": {
+    "LUFS": -15.09,
+    "dBTP": -3.16,
+    "LRA_LU": 3.3,
+    "seconds": 32.8,
+    "frames": 984,
+    "rate_hz": 48000,
+    "channels": 2,
+    "dialogue_margin_db": 15.77,
+    "mono_fold": {
+      "LUFS": -15.06,
+      "dBTP": -3.2,
+      "LRA_LU": 3.3
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "interval": "1/30 s",
+  "verified_packets": {
+    "COREX_V02-A_feed.mp4": 984,
+    "COREX_V02-A_reels.mp4": 984,
+    "COREX_V02-A_status.mp4": 984,
+    "COREX_V02-B_feed.mp4": 966,
+    "COREX_V02-B_reels.mp4": 966,
+    "COREX_V02-B_status.mp4": 966,
+    "COREX_V02-C_feed.mp4": 1038,
+    "COREX_V02-C_reels.mp4": 1038,
+    "COREX_V02-C_status.mp4": 1038
+  }
+}

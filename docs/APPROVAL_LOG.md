@@ -64,3 +64,48 @@ The studio rendered and audited the feed, Reels and Status MP4s. The 26.00 s exp
 
 **2026-12-07 · Gate D approved · V01 v03**  
 Owner message: “I approved.” Approval recorded against reviewed manifest 5a046983eebc26467ede189e2cb20acd0313429c1406be6113377a065fd11a51. The publication ZIP contains the three approved videos, both covers and subtitle files, and platform captions. Verified archive SHA-256 05d38554f6f5dd3db64822185061dc1342f80578a6b28146fcfdca5789d09865. Publication itself is unconfirmed. V02 resumes at its existing Gate A review.
+
+**2026-12-08 · V02 revised infographic plan submitted · Gate A v02**
+Five scenes, two aspect ratios and a distinct Status close. Accountant demo evidence shows a mobile-money income record for shop sales. The owner’s draft fits a preliminary 33.5-second cut with Voice A. Plan SHA-256 d8934b3d4121e95efa3a5a8548d5fe12d5241675ec0340f155f2e9890bb0b551. Awaiting owner approval before static design.
+
+**2026-12-08 · V02 Gate A approved · plan v02**
+
+Owner message “Yes. I approve.” Plan SHA-256 d8934b3d4121e95efa3a5a8548d5fe12d5241675ec0340f155f2e9890bb0b551. Static production authorized.
+
+**2026-12-08 · V02 Gate B submitted · static artwork v01**
+
+Five feed frames, five portrait frames and one Status closing variation reviewed at phone width. Source and deliverable manifest SHA-256 cf42a144874d2361c74fb3aea1b3a93816dde17f96d18926977d1863124f1087. Owner artwork approval is pending.
+
+**2026-12-09 · V02 refinement plan v01 submitted · Refinement Gate 1**
+
+The owner requested a revised campaign direction. Earlier static artwork is preserved as the baseline. New plan manifest SHA-256 6b825489cdb7f40b449ff9e386e800036b92a57d83553f2b670614d0be96961c. Awaiting owner approval before static revisions.
+
+**2026-12-09 · V02 refinement Gate 1 approved**
+
+Owner message “Yes”. Verified plan manifest 6b825489cdb7f40b449ff9e386e800036b92a57d83553f2b670614d0be96961c before starting the refined static artwork.
+
+**2026-12-14 · V02 refinement Gate 2 submitted · Static artwork v02**
+
+[Review package](../campaigns/V02/infographics/v02/README.md) includes three openings in both formats, shared scenes and the Status ending. Manifest SHA-256 `f8612a27219f72ac448c518233c3e413e08b281d3a91c9286b576ad111c5001c`. Awaiting owner approval before the first motion preview.
+
+**2026-12-14 · V02 refinement Gate 2 approved**
+
+Owner message “Yes.” Verified v02 manifest `f8612a27219f72ac448c518233c3e413e08b281d3a91c9286b576ad111c5001c` and all 49 entries before starting Hook A.
+
+**2026-12-14 · V02 refinement Gate 3 submitted · Hook A preview v01**
+
+[Preview and review](../campaigns/V02/previews/v01/README.md). Manifest SHA-256 `3325e83030401c90219cffed67fcc9aa931cc80d89cd37e147fcd340e3db3230`. MP4 SHA-256 `684572ec1cc265c94aa43a9f12400f1433ca8768ee1fa49612fb6b2687e2477f`. Awaiting listening feedback and owner approval.
+
+**2026-12-14 · V02 refinement Gate 3 approved**
+
+Owner message “Yes”. Verified preview-v01 manifest `3325e83030401c90219cffed67fcc9aa931cc80d89cd37e147fcd340e3db3230` with all entries and approved artwork before production of final exports.
+
+**2026-12-14 · V02 refinement Gate 4 submitted · Final exports v01**
+
+[Nine videos and two archives](../campaigns/V02/DELIVERY.md). Manifest SHA-256 `3e7de0150485fbfa56d9324f8d9dff912719e7d154edd1c09982f838c09754a6`. Publication package `a854df7423a6c53f70ca57806b401578eb15cd95df7f3d52b51d0cb185007c81`. Studio archive `eb08a0eee070b05702e92b8d0ed0d497e76c51a8d75bf4339a7c93549e18ea5f`. Awaiting final owner decision. No automatic publication or V03 work.
+
+**2026-12-15 · V02 refinement Gate 4 approved for publication · Final exports v01**
+
+Owner message “I approve V02 for publication, Push all changes”
+
+[All nine videos](../campaigns/V02/DELIVERY.md) and both delivery packages are approved. The [final manifest](../campaigns/V02/exports/v01/manifest.json) matches SHA-256 `3e7de0150485fbfa56d9324f8d9dff912719e7d154edd1c09982f838c09754a6`. All 125 entries were verified. The publication ZIP matches `a854df7423a6c53f70ca57806b401578eb15cd95df7f3d52b51d0cb185007c81` and the studio ZIP matches `eb08a0eee070b05702e92b8d0ed0d497e76c51a8d75bf4339a7c93549e18ea5f`. GitHub push authorized. Social posting remains unconfirmed.

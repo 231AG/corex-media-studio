@@ -1,6 +1,10 @@
 # Corex Media Studio
 
-Start with the [current production state](docs/PRODUCTION_STATE.json) and the [V01 v03 review videos and posting guide](campaigns/V01/exports/v03/README.md). The earlier approved v02 package is in the [V01 delivery guide](campaigns/V01/HOW_TO_EXPORT_AND_POST.md). V01 v03 is approved for publication. [Download its publication assets](campaigns/V01/exports/v03/COREX_V01_v03_publication_assets.zip). The [V02 finance plan](campaigns/V02/infographic-plan.md) is awaiting approval. The owner reviews one post and one gate at a time.
+Start with the [current production state](docs/PRODUCTION_STATE.json) and the [V01 v03 review videos and posting guide](campaigns/V01/exports/v03/README.md). The earlier approved v02 package is in the [V01 delivery guide](campaigns/V01/HOW_TO_EXPORT_AND_POST.md). V01 v03 is approved for publication. [Download its publication assets](campaigns/V01/exports/v03/COREX_V01_v03_publication_assets.zip). The owner approved [all nine V02 Finance videos](campaigns/V02/DELIVERY.md) for publication on 15 December 2026. [Download the posting files](campaigns/V02/exports/v01/COREX_V02_publication.zip). The owner reviews one post and one gate at a time.
+
+## V02 delivery
+
+The [approval log](docs/APPROVAL_LOG.md) records the final decision. The delivery and review documents preserve their wording at submission. Use [the posting guide](campaigns/V02/HOW_TO_EXPORT_AND_POST.md) for the approved files. The editable studio ZIP uses Git LFS. Run `git lfs pull` after cloning to retrieve it. The publication ZIP and individual videos are stored directly in Git.
 
 ## Workspace
 

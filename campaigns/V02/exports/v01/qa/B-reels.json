@@ -1,0 +1,19 @@
+{
+  "name": "COREX_V02-B_reels.mp4",
+  "sha256": "34bc6792b40cb50a0dd6517ee148dbb354a21947cce8fcdef819da25668c989e",
+  "bytes": 4337148,
+  "height": 1920,
+  "width": 1080,
+  "frames": 966,
+  "fps": 30,
+  "duration": 32.2,
+  "video": "H.264 yuv420p",
+  "audio": "AAC 48 kHz stereo",
+  "LUFS": -15.11,
+  "dBTP": -2.84,
+  "captions": 13,
+  "min_caption_ink_pixels": 803,
+  "min_frame_green_range": 173,
+  "settled_cta_frames": 162,
+  "cta_max_mean_green_drift": 0.03
+}

@@ -1,0 +1,144 @@
+{
+  "campaign": "V02",
+  "revision": "preview-v01",
+  "gate": "Refinement 3",
+  "date": "2026-12-14",
+  "hook": "A",
+  "voice": "A",
+  "approved_static_manifest_sha256": "f8612a27219f72ac448c518233c3e413e08b281d3a91c9286b576ad111c5001c",
+  "mp4": "COREX_V02-A_preview_v01.mp4",
+  "files": [
+    {
+      "path": "campaigns/V02/previews/v01/COREX_V02-A_preview_v01.mp4",
+      "sha256": "684572ec1cc265c94aa43a9f12400f1433ca8768ee1fa49612fb6b2687e2477f"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/README.md",
+      "sha256": "2a622368ad34230635d2bb7e0cd655ead7183dc37f970ebbd59d9f9a7786e532"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/README.md",
+      "sha256": "9511221b37fb197559f866a1cd7de2acb5d159e0fb0635f48f65d59ac65cea65"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/captions.srt",
+      "sha256": "03128502875950ee5acec4fc78c96f139aa6ce2679846b0a4d62b1e0fc44fe4e"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/measurements.json",
+      "sha256": "b77d64dd17eb649ad9dff1115b92fc3053f0bdeeb1abe547a3599d5068aa774f"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/mix.py",
+      "sha256": "0a8a708bd57226d0827a5ad15b85896306cbd3347dfbac7f487d606d45b127dc"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/mix.wav",
+      "sha256": "006cf37829c47175f6463566017b7c161cc73d3dabccaf11cd2ebaf68e372bfc"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/music.wav",
+      "sha256": "829e3a4fd6b007f9a1c6e02586ddea162832bcab06013e3c4471240840e71679"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/narrate.py",
+      "sha256": "e2b1ea02f40b86bf0c2ecd9da736ffd3eee13375a30f589c11ac3c3604459701"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/narration.json",
+      "sha256": "9a5620404bc8a8a092aa3f72df91f9cdbbc85ebef8ec9f614f7052670d60e5f3"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/recognition.json",
+      "sha256": "f58b5cf5d65a6d926c6b34cf382a2f61f588ee6aca62aee9f8e7e2be3c99b45a"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/sfx.wav",
+      "sha256": "5e4eabf515598a45df7d23ffa26b0d0b279c36d962a5fddc6a5ab8692e5c7290"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/takes/fuel.wav",
+      "sha256": "3083a49f3d5e2f6e729b33bf5a31b3e56f63a0060efe2c0365eca6d6a17ef2e7"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/takes/hook.wav",
+      "sha256": "b8bcd2e9264e94a8789506a94781ddd2630270e54ab882a2aec7b6a1bc909aa2"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/takes/invitation.wav",
+      "sha256": "5782e9ec71dec353d9ea678f9a18a6d9ba2979e349f7237b91a90123e6b14655"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/takes/records.wav",
+      "sha256": "b7d74db831e078b3f9dbfe68d84c606373bf730d838f172a08962d4515534262"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/takes/solution.wav",
+      "sha256": "00549f45c54c1023e8d1487dbc5497609379bf2b50c289008c87d26f4dfdec28"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/audio/voice.wav",
+      "sha256": "8e3c5e6340f2fa5580d3a124b42d2691c81edf325bd3b4df0cb64bdcf76a6c78"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/proof/README.md",
+      "sha256": "cdad481f548bf87347d169dcb63c3b190b750af6feb5ae7975e312cdbe6b35ce"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/proof/account-neutral.png",
+      "sha256": "3af7d8616819df7c8c5f0124366d8fdfb43f86c187cb067fd6a0be3ffe23994d"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/proof/account-selected.png",
+      "sha256": "7f696ea8ec6baeb115c786114e7bc19b380020125d7be4d5fbd5ba667842f97c"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/proof/filter-button.png",
+      "sha256": "0c6d1c5b1899b5a920d87b99150be7647acd29088018a190ccf07f792c05999b"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/proof/type-neutral.png",
+      "sha256": "17be2a0e999f0c5771320f2914903a04a8c36206568bc91fa3af1291dbd7ceb2"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/proof/type-selected.png",
+      "sha256": "0e0178736f9a8ada52472c7afde47887568e4d0f96e8c3a733ff3fb80e0ce3dd"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/qa/encoded-asr.json",
+      "sha256": "2eb1a0e99960cd4afc43a8768927e723216212308fa917dae99ef84a3e202d5c"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/qa/playback.json",
+      "sha256": "d1577275dac7f4b807edf68068e00b3ea0ed9edf5439d801df30ea7e5849b8f8"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/qa/review.md",
+      "sha256": "f50511a82159d981fc9699a93be7b659b91912da639eb40bbe715ee1b637077d"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/qa/sequence.jpg",
+      "sha256": "e28217b277607cf457e50e4a03dac2b908719a3ab49f6c6adaa5542ee3fed79c"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/qa/technical.json",
+      "sha256": "cc792619ed9a789c32a9c98effa3d19c81b8cfd63745a33ec8ffa64ebfe799ac"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/source/check.py",
+      "sha256": "747aaa9285d6b1b4372d4b2e8bc8cd7e9ed1fb92a3c8a01a4e6488caa555a566"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/source/layers.py",
+      "sha256": "9a07aa1a2ba4e64f1ce7ee1372b95ad5f3d60fbfa4a25787c5343ad122021146"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/source/motion.py",
+      "sha256": "45a436dc673ab0586a3c7964a8672abf1e3296564591b753f430f32c71317e21"
+    },
+    {
+      "path": "campaigns/V02/previews/v01/source/playback.py",
+      "sha256": "c60234e454c5402ab8bd58d7a7c110e7582b33436a6978f2f28d133e5cd7d310"
+    }
+  ]
+}

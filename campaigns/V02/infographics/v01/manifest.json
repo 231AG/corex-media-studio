@@ -1,0 +1,149 @@
+{
+  "campaign": "V02",
+  "gate": "B",
+  "revision": "v01",
+  "approved_plan_sha256": "d8934b3d4121e95efa3a5a8548d5fe12d5241675ec0340f155f2e9890bb0b551",
+  "placements": {
+    "feed": "feed-01 through feed-05",
+    "reels": "portrait-01 through portrait-05",
+    "status": "portrait-01 through portrait-04, then status-05"
+  },
+  "files": [
+    {
+      "path": "campaigns/V02/infographics/v01/png/feed-01-hook.png",
+      "sha256": "b44b4eb6b410aabc8ac070d8345510ee036097cdb93a5f9a435355db3b98805c"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/feed-02-papers.png",
+      "sha256": "da8edf379535537a3064558840a6697f69bedef7e3492f8a62351ca71c1181eb"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/feed-03-solution.png",
+      "sha256": "5d414b36732fc03a2e0ee2705beacdf50c4238091bd71d9cb997964d5c2b54b5"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/feed-04-demo.png",
+      "sha256": "e83a63e771607723037aaa76a35ac192f24dedcd025faf9c960aa3f714bfeff9"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/feed-05-cta.png",
+      "sha256": "b8455120bc77779468f3022a23e7326f0364e25a13e388b936a9bb14e0b88829"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/portrait-01-hook.png",
+      "sha256": "073295ed98ae8e64a28d4c9a2c54bf72d8ed8a938d2a10e99b976a1631e21811"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/portrait-02-papers.png",
+      "sha256": "2af32f31c13a53e2bfbea1d7ca8a028bccd38218dd3aa0074b5476e10d51b8ca"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/portrait-03-solution.png",
+      "sha256": "9dce67e176f8ef814d752f139f4646171712d6a99001d4598910446e58b560fd"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/portrait-04-demo.png",
+      "sha256": "279ebbe95cd5848ba6ed56d0eb2a95b85ed3412ae587ee0b3379776251f7a223"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/portrait-05-cta.png",
+      "sha256": "a5034f3f657126721def324091c9076bd1e232ca9927d02c2a16e3050dccb95c"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/png/status-05-cta.png",
+      "sha256": "3e948779a6acd49fbdefb5afc36c3bef856a812824297bede3b7a86a767d3f03"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/feed-01-hook.svg",
+      "sha256": "9f5d832b0cdc700234cd5b2e936ae5809d31978655c8859e7d2d5492c577be05"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/feed-02-papers.svg",
+      "sha256": "65abacf195f5fed136cd12122f5d5d85dfa3c178ef2e7def1ab88455e086ffb5"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/feed-03-solution.svg",
+      "sha256": "6a5febe28eeba5f8c757593da136f8a11d46a3c7bed90af9f193e8f6edb18c04"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/feed-04-demo.svg",
+      "sha256": "ab71cc6376e55f4cabaeda3cf0c14cc05d3bd3499d839e1a8002965124230968"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/feed-05-cta.svg",
+      "sha256": "015ac61707425ce4bb029f03462ef56ab90db8191ce50b2adb743b702c7976ab"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/portrait-01-hook.svg",
+      "sha256": "47d12fb19c3e2d9416a9f917aed792733eebc34285504455d4c70791da903280"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/portrait-02-papers.svg",
+      "sha256": "4c650f1529e990c6dd9ddc0ccbe90218963985b244c28820b73893db9f5ce08d"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/portrait-03-solution.svg",
+      "sha256": "2ae11a0ddcd563519ca501921f6a5dd0721aaccbab4a088470d8d201efed8ef7"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/portrait-04-demo.svg",
+      "sha256": "8a780d3643a9c0c5fbc98e55d6bf2c78d83e2b570c93549621442d7add0712cf"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/portrait-05-cta.svg",
+      "sha256": "ab4c72f067332485e02be03fe498ab29655ae6e992679304542a7526b3433ca2"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/svg/status-05-cta.svg",
+      "sha256": "d725bfeae4687f7721a4441523b10cd6149c21e221c5fc4048d557c39ac9553b"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/source/layout.py",
+      "sha256": "a36262b47253a13b9d22307b467a1b5880c5495f66ad09693415bda9b220c925"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/source/papers.py",
+      "sha256": "0ce716d30da73727458c4bd71547cabdd5ea56f799ad86c54db9c85dcf1a44a9"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/source/proof.py",
+      "sha256": "64e95903d82d13cbc91facef1480fa7017fb81aa3c9147a8460ba5962d4b7de5"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/source/render.py",
+      "sha256": "16163737955223553d4d74d070a1a590ce12c3a93d3774d230e3e8e9d38bb56c"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/source/review.py",
+      "sha256": "4ef7c66f1d230564f77d3987e92a02bdc38f5dfcc66b596bb30ddc07d3a58704"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/review/V02-static-review.pdf",
+      "sha256": "d8d465b8b947071b6442f7f6725dfbf847ba82580957f0d28ac5d89258a09ef6"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/review/contact-sheet.jpg",
+      "sha256": "433fee7ec9c0a05bca33da8ac3b5bb4b24d69d9679fd9c23cf1911670b1476c1"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/review/independent.md",
+      "sha256": "e963c1c6c2dbd8cedbcee0f9f2ee12b8a3b74a3ce57697657cd5bed7d16231ee"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/V02-static-artwork.zip",
+      "sha256": "5287ea9113f2058aa21b46f7ef8c6f75c798362c20fd39eb3f16a314d5920a51"
+    },
+    {
+      "path": "campaigns/V02/infographics/v01/README.md",
+      "sha256": "30de90bd23e780d02a785a7edc0608dd70fc137216c8b996b306590b306f1418"
+    },
+    {
+      "path": "campaigns/V02/evidence/gate-b-v01/README.md",
+      "sha256": "9b54083a8c1062cb522308954fbc12b89463fc570035da3621d28f904aa257d7"
+    },
+    {
+      "path": "campaigns/V02/evidence/gate-b-v01/compact-sample-row.png",
+      "sha256": "69570301c142b5cdd645d7baacc9587c4668844197d61c28c09f42ddae0f3e08"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+[
+  {
+    "file": "campaigns/V02/exports/v01/audio/takes/B.wav",
+    "text": "Could you show what came in and what went out this month?",
+    "words": [
+      {
+        "word": "Could",
+        "start": 0.0,
+        "end": 0.52
+      },
+      {
+        "word": "you",
+        "start": 0.52,
+        "end": 0.72
+      },
+      {
+        "word": "show",
+        "start": 0.72,
+        "end": 0.94
+      },
+      {
+        "word": "what",
+        "start": 0.94,
+        "end": 1.12
+      },
+      {
+        "word": "came",
+        "start": 1.12,
+        "end": 1.38
+      },
+      {
+        "word": "in",
+        "start": 1.38,
+        "end": 1.84
+      },
+      {
+        "word": "and",
+        "start": 1.84,
+        "end": 2.02
+      },
+      {
+        "word": "what",
+        "start": 2.02,
+        "end": 2.18
+      },
+      {
+        "word": "went",
+        "start": 2.18,
+        "end": 2.3
+      },
+      {
+        "word": "out",
+        "start": 2.3,
+        "end": 2.54
+      },
+      {
+        "word": "this",
+        "start": 2.54,
+        "end": 2.7
+      },
+      {
+        "word": "month?",
+        "start": 2.7,
+        "end": 2.98
+      }
+    ]
+  },
+  {
+    "file": "campaigns/V02/exports/v01/audio/takes/C.wav",
+    "text": "Cash, mobile money, bank transfers. Can you account for every payment your business receives?",
+    "words": [
+      {
+        "word": "Cash,",
+        "start": 0.0,
+        "end": 0.92
+      },
+      {
+        "word": "mobile",
+        "start": 1.04,
+        "end": 1.26
+      },
+      {
+        "word": "money,",
+        "start": 1.26,
+        "end": 1.76
+      },
+      {
+        "word": "bank",
+        "start": 2.26,
+        "end": 2.34
+      },
+      {
+        "word": "transfers.",
+        "start": 2.34,
+        "end": 2.76
+      },
+      {
+        "word": "Can",
+        "start": 3.36,
+        "end": 3.5
+      },
+      {
+        "word": "you",
+        "start": 3.5,
+        "end": 3.68
+      },
+      {
+        "word": "account",
+        "start": 3.68,
+        "end": 4.0
+      },
+      {
+        "word": "for",
+        "start": 4.0,
+        "end": 4.24
+      },
+      {
+        "word": "every",
+        "start": 4.24,
+        "end": 4.54
+      },
+      {
+        "word": "payment",
+        "start": 4.54,
+        "end": 4.78
+      },
+      {
+        "word": "your",
+        "start": 4.78,
+        "end": 5.02
+      },
+      {
+        "word": "business",
+        "start": 5.02,
+        "end": 5.36
+      },
+      {
+        "word": "receives?",
+        "start": 5.36,
+        "end": 5.82
+      }
+    ]
+  },
+  {
+    "file": "campaigns/V02/exports/v01/audio/takes/Status.wav",
+    "text": "Try the live demo today or reply finance to the status. Corex digital solutions.",
+    "words": [
+      {
+        "word": "Try",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "word": "the",
+        "start": 0.6,
+        "end": 0.8
+      },
+      {
+        "word": "live",
+        "start": 0.8,
+        "end": 1.02
+      },
+      {
+        "word": "demo",
+        "start": 1.02,
+        "end": 1.32
+      },
+      {
+        "word": "today",
+        "start": 1.32,
+        "end": 1.76
+      },
+      {
+        "word": "or",
+        "start": 1.76,
+        "end": 2.22
+      },
+      {
+        "word": "reply",
+        "start": 2.22,
+        "end": 2.54
+      },
+      {
+        "word": "finance",
+        "start": 2.54,
+        "end": 2.96
+      },
+      {
+        "word": "to",
+        "start": 2.96,
+        "end": 3.26
+      },
+      {
+        "word": "the",
+        "start": 3.26,
+        "end": 3.38
+      },
+      {
+        "word": "status.",
+        "start": 3.38,
+        "end": 3.9
+      },
+      {
+        "word": "Corex",
+        "start": 4.5,
+        "end": 4.8
+      },
+      {
+        "word": "digital",
+        "start": 4.8,
+        "end": 5.18
+      },
+      {
+        "word": "solutions.",
+        "start": 5.18,
+        "end": 5.8
+      }
+    ]
+  }
+]
