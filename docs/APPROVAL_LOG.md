@@ -109,3 +109,49 @@ Owner message “Yes”. Verified preview-v01 manifest `3325e83030401c90219cffed
 Owner message “I approve V02 for publication, Push all changes”
 
 [All nine videos](../campaigns/V02/DELIVERY.md) and both delivery packages are approved. The [final manifest](../campaigns/V02/exports/v01/manifest.json) matches SHA-256 `3e7de0150485fbfa56d9324f8d9dff912719e7d154edd1c09982f838c09754a6`. All 125 entries were verified. The publication ZIP matches `a854df7423a6c53f70ca57806b401578eb15cd95df7f3d52b51d0cb185007c81` and the studio ZIP matches `eb08a0eee070b05702e92b8d0ed0d497e76c51a8d75bf4339a7c93549e18ea5f`. GitHub push authorized. Social posting remains unconfirmed.
+
+**2026-12-20 · V03 College & University · Gate A submitted · Plan v01**
+
+[Proposal and source excerpts](../campaigns/V03/V03-Gate-A.pdf) · [Full plan](../campaigns/V03/infographic-plan.md) · [Manifest](../campaigns/V03/manifest.json) SHA-256 `fa10aef25c297ae44543e46e5178918f0041cdcab82f15062b428a6964581264`. Owner decision pending. No artwork or motion approval recorded.
+
+**2026-12-20 · V03 Gate A approved · Plan v01**
+
+Owner message “Seems great, let’s proceed”
+
+Verified all 12 entries in the [approved manifest](../campaigns/V03/manifest.json) and SHA-256 `fa10aef25c297ae44543e46e5178918f0041cdcab82f15062b428a6964581264`. Static production authorized.
+
+**2026-12-20 · V03 Gate B submitted · Static artwork v01**
+
+[13 frames](../campaigns/V03/infographics/v01/review/V03-artwork.pdf) · [Static audit](../campaigns/V03/infographics/v01/review/audit.md) · [Manifest](../campaigns/V03/infographics/v01/manifest.json) SHA-256 `240dcf7db48db6bd9e17f079f260fc909b91a816702b9b93ea39b526107c0a0a`. Owner decision pending.
+
+**2026-12-21 · V03 Gate B approved · Artwork v01**
+
+Owner message “Yes”
+
+Verified all 65 files in the [approved artwork manifest](../campaigns/V03/infographics/v01/manifest.json) and SHA-256 `240dcf7db48db6bd9e17f079f260fc909b91a816702b9b93ea39b526107c0a0a`. Gate C planning authorized.
+
+**2026-12-21 · V03 Gate C submitted · Video plan v01**
+
+[Motion plan](../campaigns/V03/video-plan.md) · [Script](../campaigns/V03/script.md) · [Storyboard](../campaigns/V03/planning/v01/V03-storyboard.pdf) · [Manifest](../campaigns/V03/planning/v01/manifest.json) SHA-256 `fea03eae0dda4101516f5eee0c0f9bd27ed44527ae5a1574f47a4df97964a8de`. Two measured Voice A samples and a proposed 813-frame main edit and 530-frame Status edit await approval. The independent review prompted a correction at F539 so the document heading changes with its course entry. No motion or publication approval recorded.
+
+**2026-12-21 · V03 Gate C v02 submitted for review**
+
+The owner requested a student question and the same 27.1-second five-scene timing across placements. [Storyboard](../campaigns/V03/planning/v02/V03-Gate-C-v02.pdf) · [Motion plan](../campaigns/V03/planning/v02/video-plan.md) · [Revision manifest](../campaigns/V03/planning/v02/manifest.json) SHA-256 `0902a176a4e70ef56482a989ea5034735ba4a1f8653914c1b78a3e28b424a1af`. This replaces the pending v01 proposal. Original files and the approved Gate B package remain intact. No video approval or production recorded.
+
+**2026-12-21 · V03 Gate C approved · Revised plan v02**
+
+Owner message “Yes”
+
+Verified 40 files in the [approved revision](../campaigns/V03/planning/v02/manifest.json) with SHA-256 `0902a176a4e70ef56482a989ea5034735ba4a1f8653914c1b78a3e28b424a1af` and all 65 underlying artwork files. Production authorized for the three 27.1-second edits. Publication awaits owner review.
+
+**2026-12-21 · V03 Gate D submitted · Export v01**
+
+[Delivery](../campaigns/V03/DELIVERY.md) · [Review](../campaigns/V03/exports/v01/qa/review.md) · [Manifest](../campaigns/V03/exports/v01/manifest.json) SHA-256 `a55810713c0710432620a02d92e572d2941428a1671b297aecfc833679683475`. Verified all 63 manifest entries, 20 publication files and 199 studio files. The three 27.1-second MP4s are awaiting owner listening and publication approval.
+
+**2026-12-22 · V03 Gate D approved · Export v01**
+
+Owner response “Yes.” to the final publication approval request. [Manifest](../campaigns/V03/exports/v01/manifest.json) SHA-256 `a55810713c0710432620a02d92e572d2941428a1671b297aecfc833679683475`. Verified all 63 files, both ZIP archives and the review copies of all three exports. Publication ZIP SHA-256 `cfdb4a534fa665849675470ed643f49fe6ce738a8135228b35bcdd19503e51a6`. Studio ZIP SHA-256 `53a6a2a4a2f083562a8b64a69f6afee00848664bf84006f5389855ee6d84362b`. Approval covers feed, Reels and Status. No upload or publication recorded.
+
+**2026-12-22 · V04 Gate A submitted · Plan v01**
+
+[Plan](../campaigns/V04/infographic-plan.md) · [Source review](../campaigns/V04/V04-Gate-A.pdf) · [Manifest](../campaigns/V04/manifest.json) SHA-256 `d42c4d7c16b080f78ffd44beb1d25ed64cd9a4a12720cc81d265a4c02285d2bd`. Owner decision pending. Artwork has not started.

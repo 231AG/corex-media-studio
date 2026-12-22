@@ -1,0 +1,15 @@
+{
+  "post": "V04",
+  "gate": "A",
+  "version": "v01",
+  "files": {
+    "campaigns/V04/V04-Gate-A.pdf": "d0fc6ba6395d6eb7a2a32e5879abd587b70e6511b3ceedd4db7a124c54aea87d",
+    "campaigns/V04/brief.md": "1fb516ac6602cc9edd2c42e670f5abccfd1dc86e988abc2f19557e7481c30f0e",
+    "campaigns/V04/evidence/contact.png": "50376e5f1a2fb656ae9a12363e660fc45b4c075d0491a64534a199d5062b2ad3",
+    "campaigns/V04/evidence/identity.png": "404817ac414fcc65c679f2f5ef16295407a1c0778f6d6e261877fc20010f1ea0",
+    "campaigns/V04/evidence/offer.png": "9de576049cd5510626e959647069d508b01220456d742abf93776410e0bde90b",
+    "campaigns/V04/evidence/whatsapp.png": "30231bc3069bcf80017db1fa8201b833964aa3cf3e8db40c53c6d89eb13d680e",
+    "campaigns/V04/evidence.json": "050093f29f94845ee8ce9f7ed98fdfd9a2a7a1f672b740c3ec221863c4e7d8d4",
+    "campaigns/V04/infographic-plan.md": "61348176ba449316d588582b90a9a026d36784d784e43a3f530ae81e8fcbe47d"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "main": {
+    "recognition": "Does this course on the transcript match the program requirements? Let's check history of Liberia. At admission, the registrar chooses the students program and start term in Corex College. On the students course planning page, look under program requirements. There's history of Liberia. Now open the transcript. The course name and code match. Try the college demo. Message college on WhatsApp.",
+    "normalized_match": true,
+    "spoken_words": 61,
+    "projected_frames": 813,
+    "cues": [
+      {
+        "start": 3,
+        "out": 61,
+        "lines": [
+          "Does this course",
+          "on the transcript"
+        ]
+      },
+      {
+        "start": 61,
+        "out": 114,
+        "lines": [
+          "match the program",
+          "requirements?"
+        ]
+      },
+      {
+        "start": 114,
+        "out": 175,
+        "lines": [
+          "Let’s check",
+          "History of Liberia."
+        ]
+      },
+      {
+        "start": 181,
+        "out": 213,
+        "lines": [
+          "At admission,"
+        ]
+      },
+      {
+        "start": 213,
+        "out": 249,
+        "lines": [
+          "the registrar chooses"
+        ]
+      },
+      {
+        "start": 249,
+        "out": 310,
+        "lines": [
+          "the student’s program",
+          "and start term"
+        ]
+      },
+      {
+        "start": 310,
+        "out": 345,
+        "lines": [
+          "in Corex College."
+        ]
+      },
+      {
+        "start": 351,
+        "out": 417,
+        "lines": [
+          "On the student’s",
+          "course planning page,"
+        ]
+      },
+      {
+        "start": 417,
+        "out": 471,
+        "lines": [
+          "look under",
+          "program requirements."
+        ]
+      },
+      {
+        "start": 471,
+        "out": 526,
+        "lines": [
+          "There’s History of Liberia."
+        ]
+      },
+      {
+        "start": 532,
+        "out": 583,
+        "lines": [
+          "Now open the transcript."
+        ]
+      },
+      {
+        "start": 583,
+        "out": 639,
+        "lines": [
+          "The course name",
+          "and code match."
+        ]
+      },
+      {
+        "start": 646,
+        "out": 693,
+        "lines": [
+          "Try the College demo."
+        ]
+      },
+      {
+        "start": 693,
+        "out": 751,
+        "lines": [
+          "Message COLLEGE",
+          "on WhatsApp."
+        ]
+      }
+    ]
+  },
+  "status": {
+    "recognition": "Does this course on the transcript match the program requirements? In CoreX College, history of Liberia appears in the program requirements and on the transcript. The course code matches too. Try the college demo. Reply college.",
+    "normalized_match": true,
+    "spoken_words": 36,
+    "projected_frames": 530,
+    "cues": [
+      {
+        "start": 3,
+        "out": 61,
+        "lines": [
+          "Does this course",
+          "on the transcript"
+        ]
+      },
+      {
+        "start": 61,
+        "out": 113,
+        "lines": [
+          "match the program",
+          "requirements?"
+        ]
+      },
+      {
+        "start": 117,
+        "out": 164,
+        "lines": [
+          "In Corex College,"
+        ]
+      },
+      {
+        "start": 164,
+        "out": 215,
+        "lines": [
+          "History of Liberia appears"
+        ]
+      },
+      {
+        "start": 215,
+        "out": 262,
+        "lines": [
+          "in the program",
+          "requirements"
+        ]
+      },
+      {
+        "start": 262,
+        "out": 302,
+        "lines": [
+          "and on the transcript."
+        ]
+      },
+      {
+        "start": 302,
+        "out": 357,
+        "lines": [
+          "The course code",
+          "matches, too."
+        ]
+      },
+      {
+        "start": 363,
+        "out": 411,
+        "lines": [
+          "Try the College demo."
+        ]
+      },
+      {
+        "start": 411,
+        "out": 452,
+        "lines": [
+          "Reply COLLEGE."
+        ]
+      }
+    ]
+  }
+}

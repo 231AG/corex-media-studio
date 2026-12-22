@@ -1,0 +1,20 @@
+{
+  "campaign": "V03",
+  "gate": "A",
+  "revision": "v01",
+  "scope": "Infographic plan and source verification",
+  "files": {
+    "campaigns/V03/V03-Gate-A.pdf": "da8620df98ed026a2400fe36c7715b8fc38d31f1464ceb3a6505a8336be72bf1",
+    "campaigns/V03/brief.md": "ec9819fa5f38e4891aab33dbe56baace2b9bfac43fa3b8e980a74a1a104d96a6",
+    "campaigns/V03/evidence/Admit-a-student.png": "db229d5857172137f27eeecd9450ad9fb82bfefc625703879d02f9f61960829e",
+    "campaigns/V03/evidence/Program-requirements.png": "38abc804c09a3788071d5083553c760bce62a4efd0299eadc8fdfc8462da4b6b",
+    "campaigns/V03/evidence/Program.png": "64b29aef4ad0a909daf2b280d50f9bd377cc28df59587942d970b728fab7c5d4",
+    "campaigns/V03/evidence/Start-term.png": "7106f33f07efb15e76418984220e6044f8e109dbed07e7a1bfd3c8fd98dba1e5",
+    "campaigns/V03/evidence/course.png": "3c20c463ce0e5dca47a6621644f2233a1aff1dcc5260d0bfba6999c143cfc74c",
+    "campaigns/V03/evidence/link.png": "6a6c5418fff5780cc90249b2680676df1cdea6cff8b30fa583eeb438cefefbb8",
+    "campaigns/V03/evidence/pdf-course.png": "a97f716b0abbcbe8524af33163675c7f887ed6170b7d0672619dcb0f66613cd8",
+    "campaigns/V03/evidence/pdf-title.png": "85010a34bf7fe1649fc4669c5703d63e55036355b2902ba8e561ad743629d8ec",
+    "campaigns/V03/evidence.json": "940a60f5c9e498d73137d78b1e238b3258c19eef30c12e9303e6fb3e20bdd1e6",
+    "campaigns/V03/infographic-plan.md": "75839355a61eb078cc915cf2806e99dae774deaa168fced3c8b40c3dc8ab5b25"
+  }
+}

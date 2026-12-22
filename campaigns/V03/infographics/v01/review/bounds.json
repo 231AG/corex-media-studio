@@ -1,0 +1,595 @@
+{
+ "feed-00-cover": [
+  [
+   "Corex College & University",
+   184,
+   114,
+   743,
+   171
+  ],
+  [
+   "From admission",
+   87,
+   250,
+   935,
+   394
+  ],
+  [
+   "to transcript.",
+   87,
+   376,
+   769,
+   520
+  ],
+  [
+   "source-pdf-course",
+   151,
+   631,
+   987,
+   729
+  ]
+ ],
+ "feed-01-admission": [
+  [
+   "Registrar \u00b7 Demo",
+   171,
+   121,
+   493,
+   175
+  ],
+  [
+   "owner-logo",
+   718,
+   99,
+   990,
+   196
+  ],
+  [
+   "Where the",
+   88,
+   229,
+   521,
+   341
+  ],
+  [
+   "record begins.",
+   88,
+   328,
+   679,
+   440
+  ],
+  [
+   "Choose a program and a start term.",
+   90,
+   459,
+   833,
+   518
+  ],
+  [
+   "source-admit",
+   150,
+   546,
+   570,
+   622
+  ],
+  [
+   "source-program",
+   108,
+   645,
+   972,
+   856
+  ],
+  [
+   "source-start-term",
+   108,
+   878,
+   972,
+   1089
+  ]
+ ],
+ "feed-02-requirements": [
+  [
+   "Student \u00b7 Demo",
+   171,
+   121,
+   473,
+   175
+  ],
+  [
+   "owner-logo",
+   718,
+   99,
+   990,
+   196
+  ],
+  [
+   "Is this course",
+   88,
+   235,
+   727,
+   367
+  ],
+  [
+   "required?",
+   88,
+   350,
+   559,
+   482
+  ],
+  [
+   "source-requirements",
+   150,
+   579,
+   790,
+   664
+  ],
+  [
+   "source-course",
+   127,
+   726,
+   973,
+   902
+  ]
+ ],
+ "feed-03-transcript": [
+  [
+   "Student \u00b7 Demo",
+   171,
+   121,
+   473,
+   175
+  ],
+  [
+   "owner-logo",
+   718,
+   99,
+   990,
+   196
+  ],
+  [
+   "Same course.",
+   88,
+   236,
+   744,
+   367
+  ],
+  [
+   "On the transcript.",
+   88,
+   350,
+   925,
+   481
+  ],
+  [
+   "source-pdf-title",
+   150,
+   574,
+   746,
+   659
+  ],
+  [
+   "source-pdf-course",
+   151,
+   764,
+   987,
+   863
+  ]
+ ],
+ "feed-04-invitation": [
+  [
+   "owner-logo",
+   84,
+   110,
+   479,
+   251
+  ],
+  [
+   "Try the",
+   88,
+   325,
+   479,
+   476
+  ],
+  [
+   "College demo.",
+   88,
+   455,
+   882,
+   606
+  ],
+  [
+   "Message ",
+   140,
+   696,
+   352,
+   761
+  ],
+  [
+   "COLLEGE",
+   378,
+   696,
+   619,
+   761
+  ],
+  [
+   "\u2022",
+   648,
+   706,
+   667,
+   758
+  ],
+  [
+   "corexlr.com",
+   683,
+   697,
+   953,
+   761
+  ],
+  [
+   "WhatsApp +231 770 021 026",
+   140,
+   789,
+   851,
+   857
+  ]
+ ],
+ "vertical-00-cover": [
+  [
+   "Corex College & University",
+   221,
+   283,
+   780,
+   340
+  ],
+  [
+   "From admission",
+   124,
+   469,
+   893,
+   600
+  ],
+  [
+   "to transcript.",
+   124,
+   585,
+   742,
+   716
+  ],
+  [
+   "source-pdf-course",
+   188,
+   924,
+   947,
+   1014
+  ]
+ ],
+ "vertical-01-admission": [
+  [
+   "Registrar \u00b7 Demo",
+   208,
+   279,
+   530,
+   333
+  ],
+  [
+   "owner-logo",
+   678,
+   257,
+   950,
+   354
+  ],
+  [
+   "Where the",
+   125,
+   411,
+   558,
+   523
+  ],
+  [
+   "record begins.",
+   125,
+   510,
+   716,
+   622
+  ],
+  [
+   "Choose a program and a start term.",
+   127,
+   650,
+   855,
+   709
+  ],
+  [
+   "source-admit",
+   187,
+   789,
+   651,
+   873
+  ],
+  [
+   "source-program-compact",
+   130,
+   922,
+   948,
+   1137
+  ],
+  [
+   "source-start-term-compact",
+   130,
+   1171,
+   948,
+   1386
+  ]
+ ],
+ "vertical-02-requirements": [
+  [
+   "Student \u00b7 Demo",
+   208,
+   279,
+   510,
+   333
+  ],
+  [
+   "owner-logo",
+   678,
+   257,
+   950,
+   354
+  ],
+  [
+   "Is this course",
+   125,
+   438,
+   711,
+   559
+  ],
+  [
+   "required?",
+   125,
+   544,
+   557,
+   665
+  ],
+  [
+   "source-requirements",
+   187,
+   807,
+   827,
+   892
+  ],
+  [
+   "source-course",
+   164,
+   1009,
+   933,
+   1169
+  ]
+ ],
+ "vertical-03-transcript": [
+  [
+   "Student \u00b7 Demo",
+   208,
+   279,
+   510,
+   333
+  ],
+  [
+   "owner-logo",
+   678,
+   257,
+   950,
+   354
+  ],
+  [
+   "Same course.",
+   125,
+   439,
+   726,
+   559
+  ],
+  [
+   "On the transcript.",
+   125,
+   544,
+   893,
+   664
+  ],
+  [
+   "source-pdf-title",
+   187,
+   801,
+   783,
+   886
+  ],
+  [
+   "source-pdf-course",
+   188,
+   1044,
+   947,
+   1133
+  ]
+ ],
+ "vertical-04-invitation": [
+  [
+   "owner-logo",
+   121,
+   300,
+   596,
+   470
+  ],
+  [
+   "Try the",
+   125,
+   611,
+   490,
+   752
+  ],
+  [
+   "College demo.",
+   125,
+   734,
+   868,
+   875
+  ],
+  [
+   "Message ",
+   177,
+   1022,
+   374,
+   1082
+  ],
+  [
+   "COLLEGE",
+   399,
+   1022,
+   622,
+   1082
+  ],
+  [
+   "\u2022",
+   648,
+   1028,
+   667,
+   1080
+  ],
+  [
+   "corexlr.com",
+   686,
+   1023,
+   935,
+   1082
+  ],
+  [
+   "WhatsApp +231 770 021 026",
+   177,
+   1115,
+   837,
+   1178
+  ]
+ ],
+ "status-00-cover": [
+  [
+   "Corex College & University",
+   221,
+   283,
+   780,
+   340
+  ],
+  [
+   "From admission",
+   124,
+   469,
+   893,
+   600
+  ],
+  [
+   "to transcript.",
+   124,
+   585,
+   742,
+   716
+  ],
+  [
+   "source-pdf-course",
+   188,
+   924,
+   947,
+   1014
+  ]
+ ],
+ "status-01-comparison": [
+  [
+   "Student \u00b7 Demo",
+   208,
+   279,
+   510,
+   333
+  ],
+  [
+   "owner-logo",
+   678,
+   257,
+   950,
+   354
+  ],
+  [
+   "Same course.",
+   125,
+   438,
+   732,
+   559
+  ],
+  [
+   "Two places.",
+   125,
+   544,
+   649,
+   665
+  ],
+  [
+   "Program requirements",
+   170,
+   839,
+   612,
+   895
+  ],
+  [
+   "source-course",
+   150,
+   897,
+   905,
+   1054
+  ],
+  [
+   "Academic transcript",
+   170,
+   1148,
+   569,
+   1204
+  ],
+  [
+   "source-pdf-course",
+   170,
+   1244,
+   900,
+   1330
+  ]
+ ],
+ "status-02-invitation": [
+  [
+   "owner-logo",
+   121,
+   300,
+   596,
+   470
+  ],
+  [
+   "Try the",
+   125,
+   611,
+   490,
+   752
+  ],
+  [
+   "College demo.",
+   125,
+   734,
+   868,
+   875
+  ],
+  [
+   "Reply COLLEGE",
+   186,
+   992,
+   796,
+   1096
+  ],
+  [
+   "corexlr.com",
+   188,
+   1129,
+   478,
+   1199
+  ]
+ ]
+}

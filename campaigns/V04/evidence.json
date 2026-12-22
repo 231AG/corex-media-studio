@@ -1,0 +1,115 @@
+{
+  "campaign": "V04",
+  "method": "Playwright Chromium public page element screenshots. No credentials or form submissions.",
+  "keyword": "WEBSITE from MOTION BRIEFS row 8",
+  "assets": [
+    {
+      "file": "evidence/identity.png",
+      "type": "website_preview",
+      "url": "https://www.corexlr.com/",
+      "accessed_utc": "2026-12-22T00:14:40+00:00",
+      "bounds_css": {
+        "x": 160,
+        "y": 16,
+        "width": 167.03125,
+        "height": 44
+      },
+      "sha256": "404817ac414fcc65c679f2f5ef16295407a1c0778f6d6e261877fc20010f1ea0",
+      "pixels": [
+        336,
+        88
+      ],
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale_factor": 2,
+      "role": "public visitor",
+      "redactions": "None required. Element only.",
+      "permission": "Corex public website excerpt for the owner’s Corex campaign only.",
+      "claim_status": "verified_public_page",
+      "observed_feature": "CoreX Digital Solutions in the site header"
+    },
+    {
+      "file": "evidence/contact.png",
+      "type": "website_preview",
+      "url": "https://www.corexlr.com/",
+      "accessed_utc": "2026-12-22T00:14:40+00:00",
+      "bounds_css": {
+        "x": 796.3125,
+        "y": 16,
+        "width": 81.390625,
+        "height": 44
+      },
+      "sha256": "50376e5f1a2fb656ae9a12363e660fc45b4c075d0491a64534a199d5062b2ad3",
+      "pixels": [
+        164,
+        88
+      ],
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale_factor": 2,
+      "role": "public visitor",
+      "redactions": "None required. Element only.",
+      "permission": "Corex public website excerpt for the owner’s Corex campaign only.",
+      "claim_status": "verified_public_page",
+      "observed_feature": "Contact navigation links to https://www.corexlr.com/contact"
+    },
+    {
+      "file": "evidence/offer.png",
+      "type": "website_preview",
+      "url": "https://www.corexlr.com/",
+      "accessed_utc": "2026-12-22T00:15:26+00:00",
+      "bounds_css": {
+        "x": 160,
+        "y": 196.46875,
+        "width": 540.875,
+        "height": 19.5
+      },
+      "sha256": "9de576049cd5510626e959647069d508b01220456d742abf93776410e0bde90b",
+      "pixels": [
+        1082,
+        40
+      ],
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale_factor": 2,
+      "role": "public visitor",
+      "redactions": "None required. Element only.",
+      "permission": "Corex public website excerpt for the owner’s Corex campaign only.",
+      "claim_status": "verified_public_page",
+      "observed_feature": "SOFTWARE FOR SCHOOLS, CLINICS AND BUSINESSES"
+    },
+    {
+      "file": "evidence/whatsapp.png",
+      "type": "website_preview",
+      "url": "https://www.corexlr.com/contact",
+      "accessed_utc": "2026-12-22T00:15:32+00:00",
+      "bounds_css": {
+        "x": 184,
+        "y": 907.21875,
+        "width": 253.28125,
+        "height": 44
+      },
+      "sha256": "30231bc3069bcf80017db1fa8201b833964aa3cf3e8db40c53c6d89eb13d680e",
+      "pixels": [
+        508,
+        90
+      ],
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale_factor": 2,
+      "role": "public visitor",
+      "redactions": "None required. Element only.",
+      "permission": "Corex public website excerpt for the owner’s Corex campaign only.",
+      "claim_status": "verified_public_page",
+      "observed_feature": "Message us on WhatsApp links to https://wa.me/231770021026. The page also lists +231 770 021 026. No message sent."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "campaign": "V03",
+  "gate": "C",
+  "revision": "v01",
+  "approved_artwork": "240dcf7db48db6bd9e17f079f260fc909b91a816702b9b93ea39b526107c0a0a",
+  "files": {
+    "campaigns/V03/video-plan.md": "6ed496402925015e72942107dca78e0a2a9da0b68ad6ab0465648f1405814bf3",
+    "campaigns/V03/script.md": "3126a55f41866a4c81a8fae9daa63723a92496f350e699a4866863ad764c6873",
+    "campaigns/V03/planning/v01/V03-storyboard.pdf": "5bf003ce09864d97f29aa6388eb4c3912e1a0fcb5f91039498f10e83c8dde196",
+    "campaigns/V03/planning/v01/caption-plan.json": "8ad8e23e43068708d760335f8129de46a909b6275204ef19d5315e2dc6b9d58d",
+    "campaigns/V03/planning/v01/read.py": "b1b7ba782e9d716b64c501f5519dd5e4983d9d983500391b85e793dd52d048e1",
+    "campaigns/V03/planning/v01/timing.json": "0d11ad29542846c5ef5f3594ec8d3c1010802074827f7a98a1e6ca4406e528ca",
+    "campaigns/V03/planning/v01/voice-main.mp3": "92b8035d45e02973e493d6d9f17deef3cec31ac29f05657a56772f561d735772",
+    "campaigns/V03/planning/v01/voice-status.mp3": "ccc2b821cbfcbd3015a35408cea4d523542cac0715de452d9837422ef5688986"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "test": "COREX_V03_feed.mp4",
+    "recovered": "Why is history of Liberia on my transcript? The answer starts at admission, when the registrar selects the student's program. Look under program requirements. There it is. H-I-S-T-101, history of Liberia. Now check the transcript. Same course code, same title. Want to try it yourself. Message college on WhatsApp.",
+    "matches_normalized": true
+  },
+  {
+    "test": "feed-phone.wav",
+    "recovered": "Why is history of Liberia on my transcript? The answer starts at admission when the registrar selects the student's program. Look under program requirements. There it is. H-I-S-T-101, history of Liberia. Now check the transcript. Same course code, same title. Want to try it yourself. Message college on WhatsApp.",
+    "matches_normalized": true
+  },
+  {
+    "test": "COREX_V03_status.mp4",
+    "recovered": "Why is history of Liberia on my transcript? The answer starts at admission when the registrar selects the student's program. Look under program requirements. There it is. H-I-S-T-101, History of Liberia. Now check the transcript. Same course code. Same title. Want to try it yourself. reply college",
+    "matches_normalized": true
+  },
+  {
+    "test": "status-phone.wav",
+    "recovered": "Why is history of Liberia on my transcript? The answer starts at admission when the registrar selects the student's program. Look under program requirements. There it is. H-I-S-T-101, history of Liberia. Now check the transcript. Same course code. Same title. Want to try it yourself. reply college",
+    "matches_normalized": true
+  }
+]

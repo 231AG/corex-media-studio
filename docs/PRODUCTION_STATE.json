@@ -1,37 +1,31 @@
 {
-  "active_post": "V02",
-  "phase": "approved_for_publication",
-  "pending_gate": null,
-  "pending_artifact": null,
-  "approved_artifact_version": "v01",
-  "approved_artifact_hash": "3e7de0150485fbfa56d9324f8d9dff912719e7d154edd1c09982f838c09754a6",
-  "approval_message": "I approve V02 for publication, Push all changes",
-  "approval_date": "2026-12-15",
+  "active_post": "V04",
+  "phase": "awaiting_infographic_plan_approval",
+  "active_revision": "plan-v01",
+  "pending_gate": "A",
+  "pending_artifact": {
+    "path": "campaigns/V04/manifest.json",
+    "version": "v01",
+    "sha256": "d42c4d7c16b080f78ffd44beb1d25ed64cd9a4a12720cc81d265a4c02285d2bd"
+  },
+  "approved_gate": null,
+  "approved_artifact_version": null,
+  "approved_artifact_path": null,
+  "approved_artifact_hash": null,
+  "approval_message": null,
+  "approval_date": null,
+  "outstanding": [
+    "Owner approval of V04 Gate A plan v01 before artwork."
+  ],
+  "export_paths": [],
+  "preview_paths": [
+    "campaigns/V04/V04-Gate-A.pdf",
+    "campaigns/V04/infographic-plan.md"
+  ],
   "kickoff_approval": {
     "date": "2026-11-30",
     "message": "Kickoff approved. Logo attached. Our team has 5 members. Use the brief’s colors and a natural English Voice. Keep additional spending at $0."
   },
-  "outstanding": [],
-  "export_paths": [
-    "campaigns/V02/exports/v01/V02-A/COREX_V02-A_feed.mp4",
-    "campaigns/V02/exports/v01/V02-A/COREX_V02-A_reels.mp4",
-    "campaigns/V02/exports/v01/V02-A/COREX_V02-A_status.mp4",
-    "campaigns/V02/exports/v01/V02-B/COREX_V02-B_feed.mp4",
-    "campaigns/V02/exports/v01/V02-B/COREX_V02-B_reels.mp4",
-    "campaigns/V02/exports/v01/V02-B/COREX_V02-B_status.mp4",
-    "campaigns/V02/exports/v01/V02-C/COREX_V02-C_feed.mp4",
-    "campaigns/V02/exports/v01/V02-C/COREX_V02-C_reels.mp4",
-    "campaigns/V02/exports/v01/V02-C/COREX_V02-C_status.mp4"
-  ],
-  "approved_artifact_path": "campaigns/V02/exports/v01/manifest.json",
-  "approved_gate": "Refinement 4",
-  "preview_paths": [
-    "campaigns/V02/exports/v01/V02-A/COREX_V02-A_reels.mp4",
-    "campaigns/V02/exports/v01/V02-A/COREX_V02-A_feed.mp4",
-    "campaigns/V02/exports/v01/V02-A/COREX_V02-A_status.mp4",
-    "campaigns/V02/DELIVERY.md",
-    "campaigns/V02/exports/v01/qa/final-audit.md"
-  ],
   "narration_policy": "Automated commercially permitted AI voice by default. Manual voice recording only on explicit owner request.",
   "voice_selection": {
     "status": "approved",
@@ -133,43 +127,70 @@
           "approval_message": "Yes",
           "approval_date": "2026-12-14"
         }
+      },
+      "prior_static_submission": {
+        "version": "v01",
+        "path": "campaigns/V02/infographics/v01/manifest.json",
+        "sha256": "cf42a144874d2361c74fb3aea1b3a93816dde17f96d18926977d1863124f1087"
+      }
+    },
+    "V03": {
+      "prior_gate_c_submission": {
+        "version": "v01",
+        "path": "campaigns/V03/planning/v01/manifest.json",
+        "sha256": "fea03eae0dda4101516f5eee0c0f9bd27ed44527ae5a1574f47a4df97964a8de"
+      },
+      "preview_paths": [
+        "campaigns/V03/exports/v01/COREX_V03_feed.mp4",
+        "campaigns/V03/exports/v01/COREX_V03_reels.mp4",
+        "campaigns/V03/exports/v01/COREX_V03_status.mp4",
+        "campaigns/V03/DELIVERY.md",
+        "campaigns/V03/exports/v01/qa/review.md"
+      ],
+      "export_paths": [
+        "campaigns/V03/exports/v01/COREX_V03_feed.mp4",
+        "campaigns/V03/exports/v01/COREX_V03_reels.mp4",
+        "campaigns/V03/exports/v01/COREX_V03_status.mp4"
+      ],
+      "delivery_package": "campaigns/V03/exports/v01/COREX_V03_publication.zip",
+      "source_package": "campaigns/V03/exports/v01/COREX_V03_studio.zip",
+      "package_sha256": "cfdb4a534fa665849675470ed643f49fe6ce738a8135228b35bcdd19503e51a6",
+      "source_package_sha256": "53a6a2a4a2f083562a8b64a69f6afee00848664bf84006f5389855ee6d84362b",
+      "status": "Approved",
+      "approved_gate": "D",
+      "approved_artifact_version": "v01",
+      "approved_artifact_path": "campaigns/V03/exports/v01/manifest.json",
+      "approved_artifact_hash": "a55810713c0710432620a02d92e572d2941428a1671b297aecfc833679683475",
+      "approval_message": "Yes.",
+      "approval_date": "2026-12-22",
+      "publication_status": "unconfirmed",
+      "previous_approvals": {
+        "plan": {
+          "approved_artifact_path": "campaigns/V03/manifest.json",
+          "approved_artifact_hash": "fa10aef25c297ae44543e46e5178918f0041cdcab82f15062b428a6964581264",
+          "approved_artifact_version": "v01",
+          "approved_gate": "A",
+          "approval_date": "2026-12-20",
+          "approval_message": "Seems great, let’s proceed"
+        },
+        "artwork": {
+          "approved_artifact_path": "campaigns/V03/infographics/v01/manifest.json",
+          "approved_artifact_hash": "240dcf7db48db6bd9e17f079f260fc909b91a816702b9b93ea39b526107c0a0a",
+          "approved_artifact_version": "v01",
+          "approved_gate": "B",
+          "approval_date": "2026-12-21",
+          "approval_message": "Yes"
+        },
+        "video_plan": {
+          "approved_gate": "C",
+          "approved_artifact_version": "v02",
+          "approved_artifact_path": "campaigns/V03/planning/v02/manifest.json",
+          "approved_artifact_hash": "0902a176a4e70ef56482a989ea5034735ba4a1f8653914c1b78a3e28b424a1af",
+          "approval_message": "Yes",
+          "approval_date": "2026-12-21"
+        }
       }
     }
   },
-  "paused_posts": {},
-  "active_revision": "exports-v01",
-  "prior_static_submission": {
-    "version": "v01",
-    "path": "campaigns/V02/infographics/v01/manifest.json",
-    "sha256": "cf42a144874d2361c74fb3aea1b3a93816dde17f96d18926977d1863124f1087"
-  },
-  "approved_refinement_plan": {
-    "approved_gate": "Refinement 1",
-    "approved_artifact_version": "refinement-v01",
-    "approved_artifact_path": "campaigns/V02/planning/refinement-v01/manifest.json",
-    "approved_artifact_hash": "6b825489cdb7f40b449ff9e386e800036b92a57d83553f2b670614d0be96961c",
-    "approval_message": "Yes",
-    "approval_date": "2026-12-09"
-  },
-  "approved_refinement_artwork": {
-    "approved_gate": "Refinement 2",
-    "approved_artifact_version": "v02",
-    "approved_artifact_path": "campaigns/V02/infographics/v02/manifest.json",
-    "approved_artifact_hash": "f8612a27219f72ac448c518233c3e413e08b281d3a91c9286b576ad111c5001c",
-    "approval_message": "Yes.",
-    "approval_date": "2026-12-14"
-  },
-  "delivery_package": "campaigns/V02/exports/v01/COREX_V02_publication.zip",
-  "source_package": "campaigns/V02/exports/v01/COREX_V02_studio.zip",
-  "package_sha256": "a854df7423a6c53f70ca57806b401578eb15cd95df7f3d52b51d0cb185007c81",
-  "publication_status": "unconfirmed",
-  "approved_refinement_preview": {
-    "approved_gate": "Refinement 3",
-    "approved_artifact_version": "preview-v01",
-    "approved_artifact_path": "campaigns/V02/previews/v01/manifest.json",
-    "approved_artifact_hash": "3325e83030401c90219cffed67fcc9aa931cc80d89cd37e147fcd340e3db3230",
-    "approval_message": "Yes",
-    "approval_date": "2026-12-14"
-  },
-  "source_package_sha256": "eb08a0eee070b05702e92b8d0ed0d497e76c51a8d75bf4339a7c93549e18ea5f"
+  "paused_posts": {}
 }

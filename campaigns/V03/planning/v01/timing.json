@@ -1,0 +1,221 @@
+{
+  "main": {
+    "fps": 30,
+    "frames": 813,
+    "spoken_end_s": 24.777,
+    "scenes": [
+      {
+        "scene": "cover",
+        "start_frame": 0,
+        "end_frame": 177
+      },
+      {
+        "scene": "admission",
+        "start_frame": 177,
+        "end_frame": 347
+      },
+      {
+        "scene": "requirements",
+        "start_frame": 347,
+        "end_frame": 528
+      },
+      {
+        "scene": "transcript",
+        "start_frame": 528,
+        "end_frame": 642
+      },
+      {
+        "scene": "invitation",
+        "start_frame": 642,
+        "end_frame": 813
+      }
+    ],
+    "lines": [
+      {
+        "phrase": "question",
+        "caption": "Does this course on the transcript",
+        "phones": "dˈʌz ðɪs kˈɔːɹs ɔnðə tɹˈænskɹɪpt",
+        "start_s": 0.167,
+        "end_s": 2.087
+      },
+      {
+        "phrase": "question",
+        "caption": "match the program requirements?",
+        "phones": "mˈætʃ ðə pɹˈoʊɡɹæm ɹᵻkwˈaɪɚmənts?",
+        "start_s": 2.087,
+        "end_s": 3.607
+      },
+      {
+        "phrase": "name",
+        "caption": "Let’s check History of Liberia.",
+        "phones": "lˈɛts tʃˈɛk hˈɪstɚɹi ʌv laɪbˈiəɹiːə.",
+        "start_s": 3.867,
+        "end_s": 5.707
+      },
+      {
+        "phrase": "admission",
+        "caption": "At admission,",
+        "phones": "æɾ ɐdmˈɪʃən,",
+        "start_s": 6.1,
+        "end_s": 7.15
+      },
+      {
+        "phrase": "admission",
+        "caption": "the registrar chooses",
+        "phones": "ðə ɹˈɛdʒɪstɹˌɑːɹ tʃˈuːzᵻz",
+        "start_s": 7.15,
+        "end_s": 8.262
+      },
+      {
+        "phrase": "admission",
+        "caption": "the student’s program and start term",
+        "phones": "ðə stˈuːdənts pɹˈoʊɡɹæm ænd stˈɑːɹt tˈɜːm",
+        "start_s": 8.262,
+        "end_s": 10.287
+      },
+      {
+        "phrase": "admission",
+        "caption": "in Corex College.",
+        "phones": "ˈɪn kˈɔːɹɛks kˈɑːlɪdʒ.",
+        "start_s": 10.287,
+        "end_s": 11.37
+      },
+      {
+        "phrase": "plan",
+        "caption": "On the student’s course planning page,",
+        "phones": "ɔnðə stˈuːdənts kˈɔːɹs plˈænɪŋ pˈeɪdʒ,",
+        "start_s": 11.767,
+        "end_s": 13.929
+      },
+      {
+        "phrase": "plan",
+        "caption": "look under program requirements.",
+        "phones": "lˈʊk ˌʌndɚ pɹˈoʊɡɹæm ɹᵻkwˈaɪɚmənts.",
+        "start_s": 13.929,
+        "end_s": 15.457
+      },
+      {
+        "phrase": "found",
+        "caption": "There’s History of Liberia.",
+        "phones": "ðɛɹz hˈɪstɚɹi ʌv laɪbˈiəɹiːə.",
+        "start_s": 15.7,
+        "end_s": 17.4
+      },
+      {
+        "phrase": "pdf",
+        "caption": "Now open the transcript.",
+        "phones": "nˈaʊ ˈoʊpən ðə tɹˈænskɹɪpt.",
+        "start_s": 17.8,
+        "end_s": 19.545
+      },
+      {
+        "phrase": "pdf",
+        "caption": "The course name and code match.",
+        "phones": "ðə kˈɔːɹs nˈeɪm ænd kˈoʊd mˈætʃ.",
+        "start_s": 19.545,
+        "end_s": 21.17
+      },
+      {
+        "phrase": "invite",
+        "caption": "Try the College demo.",
+        "phones": "tɹˈaɪ ðə kˈɑːlɪdʒ dˈɛmoʊ.",
+        "start_s": 21.6,
+        "end_s": 22.93
+      },
+      {
+        "phrase": "message",
+        "caption": "Message COLLEGE on WhatsApp.",
+        "phones": "mˈɛsɪdʒ kˈɑːlɪdʒ ˈɔn wˈʌtsˌæp.",
+        "start_s": 23.167,
+        "end_s": 24.777
+      }
+    ]
+  },
+  "status": {
+    "fps": 30,
+    "frames": 530,
+    "spoken_end_s": 14.783,
+    "scenes": [
+      {
+        "scene": "cover",
+        "start_frame": 0,
+        "end_frame": 113
+      },
+      {
+        "scene": "comparison",
+        "start_frame": 113,
+        "end_frame": 359
+      },
+      {
+        "scene": "invitation",
+        "start_frame": 359,
+        "end_frame": 530
+      }
+    ],
+    "lines": [
+      {
+        "phrase": "question",
+        "caption": "Does this course on the transcript",
+        "phones": "dˈʌz ðɪs kˈɔːɹs ɔnðə tɹˈænskɹɪpt",
+        "start_s": 0.167,
+        "end_s": 2.087
+      },
+      {
+        "phrase": "question",
+        "caption": "match the program requirements?",
+        "phones": "mˈætʃ ðə pɹˈoʊɡɹæm ɹᵻkwˈaɪɚmənts?",
+        "start_s": 2.087,
+        "end_s": 3.607
+      },
+      {
+        "phrase": "both",
+        "caption": "In Corex College,",
+        "phones": "ˈɪn kˈɔːɹɛks kˈɑːlɪdʒ,",
+        "start_s": 3.967,
+        "end_s": 5.539
+      },
+      {
+        "phrase": "both",
+        "caption": "History of Liberia appears",
+        "phones": "hˈɪstɚɹi ʌv laɪbˈiəɹiːə ɐpˈɪɹz",
+        "start_s": 5.539,
+        "end_s": 7.264
+      },
+      {
+        "phrase": "both",
+        "caption": "in the program requirements",
+        "phones": "ɪnðə pɹˈoʊɡɹæm ɹᵻkwˈaɪɚmənts",
+        "start_s": 7.264,
+        "end_s": 8.789
+      },
+      {
+        "phrase": "both",
+        "caption": "and on the transcript.",
+        "phones": "ænd ɔnðə tɹˈænskɹɪpt.",
+        "start_s": 8.789,
+        "end_s": 9.897
+      },
+      {
+        "phrase": "match",
+        "caption": "The course code matches, too.",
+        "phones": "ðə kˈɔːɹs kˈoʊd mˈætʃᵻz, tˈuː.",
+        "start_s": 10.133,
+        "end_s": 11.753
+      },
+      {
+        "phrase": "invite",
+        "caption": "Try the College demo.",
+        "phones": "tɹˈaɪ ðə kˈɑːlɪdʒ dˈɛmoʊ.",
+        "start_s": 12.167,
+        "end_s": 13.497
+      },
+      {
+        "phrase": "reply",
+        "caption": "Reply COLLEGE.",
+        "phones": "ɹᵻplˈaɪ kˈɑːlɪdʒ.",
+        "start_s": 13.733,
+        "end_s": 14.783
+      }
+    ]
+  }
+}

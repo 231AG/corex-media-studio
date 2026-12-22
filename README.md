@@ -1,5 +1,9 @@
 # Corex Media Studio
 
+**V04 · Gate A v01** — [Review the website test](campaigns/V04/V04-Gate-A.pdf) · [Full plan](campaigns/V04/infographic-plan.md). Awaiting plan approval before artwork.
+
+**V03 · Gate D** — [All three videos and packages](campaigns/V03/DELIVERY.md) · [Quality review](campaigns/V03/exports/v01/qa/review.md). Approved for publication on 22 December 2026.
+
 Start with the [current production state](docs/PRODUCTION_STATE.json) and the [V01 v03 review videos and posting guide](campaigns/V01/exports/v03/README.md). The earlier approved v02 package is in the [V01 delivery guide](campaigns/V01/HOW_TO_EXPORT_AND_POST.md). V01 v03 is approved for publication. [Download its publication assets](campaigns/V01/exports/v03/COREX_V01_v03_publication_assets.zip). The owner approved [all nine V02 Finance videos](campaigns/V02/DELIVERY.md) for publication on 15 December 2026. [Download the posting files](campaigns/V02/exports/v01/COREX_V02_publication.zip). The owner reviews one post and one gate at a time.
 
 ## V02 delivery

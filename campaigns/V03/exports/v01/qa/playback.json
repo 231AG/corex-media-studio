@@ -1,0 +1,58 @@
+{
+  "feed": [
+    {
+      "duration": 27.1,
+      "rate": 1,
+      "muted": false,
+      "audioBytes": 642077,
+      "width": 1080,
+      "height": 1350,
+      "frames": 813,
+      "dropped": 0,
+      "ended": true,
+      "error": null
+    }
+  ],
+  "reels": [
+    {
+      "duration": 27.1,
+      "rate": 1,
+      "muted": false,
+      "audioBytes": 642077,
+      "width": 1080,
+      "height": 1920,
+      "frames": 813,
+      "dropped": 0,
+      "ended": true,
+      "error": null
+    }
+  ],
+  "status": [
+    {
+      "duration": 27.1,
+      "rate": 1,
+      "muted": false,
+      "audioBytes": 643643,
+      "width": 1080,
+      "height": 1920,
+      "frames": 813,
+      "dropped": 0,
+      "ended": true,
+      "error": null
+    }
+  ],
+  "feed-muted": [
+    {
+      "duration": 27.1,
+      "rate": 1,
+      "muted": true,
+      "audioBytes": 642077,
+      "width": 1080,
+      "height": 1350,
+      "frames": 813,
+      "dropped": 0,
+      "ended": true,
+      "error": null
+    }
+  ]
+}

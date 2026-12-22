@@ -1,8 +1,8 @@
 id,planned_start,phase,approved_revision
 V01,2026-12-07,Approved,Gate D v03
 V02,2026-12-08,Approved,Refinement 4 v01
-V03,2026-12-09,queued,
-V04,2026-12-10,queued,
+V03,2026-12-09,Approved,Gate D v01
+V04,2026-12-10,infographic_plan_pending,
 V05,2026-12-11,queued,
 V06,2026-12-14,queued,
 V07,2026-12-15,queued,

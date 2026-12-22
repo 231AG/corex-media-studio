@@ -1,0 +1,226 @@
+{
+  "campaign": "V03",
+  "gate": "B",
+  "revision": "v01",
+  "date": "2026-12-20",
+  "verification": [
+    "16:49:51 UTC. https://corexlr.com resolved to https://www.corexlr.com/ with HTTP 200 and linked to /software/school.",
+    "16:49:51 UTC. https://www.corexlr.com/software/school returned HTTP 200, linked both public College roles and https://wa.me/231770021026. No message sent.",
+    "Only public role sign-ins and read-only views. No changes to records. The blank admission form is independent from the two student views."
+  ],
+  "entries": [
+    "https://demo-college.corexlr.com/login?role=student",
+    "https://demo-college.corexlr.com/login?role=registrar"
+  ],
+  "assets": [
+    {
+      "file": "evidence/admit.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "utc": "2026-12-20T16:45:18+00:00",
+      "role": "Registrar",
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1670,
+        190
+      ],
+      "method": "Playwright element screenshot",
+      "feature": "Admit a student heading",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "73a94c3062adc28ba45e915f26296a4536e651b81e7847a3ab159bf48a750e1c"
+    },
+    {
+      "file": "evidence/course.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/planning",
+      "utc": "2026-12-20T16:44:40+00:00",
+      "role": "Student",
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1035,
+        215
+      ],
+      "method": "Playwright text-range clip within the course cell. Current plan empty.",
+      "feature": "HIST 101 History of Liberia. Listed as core in program requirements.",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "d968ba0cdcae8337a8160c09cdbf6182a5174cb618ccbe5e95895c4a715c7c33"
+    },
+    {
+      "file": "evidence/pdf-course.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/reports",
+      "utc": "2026-12-20T16:44:58+00:00",
+      "role": "Student",
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1211,
+        143
+      ],
+      "method": "My documents → Transcript → PDF page 1, rendered directly at 8×. Student-specific document URL omitted for privacy.",
+      "feature": "HIST 101 History of Liberia in Academic Transcript",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "a97f716b0abbcbe8524af33163675c7f887ed6170b7d0672619dcb0f66613cd8"
+    },
+    {
+      "file": "evidence/pdf-title.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/reports",
+      "utc": "2026-12-20T16:44:58+00:00",
+      "role": "Student",
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale": 5,
+      "pixels": [
+        972,
+        138
+      ],
+      "method": "My documents → Transcript → PDF page 1, rendered directly at 5×. Student-specific document URL omitted for privacy.",
+      "feature": "Academic Transcript heading",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "85010a34bf7fe1649fc4669c5703d63e55036355b2902ba8e561ad743629d8ec"
+    },
+    {
+      "file": "evidence/program-compact.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "utc": "2026-12-20T16:50:32+00:00",
+      "role": "Registrar",
+      "viewport_css": [
+        340,
+        844
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1330,
+        350
+      ],
+      "method": "Playwright element screenshot",
+      "feature": "Program selector with no selection",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "b672d5f6f5773faa77aaae2ec7ad2339fa290aa5249213f458b28194e54d59e3"
+    },
+    {
+      "file": "evidence/program.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "utc": "2026-12-20T16:49:43+00:00",
+      "role": "Registrar",
+      "viewport_css": [
+        360,
+        844
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1430,
+        350
+      ],
+      "method": "Playwright element screenshot",
+      "feature": "Program selector with no selection",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "48e479b34193805fb016282c1ff86a01d732e4ad97e7319ceb32a566c7233036"
+    },
+    {
+      "file": "evidence/requirements.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/planning",
+      "utc": "2026-12-20T16:44:36+00:00",
+      "role": "Student",
+      "viewport_css": [
+        1440,
+        900
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1095,
+        145
+      ],
+      "method": "Playwright element screenshot",
+      "feature": "Program requirements heading",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "828a6894323abab25ce0d0f0378a282400cba25e45ac167f0ed9c778d8edfa05"
+    },
+    {
+      "file": "evidence/start-term-compact.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "utc": "2026-12-20T16:50:32+00:00",
+      "role": "Registrar",
+      "viewport_css": [
+        340,
+        844
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1330,
+        350
+      ],
+      "method": "Playwright element screenshot",
+      "feature": "Start term selector with a default semester",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "d96da67185da12cc7b5d543e0978e2c70a1dac979c48cfa19b6becaeba81d24a"
+    },
+    {
+      "file": "evidence/start-term.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "utc": "2026-12-20T16:49:43+00:00",
+      "role": "Registrar",
+      "viewport_css": [
+        360,
+        844
+      ],
+      "device_scale": 5,
+      "pixels": [
+        1430,
+        350
+      ],
+      "method": "Playwright element screenshot",
+      "feature": "Start term selector with a default semester",
+      "claim_status": "verified",
+      "redactions": "Only the indicated field or excerpt retained. Identifiers, grades and unrelated rows excluded.",
+      "permission": "Owner-requested Corex creative using public Corex sample data. First-party campaign only.",
+      "sha256": "88b971d308801fb0a8652a108f3c4ed273f054cd5593356a4701e8f7bfee0574"
+    }
+  ],
+  "brand": {
+    "logo": "brand/Corex-Digital-Solutions-owner-original.jpg",
+    "sha256": "fd7bccb595ccd9cccea218128fd306d1735f0a1c2dcbc682eb65e90bb2cc2a8e",
+    "rights": "Owner supplied. Original JPEG embedded with surplus white canvas clipped.",
+    "typeface": "Inter, local variable font. SIL Open Font License 1.1 in brand/fonts/OFL.txt."
+  },
+  "illustration": {
+    "type": "concept",
+    "file": "source/campus.py",
+    "description": "Original fictional campus engraving. Editorial scene only. No depicted institution or endorsement."
+  }
+}

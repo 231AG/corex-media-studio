@@ -1,0 +1,209 @@
+{
+  "post": "V03",
+  "gate": "A",
+  "revision": "v01",
+  "clock": "UTC, workspace clock. File times refer to original excerpts.",
+  "sources": [
+    {
+      "url": "https://www.corexlr.com/",
+      "time": "2026-12-20T00:17:41Z",
+      "status": 200,
+      "observed": "Corex site, brand and School link."
+    },
+    {
+      "url": "https://www.corexlr.com/software/school",
+      "time": "2026-12-20T00:17:50Z",
+      "status": 200,
+      "observed": "College / University edition, sample data and role destinations. WhatsApp destination https://wa.me/231770021026. No message sent."
+    },
+    {
+      "url": "https://demo-college.corexlr.com/login?role=registrar",
+      "time": "2026-12-20T00:20:19Z",
+      "status": 200,
+      "observed": "Public Registrar demo entry."
+    },
+    {
+      "url": "https://demo-college.corexlr.com/login?role=student",
+      "time": "2026-12-20T00:20:18Z",
+      "status": 200,
+      "observed": "Public Student demo entry."
+    },
+    {
+      "url": "https://demo-college.corexlr.com/registration",
+      "time": "2026-12-20T00:20:41Z",
+      "status": 200,
+      "observed": "Registrar decision controls only. No action taken, no record retained or shown."
+    },
+    {
+      "url": "https://demo-college.corexlr.com/planning",
+      "time": "2026-12-20T00:20:30Z",
+      "status": 200,
+      "observed": "Student program requirements list HIST 101 History of Liberia as core. Current plan empty."
+    },
+    {
+      "url": "https://demo-college.corexlr.com/reports",
+      "time": "2026-12-20T00:20:49Z",
+      "status": 200,
+      "observed": "Student Transcript link returned a one-page PDF. Code and course name matched program requirements, checked in the same demo session. No individual document URL retained."
+    },
+    {
+      "url": "../../inputs/Corex_Expanded_Visual_Motion_Briefs.md",
+      "observed": "V03 brief supplies COLLEGE, Status reply and website domain."
+    }
+  ],
+  "scope": "Public sample demo only. No writes to shared data. No assessment of automated matching, approvals or generation speed.",
+  "assets": [
+    {
+      "file": "campaigns/V03/evidence/Admit-a-student.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "action": "Read visible element",
+      "time": "2026-12-20T00:23:24+00:00",
+      "role": "Registrar",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "Chromium 2×",
+      "pixels": [
+        668,
+        76
+      ],
+      "observed": "Admission form heading",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "db229d5857172137f27eeecd9450ad9fb82bfefc625703879d02f9f61960829e"
+    },
+    {
+      "file": "campaigns/V03/evidence/Program.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "action": "Read visible element",
+      "time": "2026-12-20T00:20:37+00:00",
+      "role": "Registrar",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "Chromium 2×",
+      "pixels": [
+        710,
+        142
+      ],
+      "observed": "Empty Program selector",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "64b29aef4ad0a909daf2b280d50f9bd377cc28df59587942d970b728fab7c5d4"
+    },
+    {
+      "file": "campaigns/V03/evidence/Start-term.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/students/new",
+      "action": "Read visible element",
+      "time": "2026-12-20T00:20:37+00:00",
+      "role": "Registrar",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "Chromium 2×",
+      "pixels": [
+        710,
+        142
+      ],
+      "observed": "Start term selector with default value",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "7106f33f07efb15e76418984220e6044f8e109dbed07e7a1bfd3c8fd98dba1e5"
+    },
+    {
+      "file": "campaigns/V03/evidence/Program-requirements.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/planning",
+      "action": "Read visible element",
+      "time": "2026-12-20T00:23:23+00:00",
+      "role": "Student",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "Chromium 2×",
+      "pixels": [
+        438,
+        58
+      ],
+      "observed": "Program requirements heading",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "38abc804c09a3788071d5083553c760bce62a4efd0299eadc8fdfc8462da4b6b"
+    },
+    {
+      "file": "campaigns/V03/evidence/course.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/planning",
+      "action": "Read visible element",
+      "time": "2026-12-20T00:24:57+00:00",
+      "role": "Student",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "Chromium 2×",
+      "pixels": [
+        414,
+        86
+      ],
+      "observed": "HIST 101 History of Liberia in requirements",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "3c20c463ce0e5dca47a6621644f2233a1aff1dcc5260d0bfba6999c143cfc74c"
+    },
+    {
+      "file": "campaigns/V03/evidence/link.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/reports",
+      "action": "Read visible element",
+      "time": "2026-12-20T00:20:44+00:00",
+      "role": "Student",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "Chromium 2×",
+      "pixels": [
+        224,
+        90
+      ],
+      "observed": "Transcript document link",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "6a6c5418fff5780cc90249b2680676df1cdea6cff8b30fa583eeb438cefefbb8"
+    },
+    {
+      "file": "campaigns/V03/evidence/pdf-title.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/reports",
+      "action": "Open Transcript from My documents. Private record path omitted.",
+      "time": "2026-12-20T00:25:05+00:00",
+      "role": "Student",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "PDF page 1, native vector excerpt at 5×",
+      "pixels": [
+        972,
+        138
+      ],
+      "observed": "Academic Transcript heading",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "85010a34bf7fe1649fc4669c5703d63e55036355b2902ba8e561ad743629d8ec"
+    },
+    {
+      "file": "campaigns/V03/evidence/pdf-course.png",
+      "type": "actual_demo",
+      "url": "https://demo-college.corexlr.com/reports",
+      "action": "Open Transcript from My documents. Private record path omitted.",
+      "time": "2026-12-20T00:23:35+00:00",
+      "role": "Student",
+      "viewport": "1440 × 900 CSS px",
+      "capture": "PDF page 1, native vector excerpt at 8×",
+      "pixels": [
+        1211,
+        143
+      ],
+      "observed": "HIST 101 History of Liberia in transcript",
+      "claim_status": "verified",
+      "redactions": "Only designated field, heading or course excerpt captured. Identifiers, grades and account details excluded.",
+      "permission": "Owner-directed Corex campaign. Official public sample demo linked by Corex. Restricted to first-party campaign use.",
+      "sha256": "a97f716b0abbcbe8524af33163675c7f887ed6170b7d0672619dcb0f66613cd8"
+    }
+  ]
+}

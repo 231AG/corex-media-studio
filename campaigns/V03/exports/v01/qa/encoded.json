@@ -1,0 +1,122 @@
+{
+  "feed": {
+    "file": "COREX_V03_feed.mp4",
+    "sha256": "905d725dfcafa8f4019a5640a84eb9b2b7400f323da7c784ba04ce39a60cf385",
+    "bytes": 2379275,
+    "pixels": [
+      1080,
+      1350
+    ],
+    "duration": 27.1,
+    "frames": 813,
+    "fps": 30,
+    "timestamps_ok": true,
+    "h264": true,
+    "faststart": true,
+    "audio": "AAC-LC 48 kHz stereo",
+    "lufs": -15.39,
+    "peak_dbtp": -3.14,
+    "worst_mean_rgb_error": 2.306,
+    "gate_c_mean_rgb_errors": {
+      "50": 2.044,
+      "157": 2.015,
+      "421": 1.995,
+      "541": 2.042,
+      "797": 2.297
+    },
+    "caption_midpoints": [
+      48,
+      155,
+      206,
+      248,
+      298,
+      342,
+      404,
+      487,
+      544,
+      582,
+      680,
+      732
+    ]
+  },
+  "reels": {
+    "file": "COREX_V03_reels.mp4",
+    "sha256": "423a6661fbc2ab81d09135fde64e58e8acd42507a6f4511032a55a69344f81b4",
+    "bytes": 2667903,
+    "pixels": [
+      1080,
+      1920
+    ],
+    "duration": 27.1,
+    "frames": 813,
+    "fps": 30,
+    "timestamps_ok": true,
+    "h264": true,
+    "faststart": true,
+    "audio": "AAC-LC 48 kHz stereo",
+    "lufs": -15.39,
+    "peak_dbtp": -3.14,
+    "worst_mean_rgb_error": 2.253,
+    "gate_c_mean_rgb_errors": {
+      "50": 2.051,
+      "157": 2.041,
+      "421": 2.02,
+      "541": 2.049,
+      "797": 2.25
+    },
+    "caption_midpoints": [
+      48,
+      155,
+      206,
+      248,
+      298,
+      342,
+      404,
+      487,
+      544,
+      582,
+      680,
+      732
+    ]
+  },
+  "status": {
+    "file": "COREX_V03_status.mp4",
+    "sha256": "c0fd8849f216048e260a8e747e51d64e4714749eb12e08c95c3aaee5cf9d1437",
+    "bytes": 2642294,
+    "pixels": [
+      1080,
+      1920
+    ],
+    "duration": 27.1,
+    "frames": 813,
+    "fps": 30,
+    "timestamps_ok": true,
+    "h264": true,
+    "faststart": true,
+    "audio": "AAC-LC 48 kHz stereo",
+    "lufs": -15.4,
+    "peak_dbtp": -3.06,
+    "worst_mean_rgb_error": 2.257,
+    "gate_c_mean_rgb_errors": {
+      "50": 2.051,
+      "157": 2.041,
+      "421": 2.02,
+      "541": 2.049,
+      "797": 2.254
+    },
+    "caption_midpoints": [
+      48,
+      155,
+      206,
+      248,
+      298,
+      342,
+      404,
+      487,
+      544,
+      582,
+      680,
+      724
+    ]
+  }
+}
