@@ -1,0 +1,98 @@
+[
+  {
+    "file": "evidence/identity.png",
+    "type": "website_preview",
+    "url": "https://www.corexlr.com/",
+    "accessed_utc": "2026-12-22T22:14:20+00:00",
+    "role": "public visitor",
+    "viewport_css": [
+      1440,
+      900
+    ],
+    "device_scale_factor": 5,
+    "bounds_css": {
+      "x": 160,
+      "y": 16,
+      "width": 167.03125,
+      "height": 44
+    },
+    "observed_feature": "CoreX\nDIGITAL SOLUTIONS",
+    "destination": "https://www.corexlr.com/",
+    "redactions": "None. Public element only.",
+    "permission": "Corex-owned marketing material for Corex campaign.",
+    "claim_status": "verified_public_page",
+    "sha256": "8f5ca53b3c11440872df7d08f6d5da57e085252ab3441b9199f7fe80f781e922"
+  },
+  {
+    "file": "evidence/offer.png",
+    "type": "website_preview",
+    "url": "https://www.corexlr.com/",
+    "accessed_utc": "2026-12-22T22:14:20+00:00",
+    "role": "public visitor",
+    "viewport_css": [
+      1440,
+      900
+    ],
+    "device_scale_factor": 5,
+    "bounds_css": {
+      "x": 160,
+      "y": 196.46875,
+      "width": 540.875,
+      "height": 19.5
+    },
+    "observed_feature": "SOFTWARE FOR SCHOOLS, CLINICS AND BUSINESSES",
+    "destination": null,
+    "redactions": "None. Public element only.",
+    "permission": "Corex-owned marketing material for Corex campaign.",
+    "claim_status": "verified_public_page",
+    "sha256": "49d447629c6cf7c6572e0bb8b2b53264c7aa39e2b3d7ce5fb619ba910a3c38d8"
+  },
+  {
+    "file": "evidence/contact.png",
+    "type": "website_preview",
+    "url": "https://www.corexlr.com/",
+    "accessed_utc": "2026-12-22T22:14:20+00:00",
+    "role": "public visitor",
+    "viewport_css": [
+      1440,
+      900
+    ],
+    "device_scale_factor": 5,
+    "bounds_css": {
+      "x": 796.3125,
+      "y": 16,
+      "width": 81.390625,
+      "height": 44
+    },
+    "observed_feature": "Contact",
+    "destination": "https://www.corexlr.com/contact",
+    "redactions": "None. Public element only.",
+    "permission": "Corex-owned marketing material for Corex campaign.",
+    "claim_status": "verified_public_page",
+    "sha256": "52e0153e5b07c6d46a36c8d3e4181d7873e17c0e4ecc3e082bbb4e089bf12792"
+  },
+  {
+    "file": "evidence/whatsapp.png",
+    "type": "website_preview",
+    "url": "https://www.corexlr.com/contact",
+    "accessed_utc": "2026-12-22T22:14:26+00:00",
+    "role": "public visitor",
+    "viewport_css": [
+      1440,
+      900
+    ],
+    "device_scale_factor": 5,
+    "bounds_css": {
+      "x": 184,
+      "y": 428.21875,
+      "width": 253.28125,
+      "height": 44
+    },
+    "observed_feature": "Message us on WhatsApp",
+    "destination": "https://wa.me/231770021026?text=Hello%20Corex",
+    "redactions": "None. Public element only.",
+    "permission": "Corex-owned marketing material for Corex campaign.",
+    "claim_status": "verified_public_page",
+    "sha256": "0cc2923db787bfcefaf6f186ad7ec26b56e0bbafde7df00a3bdef08552ae8d8d"
+  }
+]

@@ -155,3 +155,15 @@ Owner response “Yes.” to the final publication approval request. [Manifest](
 **2026-12-22 · V04 Gate A submitted · Plan v01**
 
 [Plan](../campaigns/V04/infographic-plan.md) · [Source review](../campaigns/V04/V04-Gate-A.pdf) · [Manifest](../campaigns/V04/manifest.json) SHA-256 `d42c4d7c16b080f78ffd44beb1d25ed64cd9a4a12720cc81d265a4c02285d2bd`. Owner decision pending. Artwork has not started.
+
+**2026-12-22 · V04 Gate A approved · Plan v01**
+
+Owner response “I approve, you can start the infographics”. Verified [the plan manifest](../campaigns/V04/manifest.json) SHA-256 `d42c4d7c16b080f78ffd44beb1d25ed64cd9a4a12720cc81d265a4c02285d2bd` and all eight source files. Approval covers static artwork production only.
+
+**2026-12-22 · V04 Gate B submitted · Static artwork v01**
+
+[Review](../campaigns/V04/infographics/v01/review/V04-artwork.pdf) · [Audit](../campaigns/V04/infographics/v01/review/audit.md) · [Manifest](../campaigns/V04/infographics/v01/manifest.json) SHA-256 `2e1448193d9d344a9cbfab89aaed294bfe7ad75a853818c533b35ed27a508c74`. Five feed, five Reels and three Status frames. Rebuilt all 13 PNGs from the editable ZIP and verified exact matches. Static approval pending. No motion plan or production authorized.
+
+**2026-12-23 · V04 Gate B approved · Artwork v01**
+
+Owner response “Yes. I approve.” Verified the [artwork manifest](../campaigns/V04/infographics/v01/manifest.json) SHA-256 `2e1448193d9d344a9cbfab89aaed294bfe7ad75a853818c533b35ed27a508c74` and every listed file. The owner also authorized pushing campaign changes after each gate and requested companion flyers.

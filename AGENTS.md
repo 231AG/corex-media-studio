@@ -2,7 +2,7 @@
 
 Read docs/PRODUCTION_STATE.json and inputs/CODEX_MASTER_PROMPT.md at the start of a production session. Work on the single active post. Keep the original workbook and creative briefs intact. Follow the active sheets and use docs/TRACKER.csv for working status.
 
-Require explicit approval of each revision in order: infographic plan, actual graphics, video plan, final video. Record the version, SHA-256, owner message and date. Write state to a temporary file in docs and atomically rename it. Return to the appropriate gate when approved copy, evidence or scope changes. No commit, push, publishing, paid service or external asset upload without separate approval.
+Require explicit approval of each revision in order: infographic plan, actual graphics, video plan, final video. Record the version, SHA-256, owner message and date. Write state to a temporary file in docs and atomically rename it. Return to the appropriate gate when approved copy, evidence or scope changes. After each gate submission or approval, commit the campaign files, verification records and tracker changes to the existing studio repository and push to origin/main. Verify the remote commit. The owner authorized recurring GitHub pushes on 23 December 2026. Social publication, spending and other external uploads require separate owner authorization.
 
 Use the owner-supplied logo, the approved brief palette and original verified demo captures. Marketing previews must retain their source label. Avoid private information in captures and manifests. Team size five; incremental budget $0. Use the independent local rendering path for commercial production unless an applicable Remotion license is confirmed. Keep evaluation work separate. Honor the input master prompt if future skills suggest bypassing gates.
 
@@ -13,3 +13,9 @@ The owner selected AI narration as the default on 1 December 2026. Generate, tim
 For the first casting decision, generate three short, comparable voice samples from approved copy. Include Corex and the CTA in the audition. A preview may use a clearly identified provisional voice while the owner chooses. Save the selected provider, model revision, voice ID, language, rate, pronunciation overrides, synthesis settings and license provenance in the brand voice profile upon explicit selection. Load that profile for subsequent posts. Re-audition when the owner wants a change or the underlying voice becomes unavailable.
 
 Use human-readable text for art, captions and SRT. Apply pronunciation overrides only to spoken input. Keep the written brand name Corex. Fit pacing and scene holds to the measured generated narration. Check any missed or misread words, sentence gaps, caption timing, music ducking, stream and peak measurements and phone-size legibility. Preserve separate voice, music, SFX and mix stems. Request owner approval before incurring API or subscription charges.
+
+## Campaign progression and flyers
+
+Complete the production and QA work within each approved phase autonomously. An owner approval starts the next phase immediately. Checkpoint the gate in GitHub at the time of submission and record each owner decision. Use the production state to resume from the latest gate.
+
+Beginning with V04, include standalone flyers for each campaign’s feed, Reels and WhatsApp Status placements in the artwork review. Give each flyer the full message and a single action that works for its placement. Recompose for mobile, use the original logo and verified campaign material, and check the finished image at phone size. Save the individual PNGs and editable sources together.
