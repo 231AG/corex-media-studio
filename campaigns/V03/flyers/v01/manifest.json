@@ -1,0 +1,13 @@
+{
+  "campaign": "V03",
+  "files": {
+    "README.md": "a635e3ac389f87fca31f9441b02de04cb7b2ec13d7d61f16e92947f246cce271",
+    "V03-feed.png": "b391d990f7e02d5b40b06ca49a77fcc3ec37c15d1cd853a2691e1ad7c7871636",
+    "V03-feed.svg": "351ab3fca4e09cbd6f9f1f9498b8466b8769022a50cbf5a23afc5b7eef04919f",
+    "V03-reels.png": "bd33d8858c805fbf030af5de7ba26244e3cc4490d8b9f13517546416b8bc95c8",
+    "V03-reels.svg": "cc366e296d730ae49f48e70e70ed00fdbef81fb5a5467670e33b3a7cbfd2d4d4",
+    "V03-status.png": "d270ba929d85d94cfa2910c5c9babfb6906f0ca7139bfa47440e0fc1062f6213",
+    "V03-status.svg": "cb99caa77b2e3458ae6c9868f77afe709b6184d8ce989cc099ae812a821e3f38",
+    "bounds.json": "f9432ec314807d90b223a0c0a16c5114a098628a9cb94004ad76d9e6801ea96a"
+  }
+}
