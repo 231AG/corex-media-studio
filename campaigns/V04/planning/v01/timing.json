@@ -1,0 +1,201 @@
+{
+  "feed-reels": {
+    "fps": 30,
+    "frames": 894,
+    "duration": 29.8,
+    "scenes": [
+      {
+        "scene": "cover",
+        "start_frame": 0,
+        "end_frame_exclusive": 152,
+        "voice_start": 0.133,
+        "voice_end": 4.843
+      },
+      {
+        "scene": "identity",
+        "start_frame": 152,
+        "end_frame_exclusive": 402,
+        "voice_start": 5.233,
+        "voice_end": 13.193
+      },
+      {
+        "scene": "offer",
+        "start_frame": 402,
+        "end_frame_exclusive": 610,
+        "voice_start": 13.567,
+        "voice_end": 20.107
+      },
+      {
+        "scene": "contact",
+        "start_frame": 610,
+        "end_frame_exclusive": 744,
+        "voice_start": 20.5,
+        "voice_end": 24.58
+      },
+      {
+        "scene": "message",
+        "start_frame": 744,
+        "end_frame_exclusive": 894,
+        "voice_start": 24.967,
+        "voice_end": 28.457
+      }
+    ],
+    "cues": [
+      {
+        "text": "Give someone your phone.",
+        "start": 0.133,
+        "end": 1.728
+      },
+      {
+        "text": "Can they answer three questions",
+        "start": 1.728,
+        "end": 3.166
+      },
+      {
+        "text": "about your website without your help?",
+        "start": 3.166,
+        "end": 4.843
+      },
+      {
+        "text": "First, who are you?",
+        "start": 5.233,
+        "end": 6.686
+      },
+      {
+        "text": "On the Corex homepage,",
+        "start": 6.686,
+        "end": 8.223
+      },
+      {
+        "text": "the name is right at the top.",
+        "start": 8.223,
+        "end": 10.186
+      },
+      {
+        "text": "Can a first-time visitor",
+        "start": 10.186,
+        "end": 11.461
+      },
+      {
+        "text": "find yours just as easily?",
+        "start": 11.461,
+        "end": 13.193
+      },
+      {
+        "text": "What do you offer?",
+        "start": 13.567,
+        "end": 14.672
+      },
+      {
+        "text": "Software for schools,",
+        "start": 14.672,
+        "end": 15.972
+      },
+      {
+        "text": "clinics and businesses.",
+        "start": 15.972,
+        "end": 17.659
+      },
+      {
+        "text": "Could a visitor describe your work",
+        "start": 17.659,
+        "end": 19.147
+      },
+      {
+        "text": "in one sentence?",
+        "start": 19.147,
+        "end": 20.107
+      },
+      {
+        "text": "How do I contact you?",
+        "start": 20.5,
+        "end": 22.04
+      },
+      {
+        "text": "Open Contact,",
+        "start": 22.04,
+        "end": 23.19
+      },
+      {
+        "text": "then tap the WhatsApp button.",
+        "start": 23.19,
+        "end": 24.58
+      },
+      {
+        "text": "Let's talk about your website.",
+        "start": 24.967,
+        "end": 26.762
+      },
+      {
+        "text": "Message WEBSITE on WhatsApp.",
+        "start": 26.762,
+        "end": 28.457
+      }
+    ]
+  },
+  "status": {
+    "fps": 30,
+    "frames": 376,
+    "duration": 12.533,
+    "scenes": [
+      {
+        "scene": "status_cover",
+        "start_frame": 0,
+        "end_frame_exclusive": 92,
+        "voice_start": 0.133,
+        "voice_end": 2.853
+      },
+      {
+        "scene": "contact",
+        "start_frame": 92,
+        "end_frame_exclusive": 226,
+        "voice_start": 3.233,
+        "voice_end": 7.313
+      },
+      {
+        "scene": "reply",
+        "start_frame": 226,
+        "end_frame_exclusive": 376,
+        "voice_start": 7.7,
+        "voice_end": 10.36
+      }
+    ],
+    "cues": [
+      {
+        "text": "Give someone your phone.",
+        "start": 0.133,
+        "end": 1.538
+      },
+      {
+        "text": "Can they find how to reach you?",
+        "start": 1.538,
+        "end": 2.853
+      },
+      {
+        "text": "How do I contact you?",
+        "start": 3.233,
+        "end": 4.773
+      },
+      {
+        "text": "Open Contact,",
+        "start": 4.773,
+        "end": 5.923
+      },
+      {
+        "text": "then tap the WhatsApp button.",
+        "start": 5.923,
+        "end": 7.313
+      },
+      {
+        "text": "Let's talk about your website.",
+        "start": 7.7,
+        "end": 9.355
+      },
+      {
+        "text": "Reply WEBSITE.",
+        "start": 9.355,
+        "end": 10.36
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "active_post": "V04",
-  "phase": "preparing_video_plan",
-  "active_revision": "video-plan-v01",
-  "pending_gate": "C",
+  "phase": "video_production",
+  "active_revision": "export-v01",
+  "pending_gate": "D",
   "pending_artifact": null,
   "approved_gate": "B",
   "approved_artifact_version": "v01",
@@ -11,7 +11,7 @@
   "approval_message": "Yes. I approve.",
   "approval_date": "2026-12-23",
   "outstanding": [
-    "Prepare V04 motion storyboard and companion flyers for review."
+    "Render, audit and submit V04 for publication approval."
   ],
   "export_paths": [],
   "preview_paths": [
@@ -209,5 +209,28 @@
     "approved_artifact_hash": "2e1448193d9d344a9cbfab89aaed294bfe7ad75a853818c533b35ed27a508c74",
     "approval_message": "Yes. I approve.",
     "approval_date": "2026-12-23"
+  },
+  "workflow": {
+    "owner_instruction": "Only ask me for final publication approval",
+    "owner_gate": "D",
+    "internal_gates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "push_after_each_gate": true,
+    "flyers": "All campaigns including V01–V03"
+  },
+  "video_plan": {
+    "version": "v01",
+    "path": "campaigns/V04/planning/v01/manifest.json",
+    "sha256": "6ae104bc0db80b5aec4795e2d504b01a7a180cad71a2b809dd35a8bbf7327c95",
+    "review": "internal"
+  },
+  "companion_flyers": {
+    "version": "v01",
+    "path": "campaigns/V04/flyers/v01/manifest.json",
+    "sha256": "94c0cb97f164fb3aaacb5f8e80fda384e07503391fbc16125dda176278e87ed8",
+    "review": "internal"
   }
 }

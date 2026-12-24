@@ -1,6 +1,6 @@
 # Owner review
 
-**V04 · Gate B v01** — [View all 13 frames](../campaigns/V04/infographics/v01/review/V04-artwork.pdf) · [Contact sheet](../campaigns/V04/infographics/v01/review/V04-contact-sheet.png) · [Downloads and source](../campaigns/V04/infographics/v01/README.md). Artwork approved. The motion plan is in production.
+**V04 · Gate B v01** — [View all 13 frames](../campaigns/V04/infographics/v01/review/V04-artwork.pdf) · [Contact sheet](../campaigns/V04/infographics/v01/review/V04-contact-sheet.png) · [Downloads and source](../campaigns/V04/infographics/v01/README.md). Motion plan reviewed internally. The next owner decision is publication.
 
 **V03 · Gate D v01** — Approved for publication. [Download the posting package](../campaigns/V03/exports/v01/COREX_V03_publication.zip). Publication remains unconfirmed.
 

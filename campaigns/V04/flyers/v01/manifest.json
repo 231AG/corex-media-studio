@@ -1,0 +1,18 @@
+{
+  "campaign": "V04",
+  "gate": "B companion",
+  "version": "v01",
+  "files": {
+    "campaigns/V04/flyers/v01/QA.md": "e597560efe91e6e2b2a909a2b7ceb65d4f102c4f4e57821f5985fa969df3fc05",
+    "campaigns/V04/flyers/v01/README.md": "67771c00a3e8b376c8e1e011920deb611ae6f5d8fa10b213581876aa8246246e",
+    "campaigns/V04/flyers/v01/V04-flyers-preview.png": "7e8522bdee076372cfbd6d55373fce06c108fc546d4f919a73795b2f8b486eeb",
+    "campaigns/V04/flyers/v01/V04-flyers.zip": "9ce380e226c536bef7e0900c80b90053ed18ef23eb82a24272cbde3f1baa55ed",
+    "campaigns/V04/flyers/v01/feed.png": "0d7ced11130403a5bf823080bf318ec52fd88a2a0059f17b77d4a2ddc7c010be",
+    "campaigns/V04/flyers/v01/feed.svg": "8aa9c2a972159544e6372dad4d0bad1a8a75770b5924ff89c4f0395d952cbbb8",
+    "campaigns/V04/flyers/v01/reels.png": "861d78dd4e0cbd37cef74dc00cf1bc3fc256d0c3b7caa849c95d4b050fc36f42",
+    "campaigns/V04/flyers/v01/reels.svg": "2c0666ade9bc4954da63a48b1d355ca27d5feb176dd83ab74ef2b2ffca240ebe",
+    "campaigns/V04/flyers/v01/render.py": "1433f113d96baf1ee0d595462c776f42bbadf8fe34b79a1de30b7aff63e210ef",
+    "campaigns/V04/flyers/v01/status.png": "f3f009af894d0ff3f3c82b333d811cece80fcfd84e515a97a796edc7eae789b6",
+    "campaigns/V04/flyers/v01/status.svg": "ca7bf9120d7a3793a59d308164d5dfee8586ef055c3c8defb1f569ac6aeeff1e"
+  }
+}

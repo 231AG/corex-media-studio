@@ -167,3 +167,9 @@ Owner response “I approve, you can start the infographics”. Verified [the pl
 **2026-12-23 · V04 Gate B approved · Artwork v01**
 
 Owner response “Yes. I approve.” Verified the [artwork manifest](../campaigns/V04/infographics/v01/manifest.json) SHA-256 `2e1448193d9d344a9cbfab89aaed294bfe7ad75a853818c533b35ed27a508c74` and every listed file. The owner also authorized pushing campaign changes after each gate and requested companion flyers.
+
+**2026-12-24 · Studio policy and V04 Gate C internal review**
+
+The owner selected “Only ask me for final publication approval” and “Also make flyers for V01–V03”. Gates A through C advance after internal checks. Gate D requires owner approval.
+
+[Storyboard](../campaigns/V04/planning/v01/V04-Gate-C.pdf) · [Plan manifest](../campaigns/V04/planning/v01/manifest.json) SHA-256 `6ae104bc0db80b5aec4795e2d504b01a7a180cad71a2b809dd35a8bbf7327c95`. Both Voice A reads matched the script after normalizing punctuation and case. Verified all eight storyboard pages and five-second invitations. Companion [flyer manifest](../campaigns/V04/flyers/v01/manifest.json) SHA-256 `94c0cb97f164fb3aaacb5f8e80fda384e07503391fbc16125dda176278e87ed8`.

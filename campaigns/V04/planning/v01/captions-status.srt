@@ -1,0 +1,27 @@
+1
+00:00:00,133 --> 00:00:01,538
+Give someone your phone.
+
+2
+00:00:01,538 --> 00:00:02,853
+Can they find how to reach you?
+
+3
+00:00:03,233 --> 00:00:04,773
+How do I contact you?
+
+4
+00:00:04,773 --> 00:00:05,923
+Open Contact,
+
+5
+00:00:05,923 --> 00:00:07,313
+then tap the WhatsApp button.
+
+6
+00:00:07,700 --> 00:00:09,355
+Let's talk about your website.
+
+7
+00:00:09,355 --> 00:00:10,360
+Reply WEBSITE.

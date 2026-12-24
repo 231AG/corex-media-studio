@@ -1,0 +1,16 @@
+{
+  "campaign": "V04",
+  "gate": "C",
+  "version": "v01",
+  "files": {
+    "campaigns/V04/planning/v01/V04-Gate-C.pdf": "a1340be4dd3190a658e5bf27fd27353b9bf3c1045e7e42ebdeee146eeb06b155",
+    "campaigns/V04/planning/v01/captions-feed-reels.srt": "09877e09169d760d9c8a9c74716df68950ee4f952e9417393e376f3eff872652",
+    "campaigns/V04/planning/v01/captions-status.srt": "fcf7c9e5d295a2d3e8b9fd7b6f6b802877142f224e40f0d0b6d4111c673c2996",
+    "campaigns/V04/planning/v01/script.md": "d69c705f1bb21bad54c6305c6f84c0a0632125b4e939ac2a99a20ec5d8e123a1",
+    "campaigns/V04/planning/v01/timing.json": "230b05455b4d5e9d8418ba980a803c12fc51a406a99a8d4782a208701ca76f4d",
+    "campaigns/V04/planning/v01/timing.py": "a146aaecf505ced5cfc58f56b77b6983897dd9431165dde2f6d0736691d13c5e",
+    "campaigns/V04/planning/v01/video-plan.md": "8efb98992bcc91bf8a00d9110fb9fc4d8bb91f0bd430217d3218552298a77df0",
+    "campaigns/V04/planning/v01/voice-feed-reels.mp3": "3ace923c921da9f6d523ef8da1d01180460bcab293e996549889cb254ba78dd9",
+    "campaigns/V04/planning/v01/voice-status.mp3": "9b11272780526a2f5e8970d52b15749786b06cfdf367f810a5441cf0b8cacbaa"
+  }
+}
